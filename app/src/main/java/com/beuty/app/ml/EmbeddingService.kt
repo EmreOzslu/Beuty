@@ -63,16 +63,22 @@ class EmbeddingService(
         if (pending.isNotEmpty() || refilter) {
             val filters = textBank.filters()
             val kept = mutableListOf<FloatArray>()
-            val existing = imageDao.getEmbeddedActive().sortedBy { it.addedAt }
             if (refilter) {
-                for (image in existing) {
+                // Eski kurallarla yanlışlıkla ayıklananlar artık geçiyorsa geri gelir.
+                for (image in imageDao.getRefilterCandidates().sortedBy { it.addedAt }) {
                     val embedding = image.embedding!!
                     val reason = filters.reasonFor(embedding) ?: duplicateOf(embedding, kept)
-                    if (reason == null) kept += embedding else imageDao.exclude(image.id, reason)
+                    when {
+                        reason == null -> {
+                            kept += embedding
+                            if (image.excluded) imageDao.restore(image.id)
+                        }
+                        !image.excluded || image.excludeReason != reason -> imageDao.exclude(image.id, reason)
+                    }
                 }
                 prefs.edit().putInt(KEY_FILTER_VERSION, FILTER_VERSION).apply()
             } else {
-                existing.mapTo(kept) { it.embedding!! }
+                imageDao.getEmbeddedActive().mapTo(kept) { it.embedding!! }
             }
 
             if (pending.isNotEmpty()) store.ensureVision { _status.value = EmbeddingStatus.DownloadingModel(it) }
@@ -101,7 +107,7 @@ class EmbeddingService(
     private companion object {
         const val KEY_FILTER_VERSION = "filter_version"
         /** filters.json veya ayıklama mantığı değişince artır. */
-        const val FILTER_VERSION = 1
+        const val FILTER_VERSION = 2
         const val DUPLICATE_SIMILARITY = 0.965f
     }
 }

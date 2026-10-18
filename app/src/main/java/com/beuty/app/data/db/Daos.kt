@@ -41,6 +41,20 @@ interface ImageDao {
     @Query("UPDATE images SET excluded = 1, excludeReason = :reason WHERE id = :id")
     suspend fun exclude(id: Long, reason: ExcludeReason)
 
+    @Query("UPDATE images SET excluded = 0, excludeReason = NULL WHERE id = :id")
+    suspend fun restore(id: Long)
+
+    /**
+     * Filtre kuralları değişince yeniden değerlendirilecekler: aktif olanlar ve otomatik
+     * ayıklananlar. Kullanıcının çıkardıkları, okunamayanlar ve sebebi kaydedilmemiş eski
+     * (v1 veritabanı) ayıklamalar dokunulmaz; sonuncular kullanıcı kararı da olabilir.
+     */
+    @Query(
+        "SELECT * FROM images WHERE embedding IS NOT NULL AND " +
+            "(excluded = 0 OR excludeReason NOT IN ('USER', 'UNREADABLE'))",
+    )
+    suspend fun getRefilterCandidates(): List<ImageEntity>
+
     @Query("SELECT excludeReason AS reason, COUNT(*) AS count FROM images WHERE excluded = 1 GROUP BY excludeReason")
     fun observeExclusionStats(): Flow<List<ReasonCount>>
 

@@ -1,42 +1,87 @@
 {
-  "comment": "Zero-shot CLIP filtreleri. Her filtre: keep ve reject prompt'larının ortalama vektörleri arasında softmax(logitScale * benzerlik). P(reject) > threshold ise görsel ayıklanır. MINOR bilerek hassas: şüphede at.",
+  "comment": "Zero-shot CLIP filtreleri. Her filtre: keep ve reject prompt'larının ortalama vektörleri arasında softmax(logitScale * benzerlik). P(reject) > threshold ise görsel ayıklanır. Eşikler CI'daki kadın etiketli CelebA-HQ görsellerinin P(reject) dağılımına göre seçildi: MINOR bilerek çok sıkı tutuldu: yetişkin ünlü kadınların ~%35'ini de atar, bu kabul edilen bedel (gevşetilmeyecek). LOW_QUALITY bu prompt'larla kalibre değil (medyan 0.6) bu yüzden yüksek.",
   "logitScale": 100,
   "filters": [
     {
       "reason": "MALE",
-      "keep": ["a photo of a woman", "a portrait of a woman", "a close-up photo of a female face"],
-      "reject": ["a photo of a man", "a portrait of a man", "a close-up photo of a male face"],
+      "keep": [
+        "a photo of a woman",
+        "a portrait of a woman",
+        "a close-up photo of a female face"
+      ],
+      "reject": [
+        "a photo of a man",
+        "a portrait of a man",
+        "a close-up photo of a male face"
+      ],
       "threshold": 0.5
     },
     {
       "reason": "MINOR",
-      "keep": ["a photo of an adult woman", "a portrait of a grown woman", "a photo of a woman in her twenties"],
-      "reject": ["a photo of a child", "a photo of a little girl", "a photo of a teenage girl"],
+      "keep": [
+        "a photo of an adult woman",
+        "a portrait of a grown woman",
+        "a photo of a woman in her twenties"
+      ],
+      "reject": [
+        "a photo of a child",
+        "a photo of a little girl",
+        "a photo of a teenage girl"
+      ],
       "threshold": 0.3
     },
     {
       "reason": "NOT_PHOTO",
-      "keep": ["a photograph of a real person", "a real photo of a woman"],
-      "reject": ["a cartoon", "a drawing", "a painting", "an anime illustration", "a 3d render"],
+      "keep": [
+        "a photograph of a real person",
+        "a real photo of a woman"
+      ],
+      "reject": [
+        "a cartoon",
+        "a drawing",
+        "a painting",
+        "an anime illustration",
+        "a 3d render"
+      ],
       "threshold": 0.6
     },
     {
       "reason": "NO_FACE",
-      "keep": ["a photo of a woman's face", "a photo of a person"],
-      "reject": ["a photo of an object", "a landscape photo", "a screenshot of text", "a photo of an animal"],
+      "keep": [
+        "a photo of a woman's face",
+        "a photo of a person"
+      ],
+      "reject": [
+        "a photo of an object",
+        "a landscape photo",
+        "a screenshot of text",
+        "a photo of an animal"
+      ],
       "threshold": 0.6
     },
     {
       "reason": "GROUP",
-      "keep": ["a photo of one woman alone", "a portrait of a single person"],
-      "reject": ["a photo of a group of people", "a photo of two people together"],
+      "keep": [
+        "a photo of one woman alone",
+        "a portrait of a single person"
+      ],
+      "reject": [
+        "a photo of a group of people",
+        "a photo of two people together"
+      ],
       "threshold": 0.6
     },
     {
       "reason": "LOW_QUALITY",
-      "keep": ["a clear sharp photo", "a high quality photo"],
-      "reject": ["a very blurry photo", "a pixelated low quality photo"],
-      "threshold": 0.7
+      "keep": [
+        "a clear sharp photo",
+        "a high quality photo"
+      ],
+      "reject": [
+        "a very blurry photo",
+        "a pixelated low quality photo"
+      ],
+      "threshold": 0.85
     }
   ]
 }
