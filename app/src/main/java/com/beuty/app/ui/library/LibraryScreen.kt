@@ -34,6 +34,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import coil.compose.AsyncImage
+import com.beuty.app.data.db.ExcludeReason
 import com.beuty.app.data.db.ImageCategory
 import com.beuty.app.data.db.ImageEntity
 import com.beuty.app.ui.AppViewModelFactory
@@ -45,6 +46,7 @@ fun LibraryScreen(viewModel: LibraryViewModel = viewModel(factory = AppViewModel
     val message by viewModel.message.collectAsStateWithLifecycle()
     val busy by viewModel.busy.collectAsStateWithLifecycle()
     val embeddingStatus by viewModel.embeddingStatus.collectAsStateWithLifecycle()
+    val exclusionStats by viewModel.exclusionStats.collectAsStateWithLifecycle()
     val picker = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocumentTree()) { uri ->
         uri?.let(viewModel::importFolder)
     }
@@ -65,6 +67,13 @@ fun LibraryScreen(viewModel: LibraryViewModel = viewModel(factory = AppViewModel
             style = MaterialTheme.typography.bodySmall,
         )
         message?.let { Text(it, color = MaterialTheme.colorScheme.primary) }
+        if (exclusionStats.isNotEmpty()) {
+            Text(
+                "Ayıklanan: " + exclusionStats.joinToString(" · ") { "${it.reason.label()} ${it.count}" },
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.secondary,
+            )
+        }
         LazyVerticalGrid(columns = GridCells.Fixed(3), horizontalArrangement = Arrangement.spacedBy(4.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             items(images, key = { it.id }) { image ->
                 Thumbnail(
@@ -75,6 +84,19 @@ fun LibraryScreen(viewModel: LibraryViewModel = viewModel(factory = AppViewModel
             }
         }
     }
+}
+
+private fun ExcludeReason?.label(): String = when (this) {
+    ExcludeReason.MALE -> "erkek"
+    ExcludeReason.MINOR -> "genç görünümlü"
+    ExcludeReason.NOT_PHOTO -> "fotoğraf değil"
+    ExcludeReason.NO_FACE -> "yüz yok"
+    ExcludeReason.GROUP -> "grup"
+    ExcludeReason.LOW_QUALITY -> "düşük kalite"
+    ExcludeReason.DUPLICATE -> "kopya"
+    ExcludeReason.UNREADABLE -> "okunamadı"
+    ExcludeReason.USER -> "senin çıkardıkların"
+    null -> "eski sürüm"
 }
 
 @OptIn(ExperimentalFoundationApi::class)

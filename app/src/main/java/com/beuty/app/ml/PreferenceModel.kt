@@ -4,6 +4,7 @@ import com.beuty.app.data.db.Outcome
 import kotlin.math.PI
 import kotlin.math.exp
 import kotlin.math.sqrt
+import kotlin.random.Random
 
 data class Prediction(
     /** P(first > second). */
@@ -24,13 +25,21 @@ interface PreferenceModel {
 
     fun predict(first: FloatArray, second: FloatArray): Prediction
 
-    fun update(first: FloatArray, second: FloatArray, outcome: Outcome)
+    /** [weight] < 1: güvenilirliği düşük seçim (ör. muhtemel yanlış tıklama). */
+    fun update(first: FloatArray, second: FloatArray, outcome: Outcome, weight: Float = 1f)
+
+    /** Posterior ortalama tercih vektörü. */
+    fun meanWeights(): FloatArray
+
+    /** Posterior'dan bir örnek; analizlerde belirsizliği ölçmek için. */
+    fun sampleWeights(random: Random): FloatArray
 }
 
 /**
  * Bayesçi Bradley-Terry: P(a > b) = σ(w·(a-b)), w ~ N(μ, diag(σ²)).
  * Her seçimde tek Newton/Laplace adımıyla online güncellenir (diagonal kovaryans).
  * TIE yumuşak etiket (0.5) olarak işlenir; NEITHER göreli bilgi taşımadığı için atlanır.
+ * Ağırlıklı seçim, log-olabilirliğin o ağırlıkla çarpılmasına karşılık gelir.
  */
 class BayesianPreferenceModel(
     override val dimension: Int = 512,
@@ -61,7 +70,7 @@ class BayesianPreferenceModel(
         return Prediction(moderatedSigmoid(m, v).toFloat(), v.toFloat())
     }
 
-    override fun update(first: FloatArray, second: FloatArray, outcome: Outcome) {
+    override fun update(first: FloatArray, second: FloatArray, outcome: Outcome, weight: Float) {
         val target = when (outcome) {
             Outcome.FIRST -> 1.0
             Outcome.SECOND -> 0.0
@@ -76,8 +85,8 @@ class BayesianPreferenceModel(
             v += variance[i] * d[i] * d[i]
         }
         val p = moderatedSigmoid(m, v)
-        val gradient = target - p
-        val curvature = p * (1 - p)
+        val gradient = weight * (target - p)
+        val curvature = weight * p * (1 - p)
         val denom = 1 + curvature * v
         for (i in 0 until dimension) {
             val sd = variance[i] * d[i]
@@ -86,6 +95,11 @@ class BayesianPreferenceModel(
         }
         updateCount++
     }
+
+    override fun meanWeights(): FloatArray = mean.copyOf()
+
+    override fun sampleWeights(random: Random): FloatArray =
+        FloatArray(dimension) { mean[it] + sqrt(variance[it]) * random.nextGaussian() }
 
     /** Belirsizliği hesaba katan probit yaklaşımı: σ(m / √(1 + πv/8)). */
     private fun moderatedSigmoid(m: Double, v: Double): Double = 1 / (1 + exp(-m / sqrt(1 + PI * v / 8)))

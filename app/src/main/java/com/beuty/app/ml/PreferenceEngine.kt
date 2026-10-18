@@ -32,7 +32,7 @@ class PreferenceEngine(
         for (c in comparisonDao.getAll()) {
             val a = embeddings[c.firstId] ?: continue
             val b = embeddings[c.secondId] ?: continue
-            model.update(a, b, c.outcome)
+            model.update(a, b, c.outcome, weightOf(c))
         }
         _version.update { it + 1 }
     }
@@ -40,9 +40,18 @@ class PreferenceEngine(
     suspend fun observe(comparison: ComparisonEntity) = mutex.withLock {
         val a = imageDao.getById(comparison.firstId)?.embedding ?: return@withLock
         val b = imageDao.getById(comparison.secondId)?.embedding ?: return@withLock
-        model.update(a, b, comparison.outcome)
+        model.update(a, b, comparison.outcome, weightOf(comparison))
         _version.update { it + 1 }
     }
 
     suspend fun <T> read(block: (PreferenceModel) -> T): T = mutex.withLock { block(model) }
+
+    /** Çok hızlı seçimler büyük ihtimalle yanlış tıklama: modelde düşük ağırlıkla sayılır. */
+    private fun weightOf(comparison: ComparisonEntity): Float =
+        if (comparison.responseMillis < MISCLICK_MILLIS) MISCLICK_WEIGHT else 1f
+
+    private companion object {
+        const val MISCLICK_MILLIS = 350L
+        const val MISCLICK_WEIGHT = 0.25f
+    }
 }

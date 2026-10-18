@@ -1,0 +1,4567 @@
+[
+{
+"category": "Saç rengi",
+"label": "Siyah",
+"prompt": "a photo of a woman with black hair"
+},
+{
+"category": "Saç rengi",
+"label": "Koyu kahve",
+"prompt": "a photo of a woman with dark brown hair"
+},
+{
+"category": "Saç rengi",
+"label": "Açık kahve",
+"prompt": "a photo of a woman with light brown hair"
+},
+{
+"category": "Saç rengi",
+"label": "Kestane",
+"prompt": "a photo of a woman with chestnut hair"
+},
+{
+"category": "Saç rengi",
+"label": "Sarı",
+"prompt": "a photo of a woman with blonde hair"
+},
+{
+"category": "Saç rengi",
+"label": "Platin sarı",
+"prompt": "a photo of a woman with platinum blonde hair"
+},
+{
+"category": "Saç rengi",
+"label": "Bal sarısı",
+"prompt": "a photo of a woman with honey blonde hair"
+},
+{
+"category": "Saç rengi",
+"label": "Kızıl",
+"prompt": "a photo of a woman with red hair"
+},
+{
+"category": "Saç rengi",
+"label": "Bakır",
+"prompt": "a photo of a woman with copper hair"
+},
+{
+"category": "Saç rengi",
+"label": "Kül rengi",
+"prompt": "a photo of a woman with ash blonde hair"
+},
+{
+"category": "Saç rengi",
+"label": "Gümüş/gri",
+"prompt": "a photo of a woman with silver gray hair"
+},
+{
+"category": "Saç rengi",
+"label": "Pembe boyalı",
+"prompt": "a photo of a woman with pink dyed hair"
+},
+{
+"category": "Saç uzunluğu",
+"label": "çok kısa",
+"prompt": "a photo of a woman with very short hair"
+},
+{
+"category": "Saç uzunluğu",
+"label": "kısa",
+"prompt": "a photo of a woman with short hair"
+},
+{
+"category": "Saç uzunluğu",
+"label": "omuz hizası",
+"prompt": "a photo of a woman with shoulder-length hair"
+},
+{
+"category": "Saç uzunluğu",
+"label": "uzun",
+"prompt": "a photo of a woman with long hair"
+},
+{
+"category": "Saç uzunluğu",
+"label": "çok uzun",
+"prompt": "a photo of a woman with very long hair"
+},
+{
+"category": "Saç uzunluğu",
+"label": "bob kesim",
+"prompt": "a photo of a woman with bob cut hair"
+},
+{
+"category": "Saç dokusu",
+"label": "düz",
+"prompt": "a photo of a woman with straight hair"
+},
+{
+"category": "Saç dokusu",
+"label": "dalgalı",
+"prompt": "a photo of a woman with wavy hair"
+},
+{
+"category": "Saç dokusu",
+"label": "kıvırcık",
+"prompt": "a photo of a woman with curly hair"
+},
+{
+"category": "Saç dokusu",
+"label": "sıkı kıvırcık",
+"prompt": "a photo of a woman with tightly coiled hair"
+},
+{
+"category": "Saç stili",
+"label": "Pixie kesim",
+"prompt": "a photo of a woman with a pixie cut"
+},
+{
+"category": "Saç stili",
+"label": "Kâküllü",
+"prompt": "a photo of a woman with bangs"
+},
+{
+"category": "Saç stili",
+"label": "Perde kâkül",
+"prompt": "a photo of a woman with curtain bangs"
+},
+{
+"category": "Saç stili",
+"label": "At kuyruğu",
+"prompt": "a photo of a woman with a ponytail"
+},
+{
+"category": "Saç stili",
+"label": "Dağınık topuz",
+"prompt": "a photo of a woman with a messy bun"
+},
+{
+"category": "Saç stili",
+"label": "Örgülü saç",
+"prompt": "a photo of a woman with braids"
+},
+{
+"category": "Saç stili",
+"label": "Toplu saç",
+"prompt": "a photo of a woman with an elegant updo"
+},
+{
+"category": "Saç stili",
+"label": "Yandan ayrılmış saç",
+"prompt": "a photo of a woman with a side part"
+},
+{
+"category": "Saç stili",
+"label": "Geriye taranmış saç",
+"prompt": "a photo of a woman with slicked back hair"
+},
+{
+"category": "Saç stili",
+"label": "Hacimli saç",
+"prompt": "a photo of a woman with voluminous hair"
+},
+{
+"category": "Saç stili",
+"label": "Parlak düz saç",
+"prompt": "a photo of a woman with sleek shiny hair"
+},
+{
+"category": "Saç stili",
+"label": "Dağınık saç",
+"prompt": "a photo of a woman with messy tousled hair"
+},
+{
+"category": "Saç stili",
+"label": "Islak görünümlü saç",
+"prompt": "a photo of a woman with wet look hair"
+},
+{
+"category": "Saç stili",
+"label": "Rüzgârda saç",
+"prompt": "a photo of a woman with windswept hair"
+},
+{
+"category": "Saç stili",
+"label": "Yüzü çerçeveleyen katlı saç",
+"prompt": "a photo of a woman with face-framing layers"
+},
+{
+"category": "Göz",
+"label": "Kahverengi göz",
+"prompt": "a photo of a woman with brown eyes"
+},
+{
+"category": "Göz",
+"label": "Koyu göz",
+"prompt": "a photo of a woman with dark eyes"
+},
+{
+"category": "Göz",
+"label": "Ela göz",
+"prompt": "a photo of a woman with hazel eyes"
+},
+{
+"category": "Göz",
+"label": "Yeşil göz",
+"prompt": "a photo of a woman with green eyes"
+},
+{
+"category": "Göz",
+"label": "Mavi göz",
+"prompt": "a photo of a woman with blue eyes"
+},
+{
+"category": "Göz",
+"label": "Gri göz",
+"prompt": "a photo of a woman with gray eyes"
+},
+{
+"category": "Göz",
+"label": "Açık renkli göz",
+"prompt": "a photo of a woman with light colored eyes"
+},
+{
+"category": "Göz",
+"label": "Badem göz",
+"prompt": "a photo of a woman with almond-shaped eyes"
+},
+{
+"category": "Göz",
+"label": "Yuvarlak göz",
+"prompt": "a photo of a woman with round eyes"
+},
+{
+"category": "Göz",
+"label": "Düşük göz kapağı",
+"prompt": "a photo of a woman with hooded eyes"
+},
+{
+"category": "Göz",
+"label": "Çekik uçlu göz",
+"prompt": "a photo of a woman with upturned cat eyes"
+},
+{
+"category": "Göz",
+"label": "Aşağı eğimli göz",
+"prompt": "a photo of a woman with downturned eyes"
+},
+{
+"category": "Göz",
+"label": "Tek göz kapağı",
+"prompt": "a photo of a woman with monolid eyes"
+},
+{
+"category": "Göz",
+"label": "Derin göz",
+"prompt": "a photo of a woman with deep-set eyes"
+},
+{
+"category": "Göz",
+"label": "Aralıklı göz",
+"prompt": "a photo of a woman with wide-set eyes"
+},
+{
+"category": "Göz",
+"label": "İri ceylan gözler",
+"prompt": "a photo of a woman with big doe eyes"
+},
+{
+"category": "Göz",
+"label": "Uzun kirpikler",
+"prompt": "a photo of a woman with long eyelashes"
+},
+{
+"category": "Göz",
+"label": "Keskin bakışlı gözler",
+"prompt": "a photo of a woman with sharp piercing eyes"
+},
+{
+"category": "Göz",
+"label": "Yorgun gözler",
+"prompt": "a photo of a woman with tired eyes"
+},
+{
+"category": "Kaş",
+"label": "Kalın kaş",
+"prompt": "a photo of a woman with thick eyebrows"
+},
+{
+"category": "Kaş",
+"label": "İnce kaş",
+"prompt": "a photo of a woman with thin eyebrows"
+},
+{
+"category": "Kaş",
+"label": "Kemerli kaş",
+"prompt": "a photo of a woman with arched eyebrows"
+},
+{
+"category": "Kaş",
+"label": "Düz kaş",
+"prompt": "a photo of a woman with straight eyebrows"
+},
+{
+"category": "Kaş",
+"label": "Doğal gür kaş",
+"prompt": "a photo of a woman with bushy natural eyebrows"
+},
+{
+"category": "Kaş",
+"label": "Koyu kaş",
+"prompt": "a photo of a woman with dark eyebrows"
+},
+{
+"category": "Kaş",
+"label": "Açık renk kaş",
+"prompt": "a photo of a woman with light eyebrows"
+},
+{
+"category": "Kaş",
+"label": "Belirgin kaş",
+"prompt": "a photo of a woman with defined eyebrows"
+},
+{
+"category": "Yüz şekli",
+"label": "Oval yüz",
+"prompt": "a photo of a woman with an oval face"
+},
+{
+"category": "Yüz şekli",
+"label": "Yuvarlak yüz",
+"prompt": "a photo of a woman with a round face"
+},
+{
+"category": "Yüz şekli",
+"label": "Kalp yüz",
+"prompt": "a photo of a woman with a heart-shaped face"
+},
+{
+"category": "Yüz şekli",
+"label": "Köşeli yüz",
+"prompt": "a photo of a woman with a square face"
+},
+{
+"category": "Yüz şekli",
+"label": "Uzun yüz",
+"prompt": "a photo of a woman with a long face"
+},
+{
+"category": "Yüz şekli",
+"label": "Elmas yüz",
+"prompt": "a photo of a woman with a diamond-shaped face"
+},
+{
+"category": "Yüz şekli",
+"label": "Keskin hatlı yüz",
+"prompt": "a photo of a woman with an angular face"
+},
+{
+"category": "Yüz şekli",
+"label": "Dar yüz",
+"prompt": "a photo of a woman with a narrow face"
+},
+{
+"category": "Yüz yapısı",
+"label": "Belirgin elmacık",
+"prompt": "a photo of a woman with high cheekbones"
+},
+{
+"category": "Yüz yapısı",
+"label": "Çökük yanak",
+"prompt": "a photo of a woman with hollow cheeks"
+},
+{
+"category": "Yüz yapısı",
+"label": "Dolgun yanak",
+"prompt": "a photo of a woman with chubby cheeks"
+},
+{
+"category": "Yüz yapısı",
+"label": "Keskin çene hattı",
+"prompt": "a photo of a woman with a sharp jawline"
+},
+{
+"category": "Yüz yapısı",
+"label": "Yumuşak çene hattı",
+"prompt": "a photo of a woman with a soft jawline"
+},
+{
+"category": "Yüz yapısı",
+"label": "Sivri çene",
+"prompt": "a photo of a woman with a pointed chin"
+},
+{
+"category": "Yüz yapısı",
+"label": "Gamzeli çene",
+"prompt": "a photo of a woman with a cleft chin"
+},
+{
+"category": "Yüz yapısı",
+"label": "Güçlü çene",
+"prompt": "a photo of a woman with a strong chin"
+},
+{
+"category": "Yüz yapısı",
+"label": "Küçük çene",
+"prompt": "a photo of a woman with a small chin"
+},
+{
+"category": "Yüz yapısı",
+"label": "Geniş alın",
+"prompt": "a photo of a woman with a wide forehead"
+},
+{
+"category": "Yüz yapısı",
+"label": "Küçük alın",
+"prompt": "a photo of a woman with a small forehead"
+},
+{
+"category": "Yüz yapısı",
+"label": "Simetrik yüz",
+"prompt": "a photo of a woman with a very symmetrical face"
+},
+{
+"category": "Yüz yapısı",
+"label": "Bebek yüzlü",
+"prompt": "a photo of a woman with a baby face"
+},
+{
+"category": "Yüz yapısı",
+"label": "Narin hatlar",
+"prompt": "a photo of a woman with delicate features"
+},
+{
+"category": "Yüz yapısı",
+"label": "Güçlü hatlar",
+"prompt": "a photo of a woman with strong bold features"
+},
+{
+"category": "Yüz yapısı",
+"label": "Olgun hatlar",
+"prompt": "a photo of a woman with mature facial features"
+},
+{
+"category": "Yüz yapısı",
+"label": "Uzun boyun",
+"prompt": "a photo of a woman with a long neck"
+},
+{
+"category": "Burun",
+"label": "Küçük burun",
+"prompt": "a photo of a woman with a small nose"
+},
+{
+"category": "Burun",
+"label": "Kalkık burun",
+"prompt": "a photo of a woman with an upturned nose"
+},
+{
+"category": "Burun",
+"label": "Düz burun",
+"prompt": "a photo of a woman with a straight nose"
+},
+{
+"category": "Burun",
+"label": "Kemerli burun",
+"prompt": "a photo of a woman with an aquiline nose"
+},
+{
+"category": "Burun",
+"label": "Geniş burun",
+"prompt": "a photo of a woman with a wide nose"
+},
+{
+"category": "Burun",
+"label": "İnce burun",
+"prompt": "a photo of a woman with a narrow nose"
+},
+{
+"category": "Burun",
+"label": "Belirgin burun",
+"prompt": "a photo of a woman with a prominent nose"
+},
+{
+"category": "Burun",
+"label": "Düğme burun",
+"prompt": "a photo of a woman with a button nose"
+},
+{
+"category": "Dudak",
+"label": "Dolgun dudak",
+"prompt": "a photo of a woman with full lips"
+},
+{
+"category": "Dudak",
+"label": "İnce dudak",
+"prompt": "a photo of a woman with thin lips"
+},
+{
+"category": "Dudak",
+"label": "Geniş ağız",
+"prompt": "a photo of a woman with a wide mouth"
+},
+{
+"category": "Dudak",
+"label": "Küçük ağız",
+"prompt": "a photo of a woman with a small mouth"
+},
+{
+"category": "Dudak",
+"label": "Belirgin kupid yayı",
+"prompt": "a photo of a woman with a defined cupid's bow"
+},
+{
+"category": "Dudak",
+"label": "Kalp dudak",
+"prompt": "a photo of a woman with heart-shaped lips"
+},
+{
+"category": "Dudak",
+"label": "Parlak dudak",
+"prompt": "a photo of a woman with glossy lips"
+},
+{
+"category": "Dudak",
+"label": "Kırmızı ruj",
+"prompt": "a photo of a woman with red lipstick"
+},
+{
+"category": "Dudak",
+"label": "Nude dudak",
+"prompt": "a photo of a woman with nude lips"
+},
+{
+"category": "Dudak",
+"label": "Koyu ruj",
+"prompt": "a photo of a woman with dark lipstick"
+},
+{
+"category": "Ten",
+"label": "Çok açık ten",
+"prompt": "a photo of a woman with very pale skin"
+},
+{
+"category": "Ten",
+"label": "Porselen ten",
+"prompt": "a photo of a woman with porcelain skin"
+},
+{
+"category": "Ten",
+"label": "Açık ten",
+"prompt": "a photo of a woman with fair skin"
+},
+{
+"category": "Ten",
+"label": "Açık zeytin ten",
+"prompt": "a photo of a woman with light olive skin"
+},
+{
+"category": "Ten",
+"label": "Zeytin ten",
+"prompt": "a photo of a woman with olive skin"
+},
+{
+"category": "Ten",
+"label": "Altın ten",
+"prompt": "a photo of a woman with golden skin"
+},
+{
+"category": "Ten",
+"label": "Bronz ten",
+"prompt": "a photo of a woman with tanned skin"
+},
+{
+"category": "Ten",
+"label": "Esmer ten",
+"prompt": "a photo of a woman with brown skin"
+},
+{
+"category": "Ten",
+"label": "Koyu esmer ten",
+"prompt": "a photo of a woman with deep brown skin"
+},
+{
+"category": "Ten",
+"label": "Pembe alt ton",
+"prompt": "a photo of a woman with skin with pink undertones"
+},
+{
+"category": "Ten",
+"label": "Sıcak alt ton",
+"prompt": "a photo of a woman with skin with warm undertones"
+},
+{
+"category": "Ten",
+"label": "Güneş öpmüş ten",
+"prompt": "a photo of a woman with sun-kissed skin"
+},
+{
+"category": "Cilt detayı",
+"label": "Çil",
+"prompt": "a photo of a woman with freckles"
+},
+{
+"category": "Cilt detayı",
+"label": "Ben (güzellik beni)",
+"prompt": "a photo of a woman with a beauty mark"
+},
+{
+"category": "Cilt detayı",
+"label": "Gamze",
+"prompt": "a photo of a woman with dimples"
+},
+{
+"category": "Cilt detayı",
+"label": "Pürüzsüz kusursuz cilt",
+"prompt": "a photo of a woman with smooth flawless skin"
+},
+{
+"category": "Cilt detayı",
+"label": "Doğal cilt dokusu",
+"prompt": "a photo of a woman with natural skin texture"
+},
+{
+"category": "Cilt detayı",
+"label": "Işıltılı nemli cilt",
+"prompt": "a photo of a woman with glowing dewy skin"
+},
+{
+"category": "Cilt detayı",
+"label": "Mat cilt",
+"prompt": "a photo of a woman with matte skin"
+},
+{
+"category": "Cilt detayı",
+"label": "Kızarmış yanaklar",
+"prompt": "a photo of a woman with rosy blushing cheeks"
+},
+{
+"category": "Cilt detayı",
+"label": "Gülme çizgileri",
+"prompt": "a photo of a woman with laugh lines"
+},
+{
+"category": "Cilt detayı",
+"label": "Burun piercingi",
+"prompt": "a photo of a woman with a nose piercing"
+},
+{
+"category": "Cilt detayı",
+"label": "Septum piercing",
+"prompt": "a photo of a woman with a septum piercing"
+},
+{
+"category": "Cilt detayı",
+"label": "Dövme",
+"prompt": "a photo of a woman with visible tattoos"
+},
+{
+"category": "Cilt detayı",
+"label": "Kaş piercingi",
+"prompt": "a photo of a woman with an eyebrow piercing"
+},
+{
+"category": "Makyaj",
+"label": "Makyajsız",
+"prompt": "a photo of a woman wearing no makeup at all"
+},
+{
+"category": "Makyaj",
+"label": "Doğal makyaj",
+"prompt": "a photo of a woman wearing natural makeup"
+},
+{
+"category": "Makyaj",
+"label": "Hafif makyaj",
+"prompt": "a photo of a woman wearing light makeup"
+},
+{
+"category": "Makyaj",
+"label": "Yoğun makyaj",
+"prompt": "a photo of a woman wearing heavy makeup"
+},
+{
+"category": "Makyaj",
+"label": "Smokey göz",
+"prompt": "a photo of a woman wearing smoky eye makeup"
+},
+{
+"category": "Makyaj",
+"label": "Kedi eyeliner",
+"prompt": "a photo of a woman wearing winged eyeliner"
+},
+{
+"category": "Makyaj",
+"label": "Glam makyaj",
+"prompt": "a photo of a woman wearing glamorous makeup"
+},
+{
+"category": "Makyaj",
+"label": "Koyu dudak makyajı",
+"prompt": "a photo of a woman wearing dark lip makeup"
+},
+{
+"category": "Makyaj",
+"label": "Simli makyaj",
+"prompt": "a photo of a woman wearing glitter makeup"
+},
+{
+"category": "Makyaj",
+"label": "Kontürlü makyaj",
+"prompt": "a photo of a woman wearing heavily contoured makeup"
+},
+{
+"category": "Makyaj",
+"label": "Bronz makyaj",
+"prompt": "a photo of a woman wearing bronzed makeup"
+},
+{
+"category": "Makyaj",
+"label": "Pembe allık",
+"prompt": "a photo of a woman wearing pink blush"
+},
+{
+"category": "Makyaj",
+"label": "Gotik makyaj",
+"prompt": "a photo of a woman wearing gothic makeup"
+},
+{
+"category": "Makyaj",
+"label": "E-girl makyajı",
+"prompt": "a photo of a woman wearing e-girl makeup"
+},
+{
+"category": "Makyaj",
+"label": "Editoryal makyaj",
+"prompt": "a photo of a woman wearing editorial avant-garde makeup"
+},
+{
+"category": "Makyaj",
+"label": "Kore usulü makyaj",
+"prompt": "a photo of a woman wearing korean style makeup"
+},
+{
+"category": "İfade",
+"label": "Sıcak gülümseme",
+"prompt": "a photo of a woman with a warm smile"
+},
+{
+"category": "İfade",
+"label": "Dişleri görünen kocaman gülüş",
+"prompt": "a photo of a woman with a big toothy smile"
+},
+{
+"category": "İfade",
+"label": "Kapalı ağız gülümseme",
+"prompt": "a photo of a woman with a closed-mouth smile"
+},
+{
+"category": "İfade",
+"label": "Yarım gülüş (smirk)",
+"prompt": "a photo of a woman with a smirk"
+},
+{
+"category": "İfade",
+"label": "Kahkaha",
+"prompt": "a photo of a woman with laughing"
+},
+{
+"category": "İfade",
+"label": "Ciddi ifade",
+"prompt": "a photo of a woman with a serious expression"
+},
+{
+"category": "İfade",
+"label": "Nötr ifade",
+"prompt": "a photo of a woman with a neutral expression"
+},
+{
+"category": "İfade",
+"label": "Yoğun bakış",
+"prompt": "a photo of a woman with an intense gaze"
+},
+{
+"category": "İfade",
+"label": "Baştan çıkarıcı ifade",
+"prompt": "a photo of a woman with a seductive expression"
+},
+{
+"category": "İfade",
+"label": "Oyuncu ifade",
+"prompt": "a photo of a woman with a playful expression"
+},
+{
+"category": "İfade",
+"label": "Utangaç ifade",
+"prompt": "a photo of a woman with a shy expression"
+},
+{
+"category": "İfade",
+"label": "Masum ifade",
+"prompt": "a photo of a woman with an innocent expression"
+},
+{
+"category": "İfade",
+"label": "Kendinden emin ifade",
+"prompt": "a photo of a woman with a confident expression"
+},
+{
+"category": "İfade",
+"label": "Soğuk mesafeli ifade",
+"prompt": "a photo of a woman with a cold distant expression"
+},
+{
+"category": "İfade",
+"label": "Gizemli ifade",
+"prompt": "a photo of a woman with a mysterious expression"
+},
+{
+"category": "İfade",
+"label": "Melankolik ifade",
+"prompt": "a photo of a woman with a melancholic expression"
+},
+{
+"category": "İfade",
+"label": "Rüya gibi dalgın ifade",
+"prompt": "a photo of a woman with a dreamy expression"
+},
+{
+"category": "İfade",
+"label": "Şaşkın ifade",
+"prompt": "a photo of a woman with a surprised expression"
+},
+{
+"category": "İfade",
+"label": "Dudak büzme",
+"prompt": "a photo of a woman with pouting lips"
+},
+{
+"category": "İfade",
+"label": "Sakin ifade",
+"prompt": "a photo of a woman with a calm serene expression"
+},
+{
+"category": "İfade",
+"label": "Sert ifade",
+"prompt": "a photo of a woman with a fierce expression"
+},
+{
+"category": "İfade",
+"label": "Nazik ifade",
+"prompt": "a photo of a woman with a kind gentle expression"
+},
+{
+"category": "İfade",
+"label": "Muzip ifade",
+"prompt": "a photo of a woman with a mischievous expression"
+},
+{
+"category": "İfade",
+"label": "Sıkılmış ifade",
+"prompt": "a photo of a woman with a bored expression"
+},
+{
+"category": "İfade",
+"label": "Kibirli ifade",
+"prompt": "a photo of a woman with an arrogant expression"
+},
+{
+"category": "Poz",
+"label": "Kameraya bakıyor",
+"prompt": "a photo of a woman looking directly at the camera"
+},
+{
+"category": "Poz",
+"label": "Başka yere bakıyor",
+"prompt": "a photo of a woman looking away from the camera"
+},
+{
+"category": "Poz",
+"label": "Profilden",
+"prompt": "a photo of a woman in profile view"
+},
+{
+"category": "Poz",
+"label": "Üç çeyrek açı",
+"prompt": "a photo of a woman in three-quarter view"
+},
+{
+"category": "Poz",
+"label": "Başı yana eğik",
+"prompt": "a photo of a woman with her head tilted"
+},
+{
+"category": "Poz",
+"label": "Yukarı bakıyor",
+"prompt": "a photo of a woman looking up"
+},
+{
+"category": "Poz",
+"label": "Aşağı bakıyor",
+"prompt": "a photo of a woman looking down"
+},
+{
+"category": "Poz",
+"label": "Omuz üstünden bakış",
+"prompt": "a photo of a woman looking over her shoulder"
+},
+{
+"category": "Poz",
+"label": "Yakın plan yüz",
+"prompt": "a photo of a woman in an extreme close-up of her face"
+},
+{
+"category": "Poz",
+"label": "Eli yüzünde",
+"prompt": "a photo of a woman with her hand on her face"
+},
+{
+"category": "Poz",
+"label": "Çenesi yukarıda",
+"prompt": "a photo of a woman with her chin raised"
+},
+{
+"category": "Yaş izlenimi",
+"label": "Yirmilerin başı",
+"prompt": "a photo of a woman in her early twenties"
+},
+{
+"category": "Yaş izlenimi",
+"label": "Yirmilerin ortası",
+"prompt": "a photo of a woman in her mid twenties"
+},
+{
+"category": "Yaş izlenimi",
+"label": "Yirmilerin sonu",
+"prompt": "a photo of a woman in her late twenties"
+},
+{
+"category": "Yaş izlenimi",
+"label": "Otuzlar",
+"prompt": "a photo of a woman in her thirties"
+},
+{
+"category": "Yaş izlenimi",
+"label": "Kırklar",
+"prompt": "a photo of a woman in her forties"
+},
+{
+"category": "Yaş izlenimi",
+"label": "Ellili yaşlar",
+"prompt": "a photo of a woman in her fifties"
+},
+{
+"category": "Yaş izlenimi",
+"label": "Genç görünümlü",
+"prompt": "a photo of a youthful looking adult woman"
+},
+{
+"category": "Yaş izlenimi",
+"label": "Olgun görünümlü",
+"prompt": "a photo of a mature looking woman"
+},
+{
+"category": "Tarz",
+"label": "Yan komşu kızı",
+"prompt": "a photo of a woman with a girl next door look"
+},
+{
+"category": "Tarz",
+"label": "Zarif",
+"prompt": "a photo of a woman with a elegant look"
+},
+{
+"category": "Tarz",
+"label": "Klas",
+"prompt": "a photo of a woman with a classy look"
+},
+{
+"category": "Tarz",
+"label": "Sofistike",
+"prompt": "a photo of a woman with a sophisticated look"
+},
+{
+"category": "Tarz",
+"label": "Göz alıcı",
+"prompt": "a photo of a woman with a glamorous look"
+},
+{
+"category": "Tarz",
+"label": "Aykırı (edgy)",
+"prompt": "a photo of a woman with a edgy look"
+},
+{
+"category": "Tarz",
+"label": "Gotik",
+"prompt": "a photo of a woman with a gothic look"
+},
+{
+"category": "Tarz",
+"label": "Punk",
+"prompt": "a photo of a woman with a punk look"
+},
+{
+"category": "Tarz",
+"label": "Grunge",
+"prompt": "a photo of a woman with a grunge look"
+},
+{
+"category": "Tarz",
+"label": "Bohem",
+"prompt": "a photo of a woman with a bohemian look"
+},
+{
+"category": "Tarz",
+"label": "Hippi",
+"prompt": "a photo of a woman with a hippie look"
+},
+{
+"category": "Tarz",
+"label": "Sportif",
+"prompt": "a photo of a woman with a sporty look"
+},
+{
+"category": "Tarz",
+"label": "Preppy",
+"prompt": "a photo of a woman with a preppy look"
+},
+{
+"category": "Tarz",
+"label": "Minimalist",
+"prompt": "a photo of a woman with a minimalist look"
+},
+{
+"category": "Tarz",
+"label": "Vintage",
+"prompt": "a photo of a woman with a vintage look"
+},
+{
+"category": "Tarz",
+"label": "50'ler pin-up",
+"prompt": "a photo of a woman with a 1950s pin-up look"
+},
+{
+"category": "Tarz",
+"label": "90'lar",
+"prompt": "a photo of a woman with a 1990s look"
+},
+{
+"category": "Tarz",
+"label": "Y2K",
+"prompt": "a photo of a woman with a y2k look"
+},
+{
+"category": "Tarz",
+"label": "Cottagecore",
+"prompt": "a photo of a woman with a cottagecore look"
+},
+{
+"category": "Tarz",
+"label": "Dark academia",
+"prompt": "a photo of a woman with a dark academia look"
+},
+{
+"category": "Tarz",
+"label": "Erkeksi (tomboy)",
+"prompt": "a photo of a woman with a tomboy look"
+},
+{
+"category": "Tarz",
+"label": "Androjen",
+"prompt": "a photo of a woman with a androgynous look"
+},
+{
+"category": "Tarz",
+"label": "Çok feminen",
+"prompt": "a photo of a woman with a very feminine look"
+},
+{
+"category": "Tarz",
+"label": "Sevimli",
+"prompt": "a photo of a woman with a cute look"
+},
+{
+"category": "Tarz",
+"label": "Seksi",
+"prompt": "a photo of a woman with a sexy look"
+},
+{
+"category": "Tarz",
+"label": "Ateşli bakışlı",
+"prompt": "a photo of a woman with a sultry look"
+},
+{
+"category": "Tarz",
+"label": "Temiz yüzlü (wholesome)",
+"prompt": "a photo of a woman with a wholesome look"
+},
+{
+"category": "Tarz",
+"label": "İnek (nerdy)",
+"prompt": "a photo of a woman with a nerdy look"
+},
+{
+"category": "Tarz",
+"label": "Sanatçı ruhlu",
+"prompt": "a photo of a woman with a artistic look"
+},
+{
+"category": "Tarz",
+"label": "Alternatif",
+"prompt": "a photo of a woman with a alternative look"
+},
+{
+"category": "Tarz",
+"label": "Rockçı",
+"prompt": "a photo of a woman with a rocker look"
+},
+{
+"category": "Tarz",
+"label": "Manken gibi",
+"prompt": "a photo of a woman with a model-like look"
+},
+{
+"category": "Tarz",
+"label": "Yüksek moda",
+"prompt": "a photo of a woman with a high fashion look"
+},
+{
+"category": "Tarz",
+"label": "İş kadını",
+"prompt": "a photo of a woman with a business professional look"
+},
+{
+"category": "Tarz",
+"label": "Zengin lüks",
+"prompt": "a photo of a woman with a rich and luxurious look"
+},
+{
+"category": "Tarz",
+"label": "Toprak/doğal",
+"prompt": "a photo of a woman with a natural earthy look"
+},
+{
+"category": "Tarz",
+"label": "Plaj",
+"prompt": "a photo of a woman with a beach look"
+},
+{
+"category": "Tarz",
+"label": "Siberpunk",
+"prompt": "a photo of a woman with a cyberpunk look"
+},
+{
+"category": "Tarz",
+"label": "K-pop tarzı",
+"prompt": "a photo of a woman with a k-pop idol look"
+},
+{
+"category": "Tarz",
+"label": "Femme fatale",
+"prompt": "a photo of a woman with a femme fatale look"
+},
+{
+"category": "Aksesuar",
+"label": "Gözlük",
+"prompt": "a photo of a woman wearing glasses"
+},
+{
+"category": "Aksesuar",
+"label": "Yuvarlak gözlük",
+"prompt": "a photo of a woman wearing round glasses"
+},
+{
+"category": "Aksesuar",
+"label": "Güneş gözlüğü",
+"prompt": "a photo of a woman wearing sunglasses"
+},
+{
+"category": "Aksesuar",
+"label": "Küpe",
+"prompt": "a photo of a woman wearing earrings"
+},
+{
+"category": "Aksesuar",
+"label": "Halka küpe",
+"prompt": "a photo of a woman wearing hoop earrings"
+},
+{
+"category": "Aksesuar",
+"label": "Kolye",
+"prompt": "a photo of a woman wearing a necklace"
+},
+{
+"category": "Aksesuar",
+"label": "Choker",
+"prompt": "a photo of a woman wearing a choker"
+},
+{
+"category": "Aksesuar",
+"label": "Şapka",
+"prompt": "a photo of a woman wearing a hat"
+},
+{
+"category": "Aksesuar",
+"label": "Bere",
+"prompt": "a photo of a woman wearing a beanie"
+},
+{
+"category": "Aksesuar",
+"label": "Saç bandı",
+"prompt": "a photo of a woman wearing a headband"
+},
+{
+"category": "Aksesuar",
+"label": "Saç tokası",
+"prompt": "a photo of a woman wearing a hair clip"
+},
+{
+"category": "Aksesuar",
+"label": "Saçında çiçek",
+"prompt": "a photo of a woman with a flower in her hair"
+},
+{
+"category": "Aksesuar",
+"label": "Eşarp",
+"prompt": "a photo of a woman wearing a scarf"
+},
+{
+"category": "Aksesuar",
+"label": "Kulaklık",
+"prompt": "a photo of a woman wearing headphones"
+},
+{
+"category": "Giyim",
+"label": "Omzu açık kıyafet",
+"prompt": "a photo of a woman wearing an off-shoulder top"
+},
+{
+"category": "Giyim",
+"label": "Derin dekolte",
+"prompt": "a photo of a woman wearing a low neckline"
+},
+{
+"category": "Giyim",
+"label": "Balıkçı yaka",
+"prompt": "a photo of a woman wearing a turtleneck"
+},
+{
+"category": "Giyim",
+"label": "Kapüşonlu",
+"prompt": "a photo of a woman wearing a hoodie"
+},
+{
+"category": "Giyim",
+"label": "Blazer",
+"prompt": "a photo of a woman wearing a blazer"
+},
+{
+"category": "Giyim",
+"label": "Elbise",
+"prompt": "a photo of a woman wearing a dress"
+},
+{
+"category": "Giyim",
+"label": "Tişört",
+"prompt": "a photo of a woman wearing a t-shirt"
+},
+{
+"category": "Giyim",
+"label": "Deri ceket",
+"prompt": "a photo of a woman wearing a leather jacket"
+},
+{
+"category": "Giyim",
+"label": "Kazak",
+"prompt": "a photo of a woman wearing a sweater"
+},
+{
+"category": "Giyim",
+"label": "Gömlek",
+"prompt": "a photo of a woman wearing a button-up shirt"
+},
+{
+"category": "Giyim",
+"label": "Askılı üst",
+"prompt": "a photo of a woman wearing a tank top"
+},
+{
+"category": "Giyim",
+"label": "Gece elbisesi",
+"prompt": "a photo of a woman wearing an evening gown"
+},
+{
+"category": "Giyim",
+"label": "Spor kıyafet",
+"prompt": "a photo of a woman wearing athletic wear"
+},
+{
+"category": "Giyim",
+"label": "Bikini",
+"prompt": "a photo of a woman wearing a bikini"
+},
+{
+"category": "Giyim",
+"label": "İç çamaşırı",
+"prompt": "a photo of a woman wearing lingerie"
+},
+{
+"category": "Giyim",
+"label": "Siyah kıyafet",
+"prompt": "a photo of a woman wearing all black"
+},
+{
+"category": "Giyim",
+"label": "Beyaz kıyafet",
+"prompt": "a photo of a woman wearing white clothes"
+},
+{
+"category": "Giyim",
+"label": "Renkli kıyafet",
+"prompt": "a photo of a woman wearing colorful clothes"
+},
+{
+"category": "Vücut",
+"label": "İnce yapılı",
+"prompt": "a photo of a slim woman"
+},
+{
+"category": "Vücut",
+"label": "Minyon",
+"prompt": "a photo of a petite woman"
+},
+{
+"category": "Vücut",
+"label": "Atletik",
+"prompt": "a photo of a athletic woman"
+},
+{
+"category": "Vücut",
+"label": "Fit",
+"prompt": "a photo of a toned and fit woman"
+},
+{
+"category": "Vücut",
+"label": "Kıvrımlı",
+"prompt": "a photo of a curvy woman"
+},
+{
+"category": "Vücut",
+"label": "Dolgun hatlı",
+"prompt": "a photo of a voluptuous woman"
+},
+{
+"category": "Vücut",
+"label": "Kum saati",
+"prompt": "a photo of a hourglass figure woman"
+},
+{
+"category": "Vücut",
+"label": "Etli butlu",
+"prompt": "a photo of a thick woman"
+},
+{
+"category": "Vücut",
+"label": "Büyük beden",
+"prompt": "a photo of a plus-size woman"
+},
+{
+"category": "Vücut",
+"label": "Uzun boylu",
+"prompt": "a photo of a tall woman"
+},
+{
+"category": "Vücut",
+"label": "Uzun bacaklı",
+"prompt": "a photo of a long-legged woman"
+},
+{
+"category": "Vücut",
+"label": "İnce belli",
+"prompt": "a photo of a small-waisted woman"
+},
+{
+"category": "Vücut",
+"label": "Geniş kalçalı",
+"prompt": "a photo of a wide-hipped woman"
+},
+{
+"category": "Vücut",
+"label": "Büyük göğüslü",
+"prompt": "a photo of a large-busted woman"
+},
+{
+"category": "Vücut",
+"label": "Küçük göğüslü",
+"prompt": "a photo of a small-busted woman"
+},
+{
+"category": "Vücut",
+"label": "Kaslı",
+"prompt": "a photo of a muscular woman"
+},
+{
+"category": "Fotoğraf",
+"label": "Stüdyo ışığı",
+"prompt": "a photo of a woman with studio lighting"
+},
+{
+"category": "Fotoğraf",
+"label": "Doğal ışık",
+"prompt": "a photo of a woman in natural light"
+},
+{
+"category": "Fotoğraf",
+"label": "Altın saat ışığı",
+"prompt": "a photo of a woman in golden hour light"
+},
+{
+"category": "Fotoğraf",
+"label": "Dramatik gölgeler",
+"prompt": "a photo of a woman with dramatic shadows"
+},
+{
+"category": "Fotoğraf",
+"label": "Yumuşak odak",
+"prompt": "a photo of a woman in soft focus"
+},
+{
+"category": "Fotoğraf",
+"label": "Yüksek kontrast",
+"prompt": "a photo of a woman with high contrast"
+},
+{
+"category": "Fotoğraf",
+"label": "Siyah beyaz",
+"prompt": "a photo of a woman in black and white"
+},
+{
+"category": "Fotoğraf",
+"label": "Sıcak tonlar",
+"prompt": "a photo of a woman with warm color tones"
+},
+{
+"category": "Fotoğraf",
+"label": "Soğuk tonlar",
+"prompt": "a photo of a woman with cool color tones"
+},
+{
+"category": "Fotoğraf",
+"label": "Profesyonel çekim",
+"prompt": "a photo of a woman from a professional photoshoot"
+},
+{
+"category": "Fotoğraf",
+"label": "Doğal an (candid)",
+"prompt": "a photo of a woman as a candid snapshot"
+},
+{
+"category": "Fotoğraf",
+"label": "Selfie",
+"prompt": "a photo of a woman as a selfie"
+},
+{
+"category": "Fotoğraf",
+"label": "Kırmızı halı",
+"prompt": "a photo of a woman on the red carpet"
+},
+{
+"category": "Fotoğraf",
+"label": "Dış mekân",
+"prompt": "a photo of a woman outdoors"
+},
+{
+"category": "Fotoğraf",
+"label": "İç mekân",
+"prompt": "a photo of a woman indoors"
+},
+{
+"category": "Fotoğraf",
+"label": "Düz arka plan",
+"prompt": "a photo of a woman against a plain background"
+},
+{
+"category": "Fotoğraf",
+"label": "Bulanık arka plan",
+"prompt": "a photo of a woman with a blurry background"
+},
+{
+"category": "Fotoğraf",
+"label": "Film greni",
+"prompt": "a photo of a woman with film grain"
+},
+{
+"category": "Fotoğraf",
+"label": "Yüksek çözünürlük",
+"prompt": "a photo of a woman in high resolution"
+},
+{
+"category": "Fotoğraf",
+"label": "Neon ışık",
+"prompt": "a photo of a woman lit by neon lights"
+},
+{
+"category": "Genel izlenim",
+"label": "Güzel",
+"prompt": "a photo of a woman who is beautiful"
+},
+{
+"category": "Genel izlenim",
+"label": "Tatlı",
+"prompt": "a photo of a woman who is sweet"
+},
+{
+"category": "Genel izlenim",
+"label": "Hoş",
+"prompt": "a photo of a woman who is pretty"
+},
+{
+"category": "Genel izlenim",
+"label": "Ateşli",
+"prompt": "a photo of a woman who is hot"
+},
+{
+"category": "Genel izlenim",
+"label": "Büyüleyici",
+"prompt": "a photo of a woman who is stunning"
+},
+{
+"category": "Genel izlenim",
+"label": "Yaklaşılabilir",
+"prompt": "a photo of a woman who is approachable"
+},
+{
+"category": "Genel izlenim",
+"label": "Göz korkutucu",
+"prompt": "a photo of a woman who is intimidating"
+},
+{
+"category": "Genel izlenim",
+"label": "Sıra dışı güzellik",
+"prompt": "a photo of a woman who is unconventionally attractive"
+},
+{
+"category": "Genel izlenim",
+"label": "Klasik güzellik",
+"prompt": "a photo of a woman who is a classic beauty"
+},
+{
+"category": "Genel izlenim",
+"label": "Sıradan görünümlü",
+"prompt": "a photo of a woman who is ordinary looking"
+},
+{
+"category": "Genel izlenim",
+"label": "Havalı",
+"prompt": "a photo of a woman who is cool"
+},
+{
+"category": "Genel izlenim",
+"label": "Zeki görünümlü",
+"prompt": "a photo of a woman who is intelligent looking"
+},
+{
+"category": "Genel izlenim",
+"label": "Sağlıklı görünümlü",
+"prompt": "a photo of a woman who is healthy looking"
+},
+{
+"category": "Genel izlenim",
+"label": "Yorgun görünümlü",
+"prompt": "a photo of a woman who is tired looking"
+},
+{
+"category": "Genel izlenim",
+"label": "Taze/dinç",
+"prompt": "a photo of a woman who is fresh-faced"
+},
+{
+"category": "Genel izlenim",
+"label": "Asil görünümlü",
+"prompt": "a photo of a woman who is regal"
+},
+{
+"category": "Genel izlenim",
+"label": "Tehlikeli görünümlü",
+"prompt": "a photo of a woman who is dangerous looking"
+},
+{
+"category": "Genel izlenim",
+"label": "Sıcakkanlı görünümlü",
+"prompt": "a photo of a woman who is warm and friendly looking"
+},
+{
+"category": "Genel izlenim",
+"label": "Ulaşılmaz görünümlü",
+"prompt": "a photo of a woman who is unattainable looking"
+},
+{
+"category": "Genel izlenim",
+"label": "Doğal güzellik",
+"prompt": "a photo of a woman who is a natural beauty"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Siyah, çok kısa saç",
+"prompt": "a photo of a woman with very short black hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Siyah, kısa saç",
+"prompt": "a photo of a woman with short black hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Siyah, omuz hizası saç",
+"prompt": "a photo of a woman with shoulder-length black hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Siyah, uzun saç",
+"prompt": "a photo of a woman with long black hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Siyah, çok uzun saç",
+"prompt": "a photo of a woman with very long black hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Siyah, bob kesim saç",
+"prompt": "a photo of a woman with bob cut black hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Koyu kahve, çok kısa saç",
+"prompt": "a photo of a woman with very short dark brown hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Koyu kahve, kısa saç",
+"prompt": "a photo of a woman with short dark brown hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Koyu kahve, omuz hizası saç",
+"prompt": "a photo of a woman with shoulder-length dark brown hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Koyu kahve, uzun saç",
+"prompt": "a photo of a woman with long dark brown hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Koyu kahve, çok uzun saç",
+"prompt": "a photo of a woman with very long dark brown hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Koyu kahve, bob kesim saç",
+"prompt": "a photo of a woman with bob cut dark brown hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Açık kahve, çok kısa saç",
+"prompt": "a photo of a woman with very short light brown hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Açık kahve, kısa saç",
+"prompt": "a photo of a woman with short light brown hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Açık kahve, omuz hizası saç",
+"prompt": "a photo of a woman with shoulder-length light brown hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Açık kahve, uzun saç",
+"prompt": "a photo of a woman with long light brown hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Açık kahve, çok uzun saç",
+"prompt": "a photo of a woman with very long light brown hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Açık kahve, bob kesim saç",
+"prompt": "a photo of a woman with bob cut light brown hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Kestane, çok kısa saç",
+"prompt": "a photo of a woman with very short chestnut hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Kestane, kısa saç",
+"prompt": "a photo of a woman with short chestnut hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Kestane, omuz hizası saç",
+"prompt": "a photo of a woman with shoulder-length chestnut hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Kestane, uzun saç",
+"prompt": "a photo of a woman with long chestnut hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Kestane, çok uzun saç",
+"prompt": "a photo of a woman with very long chestnut hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Kestane, bob kesim saç",
+"prompt": "a photo of a woman with bob cut chestnut hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Sarı, çok kısa saç",
+"prompt": "a photo of a woman with very short blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Sarı, kısa saç",
+"prompt": "a photo of a woman with short blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Sarı, omuz hizası saç",
+"prompt": "a photo of a woman with shoulder-length blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Sarı, uzun saç",
+"prompt": "a photo of a woman with long blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Sarı, çok uzun saç",
+"prompt": "a photo of a woman with very long blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Sarı, bob kesim saç",
+"prompt": "a photo of a woman with bob cut blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Platin sarı, çok kısa saç",
+"prompt": "a photo of a woman with very short platinum blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Platin sarı, kısa saç",
+"prompt": "a photo of a woman with short platinum blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Platin sarı, omuz hizası saç",
+"prompt": "a photo of a woman with shoulder-length platinum blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Platin sarı, uzun saç",
+"prompt": "a photo of a woman with long platinum blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Platin sarı, çok uzun saç",
+"prompt": "a photo of a woman with very long platinum blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Platin sarı, bob kesim saç",
+"prompt": "a photo of a woman with bob cut platinum blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Bal sarısı, çok kısa saç",
+"prompt": "a photo of a woman with very short honey blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Bal sarısı, kısa saç",
+"prompt": "a photo of a woman with short honey blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Bal sarısı, omuz hizası saç",
+"prompt": "a photo of a woman with shoulder-length honey blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Bal sarısı, uzun saç",
+"prompt": "a photo of a woman with long honey blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Bal sarısı, çok uzun saç",
+"prompt": "a photo of a woman with very long honey blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Bal sarısı, bob kesim saç",
+"prompt": "a photo of a woman with bob cut honey blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Kızıl, çok kısa saç",
+"prompt": "a photo of a woman with very short red hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Kızıl, kısa saç",
+"prompt": "a photo of a woman with short red hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Kızıl, omuz hizası saç",
+"prompt": "a photo of a woman with shoulder-length red hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Kızıl, uzun saç",
+"prompt": "a photo of a woman with long red hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Kızıl, çok uzun saç",
+"prompt": "a photo of a woman with very long red hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Kızıl, bob kesim saç",
+"prompt": "a photo of a woman with bob cut red hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Bakır, çok kısa saç",
+"prompt": "a photo of a woman with very short copper hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Bakır, kısa saç",
+"prompt": "a photo of a woman with short copper hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Bakır, omuz hizası saç",
+"prompt": "a photo of a woman with shoulder-length copper hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Bakır, uzun saç",
+"prompt": "a photo of a woman with long copper hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Bakır, çok uzun saç",
+"prompt": "a photo of a woman with very long copper hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Bakır, bob kesim saç",
+"prompt": "a photo of a woman with bob cut copper hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Siyah, düz saç",
+"prompt": "a photo of a woman with straight black hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Siyah, dalgalı saç",
+"prompt": "a photo of a woman with wavy black hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Siyah, kıvırcık saç",
+"prompt": "a photo of a woman with curly black hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Siyah, sıkı kıvırcık saç",
+"prompt": "a photo of a woman with tightly coiled black hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Koyu kahve, düz saç",
+"prompt": "a photo of a woman with straight dark brown hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Koyu kahve, dalgalı saç",
+"prompt": "a photo of a woman with wavy dark brown hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Koyu kahve, kıvırcık saç",
+"prompt": "a photo of a woman with curly dark brown hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Koyu kahve, sıkı kıvırcık saç",
+"prompt": "a photo of a woman with tightly coiled dark brown hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Açık kahve, düz saç",
+"prompt": "a photo of a woman with straight light brown hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Açık kahve, dalgalı saç",
+"prompt": "a photo of a woman with wavy light brown hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Açık kahve, kıvırcık saç",
+"prompt": "a photo of a woman with curly light brown hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Açık kahve, sıkı kıvırcık saç",
+"prompt": "a photo of a woman with tightly coiled light brown hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Kestane, düz saç",
+"prompt": "a photo of a woman with straight chestnut hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Kestane, dalgalı saç",
+"prompt": "a photo of a woman with wavy chestnut hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Kestane, kıvırcık saç",
+"prompt": "a photo of a woman with curly chestnut hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Kestane, sıkı kıvırcık saç",
+"prompt": "a photo of a woman with tightly coiled chestnut hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Sarı, düz saç",
+"prompt": "a photo of a woman with straight blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Sarı, dalgalı saç",
+"prompt": "a photo of a woman with wavy blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Sarı, kıvırcık saç",
+"prompt": "a photo of a woman with curly blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Sarı, sıkı kıvırcık saç",
+"prompt": "a photo of a woman with tightly coiled blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Platin sarı, düz saç",
+"prompt": "a photo of a woman with straight platinum blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Platin sarı, dalgalı saç",
+"prompt": "a photo of a woman with wavy platinum blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Platin sarı, kıvırcık saç",
+"prompt": "a photo of a woman with curly platinum blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Platin sarı, sıkı kıvırcık saç",
+"prompt": "a photo of a woman with tightly coiled platinum blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Bal sarısı, düz saç",
+"prompt": "a photo of a woman with straight honey blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Bal sarısı, dalgalı saç",
+"prompt": "a photo of a woman with wavy honey blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Bal sarısı, kıvırcık saç",
+"prompt": "a photo of a woman with curly honey blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Bal sarısı, sıkı kıvırcık saç",
+"prompt": "a photo of a woman with tightly coiled honey blonde hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Kızıl, düz saç",
+"prompt": "a photo of a woman with straight red hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Kızıl, dalgalı saç",
+"prompt": "a photo of a woman with wavy red hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Kızıl, kıvırcık saç",
+"prompt": "a photo of a woman with curly red hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Kızıl, sıkı kıvırcık saç",
+"prompt": "a photo of a woman with tightly coiled red hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Bakır, düz saç",
+"prompt": "a photo of a woman with straight copper hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Bakır, dalgalı saç",
+"prompt": "a photo of a woman with wavy copper hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Bakır, kıvırcık saç",
+"prompt": "a photo of a woman with curly copper hair"
+},
+{
+"category": "Saç kombinasyonu",
+"label": "Bakır, sıkı kıvırcık saç",
+"prompt": "a photo of a woman with tightly coiled copper hair"
+},
+{
+"category": "Ten + saç",
+"label": "Çok açık ten + siyah saç",
+"prompt": "a photo of a woman with very pale skin and black hair"
+},
+{
+"category": "Ten + saç",
+"label": "Çok açık ten + koyu kahve saç",
+"prompt": "a photo of a woman with very pale skin and dark brown hair"
+},
+{
+"category": "Ten + saç",
+"label": "Çok açık ten + açık kahve saç",
+"prompt": "a photo of a woman with very pale skin and light brown hair"
+},
+{
+"category": "Ten + saç",
+"label": "Çok açık ten + kestane saç",
+"prompt": "a photo of a woman with very pale skin and chestnut hair"
+},
+{
+"category": "Ten + saç",
+"label": "Çok açık ten + sarı saç",
+"prompt": "a photo of a woman with very pale skin and blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Çok açık ten + platin sarı saç",
+"prompt": "a photo of a woman with very pale skin and platinum blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Çok açık ten + bal sarısı saç",
+"prompt": "a photo of a woman with very pale skin and honey blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Çok açık ten + kızıl saç",
+"prompt": "a photo of a woman with very pale skin and red hair"
+},
+{
+"category": "Ten + saç",
+"label": "Çok açık ten + bakır saç",
+"prompt": "a photo of a woman with very pale skin and copper hair"
+},
+{
+"category": "Ten + saç",
+"label": "Porselen ten + siyah saç",
+"prompt": "a photo of a woman with porcelain skin and black hair"
+},
+{
+"category": "Ten + saç",
+"label": "Porselen ten + koyu kahve saç",
+"prompt": "a photo of a woman with porcelain skin and dark brown hair"
+},
+{
+"category": "Ten + saç",
+"label": "Porselen ten + açık kahve saç",
+"prompt": "a photo of a woman with porcelain skin and light brown hair"
+},
+{
+"category": "Ten + saç",
+"label": "Porselen ten + kestane saç",
+"prompt": "a photo of a woman with porcelain skin and chestnut hair"
+},
+{
+"category": "Ten + saç",
+"label": "Porselen ten + sarı saç",
+"prompt": "a photo of a woman with porcelain skin and blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Porselen ten + platin sarı saç",
+"prompt": "a photo of a woman with porcelain skin and platinum blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Porselen ten + bal sarısı saç",
+"prompt": "a photo of a woman with porcelain skin and honey blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Porselen ten + kızıl saç",
+"prompt": "a photo of a woman with porcelain skin and red hair"
+},
+{
+"category": "Ten + saç",
+"label": "Porselen ten + bakır saç",
+"prompt": "a photo of a woman with porcelain skin and copper hair"
+},
+{
+"category": "Ten + saç",
+"label": "Açık ten + siyah saç",
+"prompt": "a photo of a woman with fair skin and black hair"
+},
+{
+"category": "Ten + saç",
+"label": "Açık ten + koyu kahve saç",
+"prompt": "a photo of a woman with fair skin and dark brown hair"
+},
+{
+"category": "Ten + saç",
+"label": "Açık ten + açık kahve saç",
+"prompt": "a photo of a woman with fair skin and light brown hair"
+},
+{
+"category": "Ten + saç",
+"label": "Açık ten + kestane saç",
+"prompt": "a photo of a woman with fair skin and chestnut hair"
+},
+{
+"category": "Ten + saç",
+"label": "Açık ten + sarı saç",
+"prompt": "a photo of a woman with fair skin and blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Açık ten + platin sarı saç",
+"prompt": "a photo of a woman with fair skin and platinum blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Açık ten + bal sarısı saç",
+"prompt": "a photo of a woman with fair skin and honey blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Açık ten + kızıl saç",
+"prompt": "a photo of a woman with fair skin and red hair"
+},
+{
+"category": "Ten + saç",
+"label": "Açık ten + bakır saç",
+"prompt": "a photo of a woman with fair skin and copper hair"
+},
+{
+"category": "Ten + saç",
+"label": "Açık zeytin ten + siyah saç",
+"prompt": "a photo of a woman with light olive skin and black hair"
+},
+{
+"category": "Ten + saç",
+"label": "Açık zeytin ten + koyu kahve saç",
+"prompt": "a photo of a woman with light olive skin and dark brown hair"
+},
+{
+"category": "Ten + saç",
+"label": "Açık zeytin ten + açık kahve saç",
+"prompt": "a photo of a woman with light olive skin and light brown hair"
+},
+{
+"category": "Ten + saç",
+"label": "Açık zeytin ten + kestane saç",
+"prompt": "a photo of a woman with light olive skin and chestnut hair"
+},
+{
+"category": "Ten + saç",
+"label": "Açık zeytin ten + sarı saç",
+"prompt": "a photo of a woman with light olive skin and blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Açık zeytin ten + platin sarı saç",
+"prompt": "a photo of a woman with light olive skin and platinum blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Açık zeytin ten + bal sarısı saç",
+"prompt": "a photo of a woman with light olive skin and honey blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Açık zeytin ten + kızıl saç",
+"prompt": "a photo of a woman with light olive skin and red hair"
+},
+{
+"category": "Ten + saç",
+"label": "Açık zeytin ten + bakır saç",
+"prompt": "a photo of a woman with light olive skin and copper hair"
+},
+{
+"category": "Ten + saç",
+"label": "Zeytin ten + siyah saç",
+"prompt": "a photo of a woman with olive skin and black hair"
+},
+{
+"category": "Ten + saç",
+"label": "Zeytin ten + koyu kahve saç",
+"prompt": "a photo of a woman with olive skin and dark brown hair"
+},
+{
+"category": "Ten + saç",
+"label": "Zeytin ten + açık kahve saç",
+"prompt": "a photo of a woman with olive skin and light brown hair"
+},
+{
+"category": "Ten + saç",
+"label": "Zeytin ten + kestane saç",
+"prompt": "a photo of a woman with olive skin and chestnut hair"
+},
+{
+"category": "Ten + saç",
+"label": "Zeytin ten + sarı saç",
+"prompt": "a photo of a woman with olive skin and blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Zeytin ten + platin sarı saç",
+"prompt": "a photo of a woman with olive skin and platinum blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Zeytin ten + bal sarısı saç",
+"prompt": "a photo of a woman with olive skin and honey blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Zeytin ten + kızıl saç",
+"prompt": "a photo of a woman with olive skin and red hair"
+},
+{
+"category": "Ten + saç",
+"label": "Zeytin ten + bakır saç",
+"prompt": "a photo of a woman with olive skin and copper hair"
+},
+{
+"category": "Ten + saç",
+"label": "Altın ten + siyah saç",
+"prompt": "a photo of a woman with golden skin and black hair"
+},
+{
+"category": "Ten + saç",
+"label": "Altın ten + koyu kahve saç",
+"prompt": "a photo of a woman with golden skin and dark brown hair"
+},
+{
+"category": "Ten + saç",
+"label": "Altın ten + açık kahve saç",
+"prompt": "a photo of a woman with golden skin and light brown hair"
+},
+{
+"category": "Ten + saç",
+"label": "Altın ten + kestane saç",
+"prompt": "a photo of a woman with golden skin and chestnut hair"
+},
+{
+"category": "Ten + saç",
+"label": "Altın ten + sarı saç",
+"prompt": "a photo of a woman with golden skin and blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Altın ten + platin sarı saç",
+"prompt": "a photo of a woman with golden skin and platinum blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Altın ten + bal sarısı saç",
+"prompt": "a photo of a woman with golden skin and honey blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Altın ten + kızıl saç",
+"prompt": "a photo of a woman with golden skin and red hair"
+},
+{
+"category": "Ten + saç",
+"label": "Altın ten + bakır saç",
+"prompt": "a photo of a woman with golden skin and copper hair"
+},
+{
+"category": "Ten + saç",
+"label": "Bronz ten + siyah saç",
+"prompt": "a photo of a woman with tanned skin and black hair"
+},
+{
+"category": "Ten + saç",
+"label": "Bronz ten + koyu kahve saç",
+"prompt": "a photo of a woman with tanned skin and dark brown hair"
+},
+{
+"category": "Ten + saç",
+"label": "Bronz ten + açık kahve saç",
+"prompt": "a photo of a woman with tanned skin and light brown hair"
+},
+{
+"category": "Ten + saç",
+"label": "Bronz ten + kestane saç",
+"prompt": "a photo of a woman with tanned skin and chestnut hair"
+},
+{
+"category": "Ten + saç",
+"label": "Bronz ten + sarı saç",
+"prompt": "a photo of a woman with tanned skin and blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Bronz ten + platin sarı saç",
+"prompt": "a photo of a woman with tanned skin and platinum blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Bronz ten + bal sarısı saç",
+"prompt": "a photo of a woman with tanned skin and honey blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Bronz ten + kızıl saç",
+"prompt": "a photo of a woman with tanned skin and red hair"
+},
+{
+"category": "Ten + saç",
+"label": "Bronz ten + bakır saç",
+"prompt": "a photo of a woman with tanned skin and copper hair"
+},
+{
+"category": "Ten + saç",
+"label": "Esmer ten + siyah saç",
+"prompt": "a photo of a woman with brown skin and black hair"
+},
+{
+"category": "Ten + saç",
+"label": "Esmer ten + koyu kahve saç",
+"prompt": "a photo of a woman with brown skin and dark brown hair"
+},
+{
+"category": "Ten + saç",
+"label": "Esmer ten + açık kahve saç",
+"prompt": "a photo of a woman with brown skin and light brown hair"
+},
+{
+"category": "Ten + saç",
+"label": "Esmer ten + kestane saç",
+"prompt": "a photo of a woman with brown skin and chestnut hair"
+},
+{
+"category": "Ten + saç",
+"label": "Esmer ten + sarı saç",
+"prompt": "a photo of a woman with brown skin and blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Esmer ten + platin sarı saç",
+"prompt": "a photo of a woman with brown skin and platinum blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Esmer ten + bal sarısı saç",
+"prompt": "a photo of a woman with brown skin and honey blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Esmer ten + kızıl saç",
+"prompt": "a photo of a woman with brown skin and red hair"
+},
+{
+"category": "Ten + saç",
+"label": "Esmer ten + bakır saç",
+"prompt": "a photo of a woman with brown skin and copper hair"
+},
+{
+"category": "Ten + saç",
+"label": "Koyu esmer ten + siyah saç",
+"prompt": "a photo of a woman with deep brown skin and black hair"
+},
+{
+"category": "Ten + saç",
+"label": "Koyu esmer ten + koyu kahve saç",
+"prompt": "a photo of a woman with deep brown skin and dark brown hair"
+},
+{
+"category": "Ten + saç",
+"label": "Koyu esmer ten + açık kahve saç",
+"prompt": "a photo of a woman with deep brown skin and light brown hair"
+},
+{
+"category": "Ten + saç",
+"label": "Koyu esmer ten + kestane saç",
+"prompt": "a photo of a woman with deep brown skin and chestnut hair"
+},
+{
+"category": "Ten + saç",
+"label": "Koyu esmer ten + sarı saç",
+"prompt": "a photo of a woman with deep brown skin and blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Koyu esmer ten + platin sarı saç",
+"prompt": "a photo of a woman with deep brown skin and platinum blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Koyu esmer ten + bal sarısı saç",
+"prompt": "a photo of a woman with deep brown skin and honey blonde hair"
+},
+{
+"category": "Ten + saç",
+"label": "Koyu esmer ten + kızıl saç",
+"prompt": "a photo of a woman with deep brown skin and red hair"
+},
+{
+"category": "Ten + saç",
+"label": "Koyu esmer ten + bakır saç",
+"prompt": "a photo of a woman with deep brown skin and copper hair"
+},
+{
+"category": "Göz + saç",
+"label": "Kahverengi göz + siyah saç",
+"prompt": "a photo of a woman with brown eyes and black hair"
+},
+{
+"category": "Göz + saç",
+"label": "Kahverengi göz + koyu kahve saç",
+"prompt": "a photo of a woman with brown eyes and dark brown hair"
+},
+{
+"category": "Göz + saç",
+"label": "Kahverengi göz + açık kahve saç",
+"prompt": "a photo of a woman with brown eyes and light brown hair"
+},
+{
+"category": "Göz + saç",
+"label": "Kahverengi göz + kestane saç",
+"prompt": "a photo of a woman with brown eyes and chestnut hair"
+},
+{
+"category": "Göz + saç",
+"label": "Kahverengi göz + sarı saç",
+"prompt": "a photo of a woman with brown eyes and blonde hair"
+},
+{
+"category": "Göz + saç",
+"label": "Kahverengi göz + platin sarı saç",
+"prompt": "a photo of a woman with brown eyes and platinum blonde hair"
+},
+{
+"category": "Göz + saç",
+"label": "Kahverengi göz + bal sarısı saç",
+"prompt": "a photo of a woman with brown eyes and honey blonde hair"
+},
+{
+"category": "Göz + saç",
+"label": "Kahverengi göz + kızıl saç",
+"prompt": "a photo of a woman with brown eyes and red hair"
+},
+{
+"category": "Göz + saç",
+"label": "Kahverengi göz + bakır saç",
+"prompt": "a photo of a woman with brown eyes and copper hair"
+},
+{
+"category": "Göz + saç",
+"label": "Koyu göz + siyah saç",
+"prompt": "a photo of a woman with dark eyes and black hair"
+},
+{
+"category": "Göz + saç",
+"label": "Koyu göz + koyu kahve saç",
+"prompt": "a photo of a woman with dark eyes and dark brown hair"
+},
+{
+"category": "Göz + saç",
+"label": "Koyu göz + açık kahve saç",
+"prompt": "a photo of a woman with dark eyes and light brown hair"
+},
+{
+"category": "Göz + saç",
+"label": "Koyu göz + kestane saç",
+"prompt": "a photo of a woman with dark eyes and chestnut hair"
+},
+{
+"category": "Göz + saç",
+"label": "Koyu göz + sarı saç",
+"prompt": "a photo of a woman with dark eyes and blonde hair"
+},
+{
+"category": "Göz + saç",
+"label": "Koyu göz + platin sarı saç",
+"prompt": "a photo of a woman with dark eyes and platinum blonde hair"
+},
+{
+"category": "Göz + saç",
+"label": "Koyu göz + bal sarısı saç",
+"prompt": "a photo of a woman with dark eyes and honey blonde hair"
+},
+{
+"category": "Göz + saç",
+"label": "Koyu göz + kızıl saç",
+"prompt": "a photo of a woman with dark eyes and red hair"
+},
+{
+"category": "Göz + saç",
+"label": "Koyu göz + bakır saç",
+"prompt": "a photo of a woman with dark eyes and copper hair"
+},
+{
+"category": "Göz + saç",
+"label": "Ela göz + siyah saç",
+"prompt": "a photo of a woman with hazel eyes and black hair"
+},
+{
+"category": "Göz + saç",
+"label": "Ela göz + koyu kahve saç",
+"prompt": "a photo of a woman with hazel eyes and dark brown hair"
+},
+{
+"category": "Göz + saç",
+"label": "Ela göz + açık kahve saç",
+"prompt": "a photo of a woman with hazel eyes and light brown hair"
+},
+{
+"category": "Göz + saç",
+"label": "Ela göz + kestane saç",
+"prompt": "a photo of a woman with hazel eyes and chestnut hair"
+},
+{
+"category": "Göz + saç",
+"label": "Ela göz + sarı saç",
+"prompt": "a photo of a woman with hazel eyes and blonde hair"
+},
+{
+"category": "Göz + saç",
+"label": "Ela göz + platin sarı saç",
+"prompt": "a photo of a woman with hazel eyes and platinum blonde hair"
+},
+{
+"category": "Göz + saç",
+"label": "Ela göz + bal sarısı saç",
+"prompt": "a photo of a woman with hazel eyes and honey blonde hair"
+},
+{
+"category": "Göz + saç",
+"label": "Ela göz + kızıl saç",
+"prompt": "a photo of a woman with hazel eyes and red hair"
+},
+{
+"category": "Göz + saç",
+"label": "Ela göz + bakır saç",
+"prompt": "a photo of a woman with hazel eyes and copper hair"
+},
+{
+"category": "Göz + saç",
+"label": "Yeşil göz + siyah saç",
+"prompt": "a photo of a woman with green eyes and black hair"
+},
+{
+"category": "Göz + saç",
+"label": "Yeşil göz + koyu kahve saç",
+"prompt": "a photo of a woman with green eyes and dark brown hair"
+},
+{
+"category": "Göz + saç",
+"label": "Yeşil göz + açık kahve saç",
+"prompt": "a photo of a woman with green eyes and light brown hair"
+},
+{
+"category": "Göz + saç",
+"label": "Yeşil göz + kestane saç",
+"prompt": "a photo of a woman with green eyes and chestnut hair"
+},
+{
+"category": "Göz + saç",
+"label": "Yeşil göz + sarı saç",
+"prompt": "a photo of a woman with green eyes and blonde hair"
+},
+{
+"category": "Göz + saç",
+"label": "Yeşil göz + platin sarı saç",
+"prompt": "a photo of a woman with green eyes and platinum blonde hair"
+},
+{
+"category": "Göz + saç",
+"label": "Yeşil göz + bal sarısı saç",
+"prompt": "a photo of a woman with green eyes and honey blonde hair"
+},
+{
+"category": "Göz + saç",
+"label": "Yeşil göz + kızıl saç",
+"prompt": "a photo of a woman with green eyes and red hair"
+},
+{
+"category": "Göz + saç",
+"label": "Yeşil göz + bakır saç",
+"prompt": "a photo of a woman with green eyes and copper hair"
+},
+{
+"category": "Göz + saç",
+"label": "Mavi göz + siyah saç",
+"prompt": "a photo of a woman with blue eyes and black hair"
+},
+{
+"category": "Göz + saç",
+"label": "Mavi göz + koyu kahve saç",
+"prompt": "a photo of a woman with blue eyes and dark brown hair"
+},
+{
+"category": "Göz + saç",
+"label": "Mavi göz + açık kahve saç",
+"prompt": "a photo of a woman with blue eyes and light brown hair"
+},
+{
+"category": "Göz + saç",
+"label": "Mavi göz + kestane saç",
+"prompt": "a photo of a woman with blue eyes and chestnut hair"
+},
+{
+"category": "Göz + saç",
+"label": "Mavi göz + sarı saç",
+"prompt": "a photo of a woman with blue eyes and blonde hair"
+},
+{
+"category": "Göz + saç",
+"label": "Mavi göz + platin sarı saç",
+"prompt": "a photo of a woman with blue eyes and platinum blonde hair"
+},
+{
+"category": "Göz + saç",
+"label": "Mavi göz + bal sarısı saç",
+"prompt": "a photo of a woman with blue eyes and honey blonde hair"
+},
+{
+"category": "Göz + saç",
+"label": "Mavi göz + kızıl saç",
+"prompt": "a photo of a woman with blue eyes and red hair"
+},
+{
+"category": "Göz + saç",
+"label": "Mavi göz + bakır saç",
+"prompt": "a photo of a woman with blue eyes and copper hair"
+},
+{
+"category": "Göz + saç",
+"label": "Gri göz + siyah saç",
+"prompt": "a photo of a woman with gray eyes and black hair"
+},
+{
+"category": "Göz + saç",
+"label": "Gri göz + koyu kahve saç",
+"prompt": "a photo of a woman with gray eyes and dark brown hair"
+},
+{
+"category": "Göz + saç",
+"label": "Gri göz + açık kahve saç",
+"prompt": "a photo of a woman with gray eyes and light brown hair"
+},
+{
+"category": "Göz + saç",
+"label": "Gri göz + kestane saç",
+"prompt": "a photo of a woman with gray eyes and chestnut hair"
+},
+{
+"category": "Göz + saç",
+"label": "Gri göz + sarı saç",
+"prompt": "a photo of a woman with gray eyes and blonde hair"
+},
+{
+"category": "Göz + saç",
+"label": "Gri göz + platin sarı saç",
+"prompt": "a photo of a woman with gray eyes and platinum blonde hair"
+},
+{
+"category": "Göz + saç",
+"label": "Gri göz + bal sarısı saç",
+"prompt": "a photo of a woman with gray eyes and honey blonde hair"
+},
+{
+"category": "Göz + saç",
+"label": "Gri göz + kızıl saç",
+"prompt": "a photo of a woman with gray eyes and red hair"
+},
+{
+"category": "Göz + saç",
+"label": "Gri göz + bakır saç",
+"prompt": "a photo of a woman with gray eyes and copper hair"
+},
+{
+"category": "Yüz + saç",
+"label": "Oval yüz + kısa saç",
+"prompt": "a photo of a woman with an oval face and short hair"
+},
+{
+"category": "Yüz + saç",
+"label": "Oval yüz + omuz hizası saç",
+"prompt": "a photo of a woman with an oval face and shoulder-length hair"
+},
+{
+"category": "Yüz + saç",
+"label": "Oval yüz + uzun saç",
+"prompt": "a photo of a woman with an oval face and long hair"
+},
+{
+"category": "Yüz + saç",
+"label": "Oval yüz + çok uzun saç",
+"prompt": "a photo of a woman with an oval face and very long hair"
+},
+{
+"category": "Yüz + saç",
+"label": "Yuvarlak yüz + kısa saç",
+"prompt": "a photo of a woman with a round face and short hair"
+},
+{
+"category": "Yüz + saç",
+"label": "Yuvarlak yüz + omuz hizası saç",
+"prompt": "a photo of a woman with a round face and shoulder-length hair"
+},
+{
+"category": "Yüz + saç",
+"label": "Yuvarlak yüz + uzun saç",
+"prompt": "a photo of a woman with a round face and long hair"
+},
+{
+"category": "Yüz + saç",
+"label": "Yuvarlak yüz + çok uzun saç",
+"prompt": "a photo of a woman with a round face and very long hair"
+},
+{
+"category": "Yüz + saç",
+"label": "Kalp yüz + kısa saç",
+"prompt": "a photo of a woman with a heart-shaped face and short hair"
+},
+{
+"category": "Yüz + saç",
+"label": "Kalp yüz + omuz hizası saç",
+"prompt": "a photo of a woman with a heart-shaped face and shoulder-length hair"
+},
+{
+"category": "Yüz + saç",
+"label": "Kalp yüz + uzun saç",
+"prompt": "a photo of a woman with a heart-shaped face and long hair"
+},
+{
+"category": "Yüz + saç",
+"label": "Kalp yüz + çok uzun saç",
+"prompt": "a photo of a woman with a heart-shaped face and very long hair"
+},
+{
+"category": "Yüz + saç",
+"label": "Köşeli yüz + kısa saç",
+"prompt": "a photo of a woman with a square face and short hair"
+},
+{
+"category": "Yüz + saç",
+"label": "Köşeli yüz + omuz hizası saç",
+"prompt": "a photo of a woman with a square face and shoulder-length hair"
+},
+{
+"category": "Yüz + saç",
+"label": "Köşeli yüz + uzun saç",
+"prompt": "a photo of a woman with a square face and long hair"
+},
+{
+"category": "Yüz + saç",
+"label": "Köşeli yüz + çok uzun saç",
+"prompt": "a photo of a woman with a square face and very long hair"
+},
+{
+"category": "Yüz + saç",
+"label": "Uzun yüz + kısa saç",
+"prompt": "a photo of a woman with a long face and short hair"
+},
+{
+"category": "Yüz + saç",
+"label": "Uzun yüz + omuz hizası saç",
+"prompt": "a photo of a woman with a long face and shoulder-length hair"
+},
+{
+"category": "Yüz + saç",
+"label": "Uzun yüz + uzun saç",
+"prompt": "a photo of a woman with a long face and long hair"
+},
+{
+"category": "Yüz + saç",
+"label": "Uzun yüz + çok uzun saç",
+"prompt": "a photo of a woman with a long face and very long hair"
+},
+{
+"category": "Yüz + saç",
+"label": "Elmas yüz + kısa saç",
+"prompt": "a photo of a woman with a diamond-shaped face and short hair"
+},
+{
+"category": "Yüz + saç",
+"label": "Elmas yüz + omuz hizası saç",
+"prompt": "a photo of a woman with a diamond-shaped face and shoulder-length hair"
+},
+{
+"category": "Yüz + saç",
+"label": "Elmas yüz + uzun saç",
+"prompt": "a photo of a woman with a diamond-shaped face and long hair"
+},
+{
+"category": "Yüz + saç",
+"label": "Elmas yüz + çok uzun saç",
+"prompt": "a photo of a woman with a diamond-shaped face and very long hair"
+},
+{
+"category": "İfade + yaş",
+"label": "Sıcak gülümseme · yirmilerin başı",
+"prompt": "a photo of a woman in her early twenties with a warm smile"
+},
+{
+"category": "İfade + yaş",
+"label": "Sıcak gülümseme · yirmilerin ortası",
+"prompt": "a photo of a woman in her mid twenties with a warm smile"
+},
+{
+"category": "İfade + yaş",
+"label": "Sıcak gülümseme · yirmilerin sonu",
+"prompt": "a photo of a woman in her late twenties with a warm smile"
+},
+{
+"category": "İfade + yaş",
+"label": "Sıcak gülümseme · otuzlar",
+"prompt": "a photo of a woman in her thirties with a warm smile"
+},
+{
+"category": "İfade + yaş",
+"label": "Dişleri görünen kocaman gülüş · yirmilerin başı",
+"prompt": "a photo of a woman in her early twenties with a big toothy smile"
+},
+{
+"category": "İfade + yaş",
+"label": "Dişleri görünen kocaman gülüş · yirmilerin ortası",
+"prompt": "a photo of a woman in her mid twenties with a big toothy smile"
+},
+{
+"category": "İfade + yaş",
+"label": "Dişleri görünen kocaman gülüş · yirmilerin sonu",
+"prompt": "a photo of a woman in her late twenties with a big toothy smile"
+},
+{
+"category": "İfade + yaş",
+"label": "Dişleri görünen kocaman gülüş · otuzlar",
+"prompt": "a photo of a woman in her thirties with a big toothy smile"
+},
+{
+"category": "İfade + yaş",
+"label": "Kapalı ağız gülümseme · yirmilerin başı",
+"prompt": "a photo of a woman in her early twenties with a closed-mouth smile"
+},
+{
+"category": "İfade + yaş",
+"label": "Kapalı ağız gülümseme · yirmilerin ortası",
+"prompt": "a photo of a woman in her mid twenties with a closed-mouth smile"
+},
+{
+"category": "İfade + yaş",
+"label": "Kapalı ağız gülümseme · yirmilerin sonu",
+"prompt": "a photo of a woman in her late twenties with a closed-mouth smile"
+},
+{
+"category": "İfade + yaş",
+"label": "Kapalı ağız gülümseme · otuzlar",
+"prompt": "a photo of a woman in her thirties with a closed-mouth smile"
+},
+{
+"category": "İfade + yaş",
+"label": "Yarım gülüş (smirk) · yirmilerin başı",
+"prompt": "a photo of a woman in her early twenties with a smirk"
+},
+{
+"category": "İfade + yaş",
+"label": "Yarım gülüş (smirk) · yirmilerin ortası",
+"prompt": "a photo of a woman in her mid twenties with a smirk"
+},
+{
+"category": "İfade + yaş",
+"label": "Yarım gülüş (smirk) · yirmilerin sonu",
+"prompt": "a photo of a woman in her late twenties with a smirk"
+},
+{
+"category": "İfade + yaş",
+"label": "Yarım gülüş (smirk) · otuzlar",
+"prompt": "a photo of a woman in her thirties with a smirk"
+},
+{
+"category": "İfade + yaş",
+"label": "Kahkaha · yirmilerin başı",
+"prompt": "a photo of a woman in her early twenties with laughing"
+},
+{
+"category": "İfade + yaş",
+"label": "Kahkaha · yirmilerin ortası",
+"prompt": "a photo of a woman in her mid twenties with laughing"
+},
+{
+"category": "İfade + yaş",
+"label": "Kahkaha · yirmilerin sonu",
+"prompt": "a photo of a woman in her late twenties with laughing"
+},
+{
+"category": "İfade + yaş",
+"label": "Kahkaha · otuzlar",
+"prompt": "a photo of a woman in her thirties with laughing"
+},
+{
+"category": "İfade + yaş",
+"label": "Ciddi ifade · yirmilerin başı",
+"prompt": "a photo of a woman in her early twenties with a serious expression"
+},
+{
+"category": "İfade + yaş",
+"label": "Ciddi ifade · yirmilerin ortası",
+"prompt": "a photo of a woman in her mid twenties with a serious expression"
+},
+{
+"category": "İfade + yaş",
+"label": "Ciddi ifade · yirmilerin sonu",
+"prompt": "a photo of a woman in her late twenties with a serious expression"
+},
+{
+"category": "İfade + yaş",
+"label": "Ciddi ifade · otuzlar",
+"prompt": "a photo of a woman in her thirties with a serious expression"
+},
+{
+"category": "İfade + yaş",
+"label": "Nötr ifade · yirmilerin başı",
+"prompt": "a photo of a woman in her early twenties with a neutral expression"
+},
+{
+"category": "İfade + yaş",
+"label": "Nötr ifade · yirmilerin ortası",
+"prompt": "a photo of a woman in her mid twenties with a neutral expression"
+},
+{
+"category": "İfade + yaş",
+"label": "Nötr ifade · yirmilerin sonu",
+"prompt": "a photo of a woman in her late twenties with a neutral expression"
+},
+{
+"category": "İfade + yaş",
+"label": "Nötr ifade · otuzlar",
+"prompt": "a photo of a woman in her thirties with a neutral expression"
+},
+{
+"category": "İfade + yaş",
+"label": "Yoğun bakış · yirmilerin başı",
+"prompt": "a photo of a woman in her early twenties with an intense gaze"
+},
+{
+"category": "İfade + yaş",
+"label": "Yoğun bakış · yirmilerin ortası",
+"prompt": "a photo of a woman in her mid twenties with an intense gaze"
+},
+{
+"category": "İfade + yaş",
+"label": "Yoğun bakış · yirmilerin sonu",
+"prompt": "a photo of a woman in her late twenties with an intense gaze"
+},
+{
+"category": "İfade + yaş",
+"label": "Yoğun bakış · otuzlar",
+"prompt": "a photo of a woman in her thirties with an intense gaze"
+},
+{
+"category": "İfade + yaş",
+"label": "Baştan çıkarıcı ifade · yirmilerin başı",
+"prompt": "a photo of a woman in her early twenties with a seductive expression"
+},
+{
+"category": "İfade + yaş",
+"label": "Baştan çıkarıcı ifade · yirmilerin ortası",
+"prompt": "a photo of a woman in her mid twenties with a seductive expression"
+},
+{
+"category": "İfade + yaş",
+"label": "Baştan çıkarıcı ifade · yirmilerin sonu",
+"prompt": "a photo of a woman in her late twenties with a seductive expression"
+},
+{
+"category": "İfade + yaş",
+"label": "Baştan çıkarıcı ifade · otuzlar",
+"prompt": "a photo of a woman in her thirties with a seductive expression"
+},
+{
+"category": "İfade + yaş",
+"label": "Oyuncu ifade · yirmilerin başı",
+"prompt": "a photo of a woman in her early twenties with a playful expression"
+},
+{
+"category": "İfade + yaş",
+"label": "Oyuncu ifade · yirmilerin ortası",
+"prompt": "a photo of a woman in her mid twenties with a playful expression"
+},
+{
+"category": "İfade + yaş",
+"label": "Oyuncu ifade · yirmilerin sonu",
+"prompt": "a photo of a woman in her late twenties with a playful expression"
+},
+{
+"category": "İfade + yaş",
+"label": "Oyuncu ifade · otuzlar",
+"prompt": "a photo of a woman in her thirties with a playful expression"
+},
+{
+"category": "İfade + yaş",
+"label": "Utangaç ifade · yirmilerin başı",
+"prompt": "a photo of a woman in her early twenties with a shy expression"
+},
+{
+"category": "İfade + yaş",
+"label": "Utangaç ifade · yirmilerin ortası",
+"prompt": "a photo of a woman in her mid twenties with a shy expression"
+},
+{
+"category": "İfade + yaş",
+"label": "Utangaç ifade · yirmilerin sonu",
+"prompt": "a photo of a woman in her late twenties with a shy expression"
+},
+{
+"category": "İfade + yaş",
+"label": "Utangaç ifade · otuzlar",
+"prompt": "a photo of a woman in her thirties with a shy expression"
+},
+{
+"category": "İfade + yaş",
+"label": "Masum ifade · yirmilerin başı",
+"prompt": "a photo of a woman in her early twenties with an innocent expression"
+},
+{
+"category": "İfade + yaş",
+"label": "Masum ifade · yirmilerin ortası",
+"prompt": "a photo of a woman in her mid twenties with an innocent expression"
+},
+{
+"category": "İfade + yaş",
+"label": "Masum ifade · yirmilerin sonu",
+"prompt": "a photo of a woman in her late twenties with an innocent expression"
+},
+{
+"category": "İfade + yaş",
+"label": "Masum ifade · otuzlar",
+"prompt": "a photo of a woman in her thirties with an innocent expression"
+},
+{
+"category": "Makyaj + ten",
+"label": "Makyajsız + çok açık ten",
+"prompt": "a photo of a woman with very pale skin wearing no makeup at all"
+},
+{
+"category": "Makyaj + ten",
+"label": "Makyajsız + porselen ten",
+"prompt": "a photo of a woman with porcelain skin wearing no makeup at all"
+},
+{
+"category": "Makyaj + ten",
+"label": "Makyajsız + açık ten",
+"prompt": "a photo of a woman with fair skin wearing no makeup at all"
+},
+{
+"category": "Makyaj + ten",
+"label": "Makyajsız + açık zeytin ten",
+"prompt": "a photo of a woman with light olive skin wearing no makeup at all"
+},
+{
+"category": "Makyaj + ten",
+"label": "Makyajsız + zeytin ten",
+"prompt": "a photo of a woman with olive skin wearing no makeup at all"
+},
+{
+"category": "Makyaj + ten",
+"label": "Makyajsız + altın ten",
+"prompt": "a photo of a woman with golden skin wearing no makeup at all"
+},
+{
+"category": "Makyaj + ten",
+"label": "Makyajsız + bronz ten",
+"prompt": "a photo of a woman with tanned skin wearing no makeup at all"
+},
+{
+"category": "Makyaj + ten",
+"label": "Makyajsız + esmer ten",
+"prompt": "a photo of a woman with brown skin wearing no makeup at all"
+},
+{
+"category": "Makyaj + ten",
+"label": "Doğal makyaj + çok açık ten",
+"prompt": "a photo of a woman with very pale skin wearing natural makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Doğal makyaj + porselen ten",
+"prompt": "a photo of a woman with porcelain skin wearing natural makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Doğal makyaj + açık ten",
+"prompt": "a photo of a woman with fair skin wearing natural makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Doğal makyaj + açık zeytin ten",
+"prompt": "a photo of a woman with light olive skin wearing natural makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Doğal makyaj + zeytin ten",
+"prompt": "a photo of a woman with olive skin wearing natural makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Doğal makyaj + altın ten",
+"prompt": "a photo of a woman with golden skin wearing natural makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Doğal makyaj + bronz ten",
+"prompt": "a photo of a woman with tanned skin wearing natural makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Doğal makyaj + esmer ten",
+"prompt": "a photo of a woman with brown skin wearing natural makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Hafif makyaj + çok açık ten",
+"prompt": "a photo of a woman with very pale skin wearing light makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Hafif makyaj + porselen ten",
+"prompt": "a photo of a woman with porcelain skin wearing light makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Hafif makyaj + açık ten",
+"prompt": "a photo of a woman with fair skin wearing light makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Hafif makyaj + açık zeytin ten",
+"prompt": "a photo of a woman with light olive skin wearing light makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Hafif makyaj + zeytin ten",
+"prompt": "a photo of a woman with olive skin wearing light makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Hafif makyaj + altın ten",
+"prompt": "a photo of a woman with golden skin wearing light makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Hafif makyaj + bronz ten",
+"prompt": "a photo of a woman with tanned skin wearing light makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Hafif makyaj + esmer ten",
+"prompt": "a photo of a woman with brown skin wearing light makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Yoğun makyaj + çok açık ten",
+"prompt": "a photo of a woman with very pale skin wearing heavy makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Yoğun makyaj + porselen ten",
+"prompt": "a photo of a woman with porcelain skin wearing heavy makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Yoğun makyaj + açık ten",
+"prompt": "a photo of a woman with fair skin wearing heavy makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Yoğun makyaj + açık zeytin ten",
+"prompt": "a photo of a woman with light olive skin wearing heavy makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Yoğun makyaj + zeytin ten",
+"prompt": "a photo of a woman with olive skin wearing heavy makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Yoğun makyaj + altın ten",
+"prompt": "a photo of a woman with golden skin wearing heavy makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Yoğun makyaj + bronz ten",
+"prompt": "a photo of a woman with tanned skin wearing heavy makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Yoğun makyaj + esmer ten",
+"prompt": "a photo of a woman with brown skin wearing heavy makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Smokey göz + çok açık ten",
+"prompt": "a photo of a woman with very pale skin wearing smoky eye makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Smokey göz + porselen ten",
+"prompt": "a photo of a woman with porcelain skin wearing smoky eye makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Smokey göz + açık ten",
+"prompt": "a photo of a woman with fair skin wearing smoky eye makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Smokey göz + açık zeytin ten",
+"prompt": "a photo of a woman with light olive skin wearing smoky eye makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Smokey göz + zeytin ten",
+"prompt": "a photo of a woman with olive skin wearing smoky eye makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Smokey göz + altın ten",
+"prompt": "a photo of a woman with golden skin wearing smoky eye makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Smokey göz + bronz ten",
+"prompt": "a photo of a woman with tanned skin wearing smoky eye makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Smokey göz + esmer ten",
+"prompt": "a photo of a woman with brown skin wearing smoky eye makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Kedi eyeliner + çok açık ten",
+"prompt": "a photo of a woman with very pale skin wearing winged eyeliner"
+},
+{
+"category": "Makyaj + ten",
+"label": "Kedi eyeliner + porselen ten",
+"prompt": "a photo of a woman with porcelain skin wearing winged eyeliner"
+},
+{
+"category": "Makyaj + ten",
+"label": "Kedi eyeliner + açık ten",
+"prompt": "a photo of a woman with fair skin wearing winged eyeliner"
+},
+{
+"category": "Makyaj + ten",
+"label": "Kedi eyeliner + açık zeytin ten",
+"prompt": "a photo of a woman with light olive skin wearing winged eyeliner"
+},
+{
+"category": "Makyaj + ten",
+"label": "Kedi eyeliner + zeytin ten",
+"prompt": "a photo of a woman with olive skin wearing winged eyeliner"
+},
+{
+"category": "Makyaj + ten",
+"label": "Kedi eyeliner + altın ten",
+"prompt": "a photo of a woman with golden skin wearing winged eyeliner"
+},
+{
+"category": "Makyaj + ten",
+"label": "Kedi eyeliner + bronz ten",
+"prompt": "a photo of a woman with tanned skin wearing winged eyeliner"
+},
+{
+"category": "Makyaj + ten",
+"label": "Kedi eyeliner + esmer ten",
+"prompt": "a photo of a woman with brown skin wearing winged eyeliner"
+},
+{
+"category": "Makyaj + ten",
+"label": "Glam makyaj + çok açık ten",
+"prompt": "a photo of a woman with very pale skin wearing glamorous makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Glam makyaj + porselen ten",
+"prompt": "a photo of a woman with porcelain skin wearing glamorous makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Glam makyaj + açık ten",
+"prompt": "a photo of a woman with fair skin wearing glamorous makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Glam makyaj + açık zeytin ten",
+"prompt": "a photo of a woman with light olive skin wearing glamorous makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Glam makyaj + zeytin ten",
+"prompt": "a photo of a woman with olive skin wearing glamorous makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Glam makyaj + altın ten",
+"prompt": "a photo of a woman with golden skin wearing glamorous makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Glam makyaj + bronz ten",
+"prompt": "a photo of a woman with tanned skin wearing glamorous makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Glam makyaj + esmer ten",
+"prompt": "a photo of a woman with brown skin wearing glamorous makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Koyu dudak makyajı + çok açık ten",
+"prompt": "a photo of a woman with very pale skin wearing dark lip makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Koyu dudak makyajı + porselen ten",
+"prompt": "a photo of a woman with porcelain skin wearing dark lip makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Koyu dudak makyajı + açık ten",
+"prompt": "a photo of a woman with fair skin wearing dark lip makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Koyu dudak makyajı + açık zeytin ten",
+"prompt": "a photo of a woman with light olive skin wearing dark lip makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Koyu dudak makyajı + zeytin ten",
+"prompt": "a photo of a woman with olive skin wearing dark lip makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Koyu dudak makyajı + altın ten",
+"prompt": "a photo of a woman with golden skin wearing dark lip makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Koyu dudak makyajı + bronz ten",
+"prompt": "a photo of a woman with tanned skin wearing dark lip makeup"
+},
+{
+"category": "Makyaj + ten",
+"label": "Koyu dudak makyajı + esmer ten",
+"prompt": "a photo of a woman with brown skin wearing dark lip makeup"
+},
+{
+"category": "Vücut + tarz",
+"label": "İnce yapılı · yan komşu kızı",
+"prompt": "a photo of a slim woman with a girl next door look"
+},
+{
+"category": "Vücut + tarz",
+"label": "İnce yapılı · zarif",
+"prompt": "a photo of a slim woman with a elegant look"
+},
+{
+"category": "Vücut + tarz",
+"label": "İnce yapılı · klas",
+"prompt": "a photo of a slim woman with a classy look"
+},
+{
+"category": "Vücut + tarz",
+"label": "İnce yapılı · sofistike",
+"prompt": "a photo of a slim woman with a sophisticated look"
+},
+{
+"category": "Vücut + tarz",
+"label": "İnce yapılı · göz alıcı",
+"prompt": "a photo of a slim woman with a glamorous look"
+},
+{
+"category": "Vücut + tarz",
+"label": "İnce yapılı · aykırı (edgy)",
+"prompt": "a photo of a slim woman with a edgy look"
+},
+{
+"category": "Vücut + tarz",
+"label": "İnce yapılı · gotik",
+"prompt": "a photo of a slim woman with a gothic look"
+},
+{
+"category": "Vücut + tarz",
+"label": "İnce yapılı · punk",
+"prompt": "a photo of a slim woman with a punk look"
+},
+{
+"category": "Vücut + tarz",
+"label": "İnce yapılı · grunge",
+"prompt": "a photo of a slim woman with a grunge look"
+},
+{
+"category": "Vücut + tarz",
+"label": "İnce yapılı · bohem",
+"prompt": "a photo of a slim woman with a bohemian look"
+},
+{
+"category": "Vücut + tarz",
+"label": "İnce yapılı · hippi",
+"prompt": "a photo of a slim woman with a hippie look"
+},
+{
+"category": "Vücut + tarz",
+"label": "İnce yapılı · sportif",
+"prompt": "a photo of a slim woman with a sporty look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Minyon · yan komşu kızı",
+"prompt": "a photo of a petite woman with a girl next door look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Minyon · zarif",
+"prompt": "a photo of a petite woman with a elegant look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Minyon · klas",
+"prompt": "a photo of a petite woman with a classy look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Minyon · sofistike",
+"prompt": "a photo of a petite woman with a sophisticated look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Minyon · göz alıcı",
+"prompt": "a photo of a petite woman with a glamorous look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Minyon · aykırı (edgy)",
+"prompt": "a photo of a petite woman with a edgy look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Minyon · gotik",
+"prompt": "a photo of a petite woman with a gothic look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Minyon · punk",
+"prompt": "a photo of a petite woman with a punk look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Minyon · grunge",
+"prompt": "a photo of a petite woman with a grunge look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Minyon · bohem",
+"prompt": "a photo of a petite woman with a bohemian look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Minyon · hippi",
+"prompt": "a photo of a petite woman with a hippie look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Minyon · sportif",
+"prompt": "a photo of a petite woman with a sporty look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Atletik · yan komşu kızı",
+"prompt": "a photo of a athletic woman with a girl next door look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Atletik · zarif",
+"prompt": "a photo of a athletic woman with a elegant look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Atletik · klas",
+"prompt": "a photo of a athletic woman with a classy look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Atletik · sofistike",
+"prompt": "a photo of a athletic woman with a sophisticated look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Atletik · göz alıcı",
+"prompt": "a photo of a athletic woman with a glamorous look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Atletik · aykırı (edgy)",
+"prompt": "a photo of a athletic woman with a edgy look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Atletik · gotik",
+"prompt": "a photo of a athletic woman with a gothic look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Atletik · punk",
+"prompt": "a photo of a athletic woman with a punk look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Atletik · grunge",
+"prompt": "a photo of a athletic woman with a grunge look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Atletik · bohem",
+"prompt": "a photo of a athletic woman with a bohemian look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Atletik · hippi",
+"prompt": "a photo of a athletic woman with a hippie look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Atletik · sportif",
+"prompt": "a photo of a athletic woman with a sporty look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Fit · yan komşu kızı",
+"prompt": "a photo of a toned and fit woman with a girl next door look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Fit · zarif",
+"prompt": "a photo of a toned and fit woman with a elegant look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Fit · klas",
+"prompt": "a photo of a toned and fit woman with a classy look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Fit · sofistike",
+"prompt": "a photo of a toned and fit woman with a sophisticated look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Fit · göz alıcı",
+"prompt": "a photo of a toned and fit woman with a glamorous look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Fit · aykırı (edgy)",
+"prompt": "a photo of a toned and fit woman with a edgy look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Fit · gotik",
+"prompt": "a photo of a toned and fit woman with a gothic look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Fit · punk",
+"prompt": "a photo of a toned and fit woman with a punk look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Fit · grunge",
+"prompt": "a photo of a toned and fit woman with a grunge look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Fit · bohem",
+"prompt": "a photo of a toned and fit woman with a bohemian look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Fit · hippi",
+"prompt": "a photo of a toned and fit woman with a hippie look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Fit · sportif",
+"prompt": "a photo of a toned and fit woman with a sporty look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Kıvrımlı · yan komşu kızı",
+"prompt": "a photo of a curvy woman with a girl next door look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Kıvrımlı · zarif",
+"prompt": "a photo of a curvy woman with a elegant look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Kıvrımlı · klas",
+"prompt": "a photo of a curvy woman with a classy look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Kıvrımlı · sofistike",
+"prompt": "a photo of a curvy woman with a sophisticated look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Kıvrımlı · göz alıcı",
+"prompt": "a photo of a curvy woman with a glamorous look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Kıvrımlı · aykırı (edgy)",
+"prompt": "a photo of a curvy woman with a edgy look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Kıvrımlı · gotik",
+"prompt": "a photo of a curvy woman with a gothic look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Kıvrımlı · punk",
+"prompt": "a photo of a curvy woman with a punk look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Kıvrımlı · grunge",
+"prompt": "a photo of a curvy woman with a grunge look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Kıvrımlı · bohem",
+"prompt": "a photo of a curvy woman with a bohemian look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Kıvrımlı · hippi",
+"prompt": "a photo of a curvy woman with a hippie look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Kıvrımlı · sportif",
+"prompt": "a photo of a curvy woman with a sporty look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Dolgun hatlı · yan komşu kızı",
+"prompt": "a photo of a voluptuous woman with a girl next door look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Dolgun hatlı · zarif",
+"prompt": "a photo of a voluptuous woman with a elegant look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Dolgun hatlı · klas",
+"prompt": "a photo of a voluptuous woman with a classy look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Dolgun hatlı · sofistike",
+"prompt": "a photo of a voluptuous woman with a sophisticated look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Dolgun hatlı · göz alıcı",
+"prompt": "a photo of a voluptuous woman with a glamorous look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Dolgun hatlı · aykırı (edgy)",
+"prompt": "a photo of a voluptuous woman with a edgy look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Dolgun hatlı · gotik",
+"prompt": "a photo of a voluptuous woman with a gothic look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Dolgun hatlı · punk",
+"prompt": "a photo of a voluptuous woman with a punk look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Dolgun hatlı · grunge",
+"prompt": "a photo of a voluptuous woman with a grunge look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Dolgun hatlı · bohem",
+"prompt": "a photo of a voluptuous woman with a bohemian look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Dolgun hatlı · hippi",
+"prompt": "a photo of a voluptuous woman with a hippie look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Dolgun hatlı · sportif",
+"prompt": "a photo of a voluptuous woman with a sporty look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Kum saati · yan komşu kızı",
+"prompt": "a photo of a hourglass figure woman with a girl next door look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Kum saati · zarif",
+"prompt": "a photo of a hourglass figure woman with a elegant look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Kum saati · klas",
+"prompt": "a photo of a hourglass figure woman with a classy look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Kum saati · sofistike",
+"prompt": "a photo of a hourglass figure woman with a sophisticated look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Kum saati · göz alıcı",
+"prompt": "a photo of a hourglass figure woman with a glamorous look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Kum saati · aykırı (edgy)",
+"prompt": "a photo of a hourglass figure woman with a edgy look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Kum saati · gotik",
+"prompt": "a photo of a hourglass figure woman with a gothic look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Kum saati · punk",
+"prompt": "a photo of a hourglass figure woman with a punk look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Kum saati · grunge",
+"prompt": "a photo of a hourglass figure woman with a grunge look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Kum saati · bohem",
+"prompt": "a photo of a hourglass figure woman with a bohemian look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Kum saati · hippi",
+"prompt": "a photo of a hourglass figure woman with a hippie look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Kum saati · sportif",
+"prompt": "a photo of a hourglass figure woman with a sporty look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Etli butlu · yan komşu kızı",
+"prompt": "a photo of a thick woman with a girl next door look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Etli butlu · zarif",
+"prompt": "a photo of a thick woman with a elegant look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Etli butlu · klas",
+"prompt": "a photo of a thick woman with a classy look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Etli butlu · sofistike",
+"prompt": "a photo of a thick woman with a sophisticated look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Etli butlu · göz alıcı",
+"prompt": "a photo of a thick woman with a glamorous look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Etli butlu · aykırı (edgy)",
+"prompt": "a photo of a thick woman with a edgy look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Etli butlu · gotik",
+"prompt": "a photo of a thick woman with a gothic look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Etli butlu · punk",
+"prompt": "a photo of a thick woman with a punk look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Etli butlu · grunge",
+"prompt": "a photo of a thick woman with a grunge look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Etli butlu · bohem",
+"prompt": "a photo of a thick woman with a bohemian look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Etli butlu · hippi",
+"prompt": "a photo of a thick woman with a hippie look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Etli butlu · sportif",
+"prompt": "a photo of a thick woman with a sporty look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Büyük beden · yan komşu kızı",
+"prompt": "a photo of a plus-size woman with a girl next door look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Büyük beden · zarif",
+"prompt": "a photo of a plus-size woman with a elegant look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Büyük beden · klas",
+"prompt": "a photo of a plus-size woman with a classy look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Büyük beden · sofistike",
+"prompt": "a photo of a plus-size woman with a sophisticated look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Büyük beden · göz alıcı",
+"prompt": "a photo of a plus-size woman with a glamorous look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Büyük beden · aykırı (edgy)",
+"prompt": "a photo of a plus-size woman with a edgy look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Büyük beden · gotik",
+"prompt": "a photo of a plus-size woman with a gothic look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Büyük beden · punk",
+"prompt": "a photo of a plus-size woman with a punk look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Büyük beden · grunge",
+"prompt": "a photo of a plus-size woman with a grunge look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Büyük beden · bohem",
+"prompt": "a photo of a plus-size woman with a bohemian look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Büyük beden · hippi",
+"prompt": "a photo of a plus-size woman with a hippie look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Büyük beden · sportif",
+"prompt": "a photo of a plus-size woman with a sporty look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Uzun boylu · yan komşu kızı",
+"prompt": "a photo of a tall woman with a girl next door look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Uzun boylu · zarif",
+"prompt": "a photo of a tall woman with a elegant look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Uzun boylu · klas",
+"prompt": "a photo of a tall woman with a classy look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Uzun boylu · sofistike",
+"prompt": "a photo of a tall woman with a sophisticated look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Uzun boylu · göz alıcı",
+"prompt": "a photo of a tall woman with a glamorous look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Uzun boylu · aykırı (edgy)",
+"prompt": "a photo of a tall woman with a edgy look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Uzun boylu · gotik",
+"prompt": "a photo of a tall woman with a gothic look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Uzun boylu · punk",
+"prompt": "a photo of a tall woman with a punk look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Uzun boylu · grunge",
+"prompt": "a photo of a tall woman with a grunge look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Uzun boylu · bohem",
+"prompt": "a photo of a tall woman with a bohemian look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Uzun boylu · hippi",
+"prompt": "a photo of a tall woman with a hippie look"
+},
+{
+"category": "Vücut + tarz",
+"label": "Uzun boylu · sportif",
+"prompt": "a photo of a tall woman with a sporty look"
+},
+{
+"category": "Tarz + ifade",
+"label": "Yan komşu kızı · sıcak gülümseme",
+"prompt": "a photo of a woman with a girl next door look and a warm smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Yan komşu kızı · dişleri görünen kocaman gülüş",
+"prompt": "a photo of a woman with a girl next door look and a big toothy smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Yan komşu kızı · kapalı ağız gülümseme",
+"prompt": "a photo of a woman with a girl next door look and a closed-mouth smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Yan komşu kızı · yarım gülüş (smirk)",
+"prompt": "a photo of a woman with a girl next door look and a smirk"
+},
+{
+"category": "Tarz + ifade",
+"label": "Yan komşu kızı · kahkaha",
+"prompt": "a photo of a woman with a girl next door look and laughing"
+},
+{
+"category": "Tarz + ifade",
+"label": "Yan komşu kızı · ciddi ifade",
+"prompt": "a photo of a woman with a girl next door look and a serious expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Yan komşu kızı · nötr ifade",
+"prompt": "a photo of a woman with a girl next door look and a neutral expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Yan komşu kızı · yoğun bakış",
+"prompt": "a photo of a woman with a girl next door look and an intense gaze"
+},
+{
+"category": "Tarz + ifade",
+"label": "Zarif · sıcak gülümseme",
+"prompt": "a photo of a woman with a elegant look and a warm smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Zarif · dişleri görünen kocaman gülüş",
+"prompt": "a photo of a woman with a elegant look and a big toothy smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Zarif · kapalı ağız gülümseme",
+"prompt": "a photo of a woman with a elegant look and a closed-mouth smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Zarif · yarım gülüş (smirk)",
+"prompt": "a photo of a woman with a elegant look and a smirk"
+},
+{
+"category": "Tarz + ifade",
+"label": "Zarif · kahkaha",
+"prompt": "a photo of a woman with a elegant look and laughing"
+},
+{
+"category": "Tarz + ifade",
+"label": "Zarif · ciddi ifade",
+"prompt": "a photo of a woman with a elegant look and a serious expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Zarif · nötr ifade",
+"prompt": "a photo of a woman with a elegant look and a neutral expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Zarif · yoğun bakış",
+"prompt": "a photo of a woman with a elegant look and an intense gaze"
+},
+{
+"category": "Tarz + ifade",
+"label": "Klas · sıcak gülümseme",
+"prompt": "a photo of a woman with a classy look and a warm smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Klas · dişleri görünen kocaman gülüş",
+"prompt": "a photo of a woman with a classy look and a big toothy smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Klas · kapalı ağız gülümseme",
+"prompt": "a photo of a woman with a classy look and a closed-mouth smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Klas · yarım gülüş (smirk)",
+"prompt": "a photo of a woman with a classy look and a smirk"
+},
+{
+"category": "Tarz + ifade",
+"label": "Klas · kahkaha",
+"prompt": "a photo of a woman with a classy look and laughing"
+},
+{
+"category": "Tarz + ifade",
+"label": "Klas · ciddi ifade",
+"prompt": "a photo of a woman with a classy look and a serious expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Klas · nötr ifade",
+"prompt": "a photo of a woman with a classy look and a neutral expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Klas · yoğun bakış",
+"prompt": "a photo of a woman with a classy look and an intense gaze"
+},
+{
+"category": "Tarz + ifade",
+"label": "Sofistike · sıcak gülümseme",
+"prompt": "a photo of a woman with a sophisticated look and a warm smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Sofistike · dişleri görünen kocaman gülüş",
+"prompt": "a photo of a woman with a sophisticated look and a big toothy smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Sofistike · kapalı ağız gülümseme",
+"prompt": "a photo of a woman with a sophisticated look and a closed-mouth smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Sofistike · yarım gülüş (smirk)",
+"prompt": "a photo of a woman with a sophisticated look and a smirk"
+},
+{
+"category": "Tarz + ifade",
+"label": "Sofistike · kahkaha",
+"prompt": "a photo of a woman with a sophisticated look and laughing"
+},
+{
+"category": "Tarz + ifade",
+"label": "Sofistike · ciddi ifade",
+"prompt": "a photo of a woman with a sophisticated look and a serious expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Sofistike · nötr ifade",
+"prompt": "a photo of a woman with a sophisticated look and a neutral expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Sofistike · yoğun bakış",
+"prompt": "a photo of a woman with a sophisticated look and an intense gaze"
+},
+{
+"category": "Tarz + ifade",
+"label": "Göz alıcı · sıcak gülümseme",
+"prompt": "a photo of a woman with a glamorous look and a warm smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Göz alıcı · dişleri görünen kocaman gülüş",
+"prompt": "a photo of a woman with a glamorous look and a big toothy smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Göz alıcı · kapalı ağız gülümseme",
+"prompt": "a photo of a woman with a glamorous look and a closed-mouth smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Göz alıcı · yarım gülüş (smirk)",
+"prompt": "a photo of a woman with a glamorous look and a smirk"
+},
+{
+"category": "Tarz + ifade",
+"label": "Göz alıcı · kahkaha",
+"prompt": "a photo of a woman with a glamorous look and laughing"
+},
+{
+"category": "Tarz + ifade",
+"label": "Göz alıcı · ciddi ifade",
+"prompt": "a photo of a woman with a glamorous look and a serious expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Göz alıcı · nötr ifade",
+"prompt": "a photo of a woman with a glamorous look and a neutral expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Göz alıcı · yoğun bakış",
+"prompt": "a photo of a woman with a glamorous look and an intense gaze"
+},
+{
+"category": "Tarz + ifade",
+"label": "Aykırı (edgy) · sıcak gülümseme",
+"prompt": "a photo of a woman with a edgy look and a warm smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Aykırı (edgy) · dişleri görünen kocaman gülüş",
+"prompt": "a photo of a woman with a edgy look and a big toothy smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Aykırı (edgy) · kapalı ağız gülümseme",
+"prompt": "a photo of a woman with a edgy look and a closed-mouth smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Aykırı (edgy) · yarım gülüş (smirk)",
+"prompt": "a photo of a woman with a edgy look and a smirk"
+},
+{
+"category": "Tarz + ifade",
+"label": "Aykırı (edgy) · kahkaha",
+"prompt": "a photo of a woman with a edgy look and laughing"
+},
+{
+"category": "Tarz + ifade",
+"label": "Aykırı (edgy) · ciddi ifade",
+"prompt": "a photo of a woman with a edgy look and a serious expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Aykırı (edgy) · nötr ifade",
+"prompt": "a photo of a woman with a edgy look and a neutral expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Aykırı (edgy) · yoğun bakış",
+"prompt": "a photo of a woman with a edgy look and an intense gaze"
+},
+{
+"category": "Tarz + ifade",
+"label": "Gotik · sıcak gülümseme",
+"prompt": "a photo of a woman with a gothic look and a warm smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Gotik · dişleri görünen kocaman gülüş",
+"prompt": "a photo of a woman with a gothic look and a big toothy smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Gotik · kapalı ağız gülümseme",
+"prompt": "a photo of a woman with a gothic look and a closed-mouth smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Gotik · yarım gülüş (smirk)",
+"prompt": "a photo of a woman with a gothic look and a smirk"
+},
+{
+"category": "Tarz + ifade",
+"label": "Gotik · kahkaha",
+"prompt": "a photo of a woman with a gothic look and laughing"
+},
+{
+"category": "Tarz + ifade",
+"label": "Gotik · ciddi ifade",
+"prompt": "a photo of a woman with a gothic look and a serious expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Gotik · nötr ifade",
+"prompt": "a photo of a woman with a gothic look and a neutral expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Gotik · yoğun bakış",
+"prompt": "a photo of a woman with a gothic look and an intense gaze"
+},
+{
+"category": "Tarz + ifade",
+"label": "Punk · sıcak gülümseme",
+"prompt": "a photo of a woman with a punk look and a warm smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Punk · dişleri görünen kocaman gülüş",
+"prompt": "a photo of a woman with a punk look and a big toothy smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Punk · kapalı ağız gülümseme",
+"prompt": "a photo of a woman with a punk look and a closed-mouth smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Punk · yarım gülüş (smirk)",
+"prompt": "a photo of a woman with a punk look and a smirk"
+},
+{
+"category": "Tarz + ifade",
+"label": "Punk · kahkaha",
+"prompt": "a photo of a woman with a punk look and laughing"
+},
+{
+"category": "Tarz + ifade",
+"label": "Punk · ciddi ifade",
+"prompt": "a photo of a woman with a punk look and a serious expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Punk · nötr ifade",
+"prompt": "a photo of a woman with a punk look and a neutral expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Punk · yoğun bakış",
+"prompt": "a photo of a woman with a punk look and an intense gaze"
+},
+{
+"category": "Tarz + ifade",
+"label": "Grunge · sıcak gülümseme",
+"prompt": "a photo of a woman with a grunge look and a warm smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Grunge · dişleri görünen kocaman gülüş",
+"prompt": "a photo of a woman with a grunge look and a big toothy smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Grunge · kapalı ağız gülümseme",
+"prompt": "a photo of a woman with a grunge look and a closed-mouth smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Grunge · yarım gülüş (smirk)",
+"prompt": "a photo of a woman with a grunge look and a smirk"
+},
+{
+"category": "Tarz + ifade",
+"label": "Grunge · kahkaha",
+"prompt": "a photo of a woman with a grunge look and laughing"
+},
+{
+"category": "Tarz + ifade",
+"label": "Grunge · ciddi ifade",
+"prompt": "a photo of a woman with a grunge look and a serious expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Grunge · nötr ifade",
+"prompt": "a photo of a woman with a grunge look and a neutral expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Grunge · yoğun bakış",
+"prompt": "a photo of a woman with a grunge look and an intense gaze"
+},
+{
+"category": "Tarz + ifade",
+"label": "Bohem · sıcak gülümseme",
+"prompt": "a photo of a woman with a bohemian look and a warm smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Bohem · dişleri görünen kocaman gülüş",
+"prompt": "a photo of a woman with a bohemian look and a big toothy smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Bohem · kapalı ağız gülümseme",
+"prompt": "a photo of a woman with a bohemian look and a closed-mouth smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Bohem · yarım gülüş (smirk)",
+"prompt": "a photo of a woman with a bohemian look and a smirk"
+},
+{
+"category": "Tarz + ifade",
+"label": "Bohem · kahkaha",
+"prompt": "a photo of a woman with a bohemian look and laughing"
+},
+{
+"category": "Tarz + ifade",
+"label": "Bohem · ciddi ifade",
+"prompt": "a photo of a woman with a bohemian look and a serious expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Bohem · nötr ifade",
+"prompt": "a photo of a woman with a bohemian look and a neutral expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Bohem · yoğun bakış",
+"prompt": "a photo of a woman with a bohemian look and an intense gaze"
+},
+{
+"category": "Tarz + ifade",
+"label": "Hippi · sıcak gülümseme",
+"prompt": "a photo of a woman with a hippie look and a warm smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Hippi · dişleri görünen kocaman gülüş",
+"prompt": "a photo of a woman with a hippie look and a big toothy smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Hippi · kapalı ağız gülümseme",
+"prompt": "a photo of a woman with a hippie look and a closed-mouth smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Hippi · yarım gülüş (smirk)",
+"prompt": "a photo of a woman with a hippie look and a smirk"
+},
+{
+"category": "Tarz + ifade",
+"label": "Hippi · kahkaha",
+"prompt": "a photo of a woman with a hippie look and laughing"
+},
+{
+"category": "Tarz + ifade",
+"label": "Hippi · ciddi ifade",
+"prompt": "a photo of a woman with a hippie look and a serious expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Hippi · nötr ifade",
+"prompt": "a photo of a woman with a hippie look and a neutral expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Hippi · yoğun bakış",
+"prompt": "a photo of a woman with a hippie look and an intense gaze"
+},
+{
+"category": "Tarz + ifade",
+"label": "Sportif · sıcak gülümseme",
+"prompt": "a photo of a woman with a sporty look and a warm smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Sportif · dişleri görünen kocaman gülüş",
+"prompt": "a photo of a woman with a sporty look and a big toothy smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Sportif · kapalı ağız gülümseme",
+"prompt": "a photo of a woman with a sporty look and a closed-mouth smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Sportif · yarım gülüş (smirk)",
+"prompt": "a photo of a woman with a sporty look and a smirk"
+},
+{
+"category": "Tarz + ifade",
+"label": "Sportif · kahkaha",
+"prompt": "a photo of a woman with a sporty look and laughing"
+},
+{
+"category": "Tarz + ifade",
+"label": "Sportif · ciddi ifade",
+"prompt": "a photo of a woman with a sporty look and a serious expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Sportif · nötr ifade",
+"prompt": "a photo of a woman with a sporty look and a neutral expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Sportif · yoğun bakış",
+"prompt": "a photo of a woman with a sporty look and an intense gaze"
+},
+{
+"category": "Tarz + ifade",
+"label": "Preppy · sıcak gülümseme",
+"prompt": "a photo of a woman with a preppy look and a warm smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Preppy · dişleri görünen kocaman gülüş",
+"prompt": "a photo of a woman with a preppy look and a big toothy smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Preppy · kapalı ağız gülümseme",
+"prompt": "a photo of a woman with a preppy look and a closed-mouth smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Preppy · yarım gülüş (smirk)",
+"prompt": "a photo of a woman with a preppy look and a smirk"
+},
+{
+"category": "Tarz + ifade",
+"label": "Preppy · kahkaha",
+"prompt": "a photo of a woman with a preppy look and laughing"
+},
+{
+"category": "Tarz + ifade",
+"label": "Preppy · ciddi ifade",
+"prompt": "a photo of a woman with a preppy look and a serious expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Preppy · nötr ifade",
+"prompt": "a photo of a woman with a preppy look and a neutral expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Preppy · yoğun bakış",
+"prompt": "a photo of a woman with a preppy look and an intense gaze"
+},
+{
+"category": "Tarz + ifade",
+"label": "Minimalist · sıcak gülümseme",
+"prompt": "a photo of a woman with a minimalist look and a warm smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Minimalist · dişleri görünen kocaman gülüş",
+"prompt": "a photo of a woman with a minimalist look and a big toothy smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Minimalist · kapalı ağız gülümseme",
+"prompt": "a photo of a woman with a minimalist look and a closed-mouth smile"
+},
+{
+"category": "Tarz + ifade",
+"label": "Minimalist · yarım gülüş (smirk)",
+"prompt": "a photo of a woman with a minimalist look and a smirk"
+},
+{
+"category": "Tarz + ifade",
+"label": "Minimalist · kahkaha",
+"prompt": "a photo of a woman with a minimalist look and laughing"
+},
+{
+"category": "Tarz + ifade",
+"label": "Minimalist · ciddi ifade",
+"prompt": "a photo of a woman with a minimalist look and a serious expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Minimalist · nötr ifade",
+"prompt": "a photo of a woman with a minimalist look and a neutral expression"
+},
+{
+"category": "Tarz + ifade",
+"label": "Minimalist · yoğun bakış",
+"prompt": "a photo of a woman with a minimalist look and an intense gaze"
+}
+]

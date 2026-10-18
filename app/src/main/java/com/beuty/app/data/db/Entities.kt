@@ -15,6 +15,9 @@ enum class ImageCategory { PORTRAIT, FULL_BODY, EXPLICIT, UNCATEGORIZED }
 
 enum class Outcome { FIRST, SECOND, TIE, NEITHER }
 
+/** Görselin neden ayıklandığı. USER dışındakiler otomatik filtrelerden gelir. */
+enum class ExcludeReason { MALE, MINOR, NOT_PHOTO, NO_FACE, GROUP, LOW_QUALITY, DUPLICATE, UNREADABLE, USER }
+
 @Entity(
     tableName = "images",
     indices = [Index(value = ["uri"], unique = true), Index("category")],
@@ -32,6 +35,7 @@ data class ImageEntity(
     val latent: FloatArray? = null,
     val addedAt: Long = System.currentTimeMillis(),
     val excluded: Boolean = false,
+    val excludeReason: ExcludeReason? = null,
 )
 
 @Entity(

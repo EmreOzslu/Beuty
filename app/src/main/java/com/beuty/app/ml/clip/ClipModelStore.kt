@@ -9,7 +9,9 @@ import java.io.IOException
 
 /**
  * CLIP ViT-B/32 (ONNX, quantized) dosyalarını hazırlar: APK'ya gömülüyse (CI build)
- * assets'ten kopyalar, değilse Hugging Face'ten indirir.
+ * assets'ten kopyalar, değilse Hugging Face'ten indirir. CI build'de yalnızca görüntü
+ * modeli gömülüdür; metin vektörleri önceden hesaplandığı için metin modeli sadece
+ * gömülü vektörler yoksa (yerel build) indirilir.
  */
 class ClipModelStore(private val context: Context) {
     private val dir = File(context.filesDir, "clip").apply { mkdirs() }
@@ -19,19 +21,21 @@ class ClipModelStore(private val context: Context) {
     val vocab: File get() = File(dir, "vocab.json")
     val merges: File get() = File(dir, "merges.txt")
 
-    private val remote = listOf(
-        "onnx/vision_model_quantized.onnx" to visionModel,
+    private val visionFiles = listOf("onnx/vision_model_quantized.onnx" to visionModel)
+    private val textFiles = listOf(
         "onnx/text_model_quantized.onnx" to textModel,
         "vocab.json" to vocab,
         "merges.txt" to merges,
     )
 
-    val isReady: Boolean get() = remote.all { it.second.exists() }
+    suspend fun ensureVision(onProgress: (Float) -> Unit) = ensure(visionFiles, onProgress)
 
-    suspend fun ensureDownloaded(onProgress: (Float) -> Unit) = withContext(Dispatchers.IO) {
-        remote.forEachIndexed { index, (path, file) ->
+    suspend fun ensureText(onProgress: (Float) -> Unit) = ensure(textFiles, onProgress)
+
+    private suspend fun ensure(files: List<Pair<String, File>>, onProgress: (Float) -> Unit) = withContext(Dispatchers.IO) {
+        files.forEachIndexed { index, (path, file) ->
             if (!file.exists() && !copyFromAssets(file)) {
-                Http.download("$BASE_URL/$path", file) { onProgress((index + it) / remote.size) }
+                Http.download("$BASE_URL/$path", file) { onProgress((index + it) / files.size) }
             }
         }
         onProgress(1f)

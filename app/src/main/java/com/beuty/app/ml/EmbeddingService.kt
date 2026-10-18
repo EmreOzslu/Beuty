@@ -1,8 +1,9 @@
 package com.beuty.app.ml
 
+import android.content.SharedPreferences
 import android.net.Uri
+import com.beuty.app.data.db.ExcludeReason
 import com.beuty.app.data.db.ImageDao
-import com.beuty.app.data.db.ImageSource
 import com.beuty.app.ml.clip.ClipModelStore
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Job
@@ -19,16 +20,19 @@ sealed interface EmbeddingStatus {
 }
 
 /**
- * Embedding'i eksik görselleri arka planda işler, bitince tercih modelini yeniden kurar.
- * Veri setinden gelen görsellerde CLIP ile erkek yüzlerini ayıklar.
+ * Embedding'i eksik görselleri arka planda işler, filtreler ve tercih modelini yeniden kurar.
+ * Ayıklama: CLIP zero-shot filtreleri (erkek, reşit olmayan, fotoğraf olmayan, yüzsüz, grup,
+ * düşük kalite), kopyalar ve okunamayan dosyalar. Filtre kuralları değişince (FILTER_VERSION)
+ * mevcut görseller de yeniden değerlendirilir.
  */
 class EmbeddingService(
     private val scope: CoroutineScope,
     private val store: ClipModelStore,
     private val imageEmbedder: Embedder,
-    private val textEmbedder: TextEmbedder,
+    private val textBank: TextBank,
     private val imageDao: ImageDao,
     private val engine: PreferenceEngine,
+    private val prefs: SharedPreferences,
 ) {
     private val _status = MutableStateFlow<EmbeddingStatus>(EmbeddingStatus.Idle)
     val status: StateFlow<EmbeddingStatus> = _status.asStateFlow()
@@ -55,26 +59,49 @@ class EmbeddingService(
 
     private suspend fun process() {
         var pending = imageDao.getMissingEmbeddings()
-        if (pending.isNotEmpty()) {
-            store.ensureDownloaded { _status.value = EmbeddingStatus.DownloadingModel(it) }
-            val woman = textEmbedder.embed("a photo of a woman")
-            val man = textEmbedder.embed("a photo of a man")
+        val refilter = prefs.getInt(KEY_FILTER_VERSION, 0) < FILTER_VERSION
+        if (pending.isNotEmpty() || refilter) {
+            val filters = textBank.filters()
+            val kept = mutableListOf<FloatArray>()
+            val existing = imageDao.getEmbeddedActive().sortedBy { it.addedAt }
+            if (refilter) {
+                for (image in existing) {
+                    val embedding = image.embedding!!
+                    val reason = filters.reasonFor(embedding) ?: duplicateOf(embedding, kept)
+                    if (reason == null) kept += embedding else imageDao.exclude(image.id, reason)
+                }
+                prefs.edit().putInt(KEY_FILTER_VERSION, FILTER_VERSION).apply()
+            } else {
+                existing.mapTo(kept) { it.embedding!! }
+            }
+
+            if (pending.isNotEmpty()) store.ensureVision { _status.value = EmbeddingStatus.DownloadingModel(it) }
             while (pending.isNotEmpty()) {
                 pending.forEachIndexed { index, image ->
                     _status.value = EmbeddingStatus.Embedding(index, pending.size)
                     runCatching { imageEmbedder.embed(Uri.parse(image.uri)) }
                         .onSuccess { embedding ->
                             imageDao.setEmbedding(image.id, embedding)
-                            if (image.source == ImageSource.DATASET && dot(embedding, man) > dot(embedding, woman)) {
-                                imageDao.setExcluded(image.id, true)
-                            }
+                            val reason = filters.reasonFor(embedding) ?: duplicateOf(embedding, kept)
+                            if (reason == null) kept += embedding else imageDao.exclude(image.id, reason)
                         }
                         // Okunamayan görsel (silinmiş, izin kaybı) tekrar tekrar denenmesin.
-                        .onFailure { imageDao.setExcluded(image.id, true) }
+                        .onFailure { imageDao.exclude(image.id, ExcludeReason.UNREADABLE) }
                 }
                 pending = imageDao.getMissingEmbeddings()
             }
         }
         engine.rebuild()
+    }
+
+    /** Aynı fotoğrafın kırpılmış/yeniden boyutlanmış kopyaları CLIP'te ~0.97+ benzerlik verir. */
+    private fun duplicateOf(embedding: FloatArray, kept: List<FloatArray>): ExcludeReason? =
+        if (kept.any { dot(it, embedding) > DUPLICATE_SIMILARITY }) ExcludeReason.DUPLICATE else null
+
+    private companion object {
+        const val KEY_FILTER_VERSION = "filter_version"
+        /** filters.json veya ayıklama mantığı değişince artır. */
+        const val FILTER_VERSION = 1
+        const val DUPLICATE_SIMILARITY = 0.965f
     }
 }

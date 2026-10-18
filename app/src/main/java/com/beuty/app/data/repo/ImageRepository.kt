@@ -4,10 +4,12 @@ import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import androidx.documentfile.provider.DocumentFile
+import com.beuty.app.data.db.ExcludeReason
 import com.beuty.app.data.db.ImageCategory
 import com.beuty.app.data.db.ImageDao
 import com.beuty.app.data.db.ImageEntity
 import com.beuty.app.data.db.ImageSource
+import com.beuty.app.data.db.ReasonCount
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.withContext
@@ -52,5 +54,7 @@ class ImageRepository(
 
     suspend fun setCategory(id: Long, category: ImageCategory) = imageDao.setCategory(id, category)
 
-    suspend fun setExcluded(id: Long, excluded: Boolean) = imageDao.setExcluded(id, excluded)
+    val exclusionStats: Flow<List<ReasonCount>> = imageDao.observeExclusionStats()
+
+    suspend fun excludeByUser(id: Long) = imageDao.exclude(id, ExcludeReason.USER)
 }

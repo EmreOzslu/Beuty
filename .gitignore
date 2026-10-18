@@ -10,5 +10,6 @@ build/
 *.apk
 *.aab
 
-# CI tarafından indirilip APK'ya gömülen model
+# CI tarafından üretilip APK'ya gömülen dosyalar
 /app/src/main/assets/clip/
+/app/src/main/assets/text/

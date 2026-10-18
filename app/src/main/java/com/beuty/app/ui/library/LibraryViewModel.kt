@@ -6,6 +6,7 @@ import androidx.lifecycle.viewModelScope
 import com.beuty.app.AppContainer
 import com.beuty.app.data.db.ImageCategory
 import com.beuty.app.data.db.ImageEntity
+import com.beuty.app.data.db.ReasonCount
 import com.beuty.app.ml.EmbeddingStatus
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
@@ -22,6 +23,9 @@ class LibraryViewModel(private val container: AppContainer) : ViewModel() {
 
     val embeddingStatus: StateFlow<EmbeddingStatus> = container.embeddingService.status
 
+    val exclusionStats: StateFlow<List<ReasonCount>> =
+        repository.exclusionStats.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyList())
+
     private val _message = MutableStateFlow<String?>(null)
     val message: StateFlow<String?> = _message.asStateFlow()
 
@@ -37,7 +41,7 @@ class LibraryViewModel(private val container: AppContainer) : ViewModel() {
         val added = container.datasetImporter.import(count) { processed ->
             _message.value = "CelebA-HQ indiriliyor: $processed/$count"
         }
-        "$added görsel eklendi (erkek yüzleri analiz sırasında ayıklanacak)"
+        "$added görsel eklendi (uygun olmayanlar analiz sırasında ayıklanacak)"
     }
 
     private fun runImport(block: suspend () -> String) {
@@ -55,7 +59,7 @@ class LibraryViewModel(private val container: AppContainer) : ViewModel() {
     }
 
     fun exclude(id: Long) {
-        viewModelScope.launch { repository.setExcluded(id, true) }
+        viewModelScope.launch { repository.excludeByUser(id) }
     }
 
     companion object {

@@ -6,6 +6,8 @@ import androidx.room.OnConflictStrategy
 import androidx.room.Query
 import kotlinx.coroutines.flow.Flow
 
+data class ReasonCount(val reason: ExcludeReason?, val count: Int)
+
 @Dao
 interface ImageDao {
     @Insert(onConflict = OnConflictStrategy.IGNORE)
@@ -36,8 +38,11 @@ interface ImageDao {
     @Query("UPDATE images SET category = :category WHERE id = :id")
     suspend fun setCategory(id: Long, category: ImageCategory)
 
-    @Query("UPDATE images SET excluded = :excluded WHERE id = :id")
-    suspend fun setExcluded(id: Long, excluded: Boolean)
+    @Query("UPDATE images SET excluded = 1, excludeReason = :reason WHERE id = :id")
+    suspend fun exclude(id: Long, reason: ExcludeReason)
+
+    @Query("SELECT excludeReason AS reason, COUNT(*) AS count FROM images WHERE excluded = 1 GROUP BY excludeReason")
+    fun observeExclusionStats(): Flow<List<ReasonCount>>
 
     @Query("SELECT COUNT(*) FROM images WHERE excluded = 0")
     fun observeCount(): Flow<Int>

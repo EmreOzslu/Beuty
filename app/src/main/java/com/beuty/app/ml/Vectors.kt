@@ -1,6 +1,10 @@
 package com.beuty.app.ml
 
+import kotlin.math.PI
+import kotlin.math.cos
+import kotlin.math.ln
 import kotlin.math.sqrt
+import kotlin.random.Random
 
 fun dot(a: FloatArray, b: FloatArray): Float {
     var sum = 0f
@@ -30,4 +34,10 @@ fun pearson(x: FloatArray, y: FloatArray): Float {
     }
     val denom = sqrt(sxx * syy)
     return if (denom == 0.0) 0f else (sxy / denom).toFloat()
+}
+
+/** Standart normal örnek (Box-Muller). */
+fun Random.nextGaussian(): Float {
+    val u = nextDouble().coerceAtLeast(1e-12)
+    return (sqrt(-2 * ln(u)) * cos(2 * PI * nextDouble())).toFloat()
 }

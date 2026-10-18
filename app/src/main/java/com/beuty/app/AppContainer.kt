@@ -7,11 +7,12 @@ import com.beuty.app.data.repo.DatasetImporter
 import com.beuty.app.data.repo.ImageRepository
 import com.beuty.app.ml.ActiveLearningPairSelector
 import com.beuty.app.ml.BayesianPreferenceModel
-import com.beuty.app.ml.ConceptProfiler
 import com.beuty.app.ml.EmbeddingService
 import com.beuty.app.ml.FaceGenerator
 import com.beuty.app.ml.PairSelector
+import com.beuty.app.ml.PreferenceAnalyzer
 import com.beuty.app.ml.PreferenceEngine
+import com.beuty.app.ml.TextBank
 import com.beuty.app.ml.UnconfiguredFaceGenerator
 import com.beuty.app.ml.clip.ClipImageEmbedder
 import com.beuty.app.ml.clip.ClipModelStore
@@ -32,22 +33,22 @@ class AppContainer(context: Context) {
     val datasetImporter = DatasetImporter(context, imageDao)
 
     private val clipStore = ClipModelStore(context)
-    private val textEmbedder = ClipTextEmbedder(clipStore)
+    private val textBank = TextBank(context, clipStore, ClipTextEmbedder(clipStore))
+    private val prefs = context.getSharedPreferences("app", Context.MODE_PRIVATE)
 
     val preferenceEngine = PreferenceEngine(BayesianPreferenceModel(), imageDao, database.comparisonDao())
     val pairSelector: PairSelector = ActiveLearningPairSelector()
-    val conceptProfiler = ConceptProfiler(textEmbedder)
+    val analyzer = PreferenceAnalyzer(textBank::concepts)
     val embeddingService = EmbeddingService(
         scope = appScope,
         store = clipStore,
         imageEmbedder = ClipImageEmbedder(context, clipStore),
-        textEmbedder = textEmbedder,
+        textBank = textBank,
         imageDao = imageDao,
         engine = preferenceEngine,
+        prefs = prefs,
     )
     val faceGenerator: FaceGenerator = UnconfiguredFaceGenerator()
-
-    private val prefs = context.getSharedPreferences("app", Context.MODE_PRIVATE)
 
     /**
      * Açılış: ilk seferde kütüphane boşsa CelebA-HQ'dan bir paket indirir, sonra

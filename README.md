@@ -14,11 +14,22 @@ estetik tercihleri öğrenir ve okunabilir bir kriter profili çıkarır.
    Model diske yazılmaz; açılışta kayıtlı seçimlerden yeniden kurulur.
 4. **Çift seçimi:** Aktif öğrenme (beklenen bilgi kazancı en yüksek çift), %10 keşif,
    %8 tutarlılık testi (eski bir kararın tekrarı). Çiftler hep aynı kategoriden.
-5. **Profil:** En yüksek skorlu görseller, tutarlılık oranı ve kriterler. Kriter skoru: kütüphanedeki
-   görsellerin bir kavrama ("koyu saç", "çil"...) CLIP benzerliği ile tercih skorun arasındaki korelasyon.
+5. **Analiz:** ~900 örüntülük bankadan (saç, göz, yüz yapısı, ten, makyaj, ifade, tarz, vücut,
+   fotoğraf ve kombinasyonları; `scripts/generate_concepts.py`) en çok çeken 400 ve iten 400 örüntü,
+   her seçimden sonra yeniden hesaplanır. Skor: görsellerin örüntüye CLIP benzerliği ile tercih skoru
+   arasındaki korelasyonun posterior beklentisi; ± belirsizlik ve "emin" işareti posterior örneklerinden.
+   Ayrıca k-means ile kendiliğinden çıkan arketipler (otomatik adlandırılmış yüz grupları).
+6. **Ayıklama:** CLIP zero-shot filtreleri (`assets/filters.json`): erkek, reşit olmayan görünümlü
+   (bilerek hassas), fotoğraf olmayan, yüzsüz, grup, düşük kalite; ayrıca kopyalar. 350 ms altındaki
+   seçimler muhtemel yanlış tıklama sayılıp 0.25 ağırlıkla modele girer.
 
 Simülasyonda (etkin boyutu ~28 olan sentetik embedding'ler, gürültülü kullanıcı) model gizli
-tercihle 50 seçimde ~0.73, 200 seçimde ~0.80, 400 seçimde ~0.91 korelasyon yakalıyor.
+tercihle 50 seçimde ~0.73, 200 seçimde ~0.80, 400 seçimde ~0.91 korelasyon yakalıyor. Aynı
+simülasyonda "emin" işaretli örüntü sayısı 15 seçimde 0, 50'de ~66, 100'de ~228, 400'de ~400;
+işaretlerin hepsi gerçek tercihle aynı yönde.
+
+CI (`scripts/build_assets.py`) CLIP görüntü modelini ve örüntü/filtre metin vektörlerini APK'ya
+gömer; filtreleri 300 gerçek CelebA-HQ görselinde çalıştırıp istatistiklerini log'a basar.
 
 ## Derleme
 
