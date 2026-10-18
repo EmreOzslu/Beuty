@@ -4,7 +4,9 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.beuty.app.AppContainer
 import com.beuty.app.data.db.ComparisonEntity
+import com.beuty.app.data.db.ImageEntity
 import com.beuty.app.data.db.Outcome
+import com.beuty.app.ml.EmbeddingStatus
 import com.beuty.app.ml.ImagePair
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -22,15 +24,28 @@ class CompareViewModel(private val container: AppContainer) : ViewModel() {
     private val _state = MutableStateFlow<CompareUiState>(CompareUiState.Loading)
     val state: StateFlow<CompareUiState> = _state.asStateFlow()
 
+    val embeddingStatus: StateFlow<EmbeddingStatus> = container.embeddingService.status
+
+    /** Her seçimde binlerce embedding'i yeniden okumamak için önbellek; sayılar değişince yenilenir. */
+    private var candidates: List<ImageEntity> = emptyList()
+    private var candidatesKey: Pair<Int, Int>? = null
+
     init {
         loadNext()
     }
 
     fun loadNext() {
         viewModelScope.launch {
-            val candidates = container.imageDao.getActive(category = null)
-            val history = container.comparisonRepository.recent(limit = 200)
-            val pair = container.pairSelector.next(candidates, history)
+            val dao = container.imageDao
+            val key = dao.countActive() to dao.countEmbeddedActive()
+            if (key != candidatesKey) {
+                candidates = dao.getActive(category = null)
+                candidatesKey = key
+            }
+            val history = container.comparisonRepository.all()
+            val pair = container.preferenceEngine.read { model ->
+                container.pairSelector.next(candidates, history, model)
+            }
             _state.value = if (pair == null) {
                 CompareUiState.NotEnoughImages
             } else {
@@ -44,20 +59,15 @@ class CompareViewModel(private val container: AppContainer) : ViewModel() {
         _state.value = CompareUiState.Loading
         viewModelScope.launch {
             val pair = ready.pair
-            container.comparisonRepository.record(
-                ComparisonEntity(
-                    firstId = pair.first.id,
-                    secondId = pair.second.id,
-                    outcome = outcome,
-                    responseMillis = System.currentTimeMillis() - ready.shownAt,
-                    isConsistencyProbe = pair.isConsistencyProbe,
-                ),
+            val comparison = ComparisonEntity(
+                firstId = pair.first.id,
+                secondId = pair.second.id,
+                outcome = outcome,
+                responseMillis = System.currentTimeMillis() - ready.shownAt,
+                isConsistencyProbe = pair.isConsistencyProbe,
             )
-            val a = pair.first.embedding
-            val b = pair.second.embedding
-            if (a != null && b != null) {
-                container.preferenceModel.update(a, b, outcome)
-            }
+            container.comparisonRepository.record(comparison)
+            container.preferenceEngine.observe(comparison)
             loadNext()
         }
     }

@@ -56,6 +56,7 @@ dependencies {
     ksp(libs.androidx.room.compiler)
     implementation(libs.androidx.documentfile)
     implementation(libs.coil.compose)
+    implementation(libs.onnxruntime.android)
     debugImplementation(libs.androidx.ui.tooling)
 
     testImplementation(libs.junit)

@@ -5,6 +5,7 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -17,6 +18,7 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -35,19 +37,28 @@ import coil.compose.AsyncImage
 import com.beuty.app.data.db.ImageCategory
 import com.beuty.app.data.db.ImageEntity
 import com.beuty.app.ui.AppViewModelFactory
+import com.beuty.app.ui.EmbeddingStatusLine
 
 @Composable
 fun LibraryScreen(viewModel: LibraryViewModel = viewModel(factory = AppViewModelFactory.Factory)) {
     val images by viewModel.images.collectAsStateWithLifecycle()
     val message by viewModel.message.collectAsStateWithLifecycle()
+    val busy by viewModel.busy.collectAsStateWithLifecycle()
+    val embeddingStatus by viewModel.embeddingStatus.collectAsStateWithLifecycle()
     val picker = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocumentTree()) { uri ->
         uri?.let(viewModel::importFolder)
     }
 
     Column(Modifier.fillMaxSize().padding(12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        Button(onClick = { picker.launch(null) }, modifier = Modifier.fillMaxWidth()) {
-            Text("Klasör içe aktar")
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Button(onClick = { picker.launch(null) }, enabled = !busy, modifier = Modifier.weight(1f)) {
+                Text("Klasör ekle")
+            }
+            OutlinedButton(onClick = { viewModel.importDataset() }, enabled = !busy, modifier = Modifier.weight(1f)) {
+                Text("CelebA-HQ +${LibraryViewModel.DATASET_BATCH}")
+            }
         }
+        EmbeddingStatusLine(embeddingStatus)
         Text(
             "Alt klasör adları portrait / full_body / explicit ise kategori otomatik atanır. " +
                 "Uzun bas: kategori değiştir veya çıkar. Toplam: ${images.size}",

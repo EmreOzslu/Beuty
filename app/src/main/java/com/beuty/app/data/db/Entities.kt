@@ -5,7 +5,7 @@ import androidx.room.ForeignKey
 import androidx.room.Index
 import androidx.room.PrimaryKey
 
-enum class ImageSource { LOCAL, SYNTHETIC }
+enum class ImageSource { LOCAL, DATASET, SYNTHETIC }
 
 /**
  * Görsel türü. Karşılaştırmalar aynı kategori içinde yapılır; aksi halde model
@@ -52,14 +52,4 @@ data class ComparisonEntity(
     /** Tutarlılık ölçümü için daha önce sorulmuş bir çiftin tekrarı mı. */
     val isConsistencyProbe: Boolean = false,
     val timestamp: Long = System.currentTimeMillis(),
-)
-
-/** Tercih modelinin serileştirilmiş durumu; tek satır tutulur. */
-@Entity(tableName = "preference_state")
-data class PreferenceStateEntity(
-    @PrimaryKey val id: Int = 0,
-    val modelVersion: Int,
-    val weights: FloatArray,
-    val updateCount: Int,
-    val updatedAt: Long = System.currentTimeMillis(),
 )

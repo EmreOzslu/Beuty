@@ -26,11 +26,21 @@ import coil.compose.AsyncImage
 import com.beuty.app.data.db.ImageEntity
 import com.beuty.app.data.db.Outcome
 import com.beuty.app.ui.AppViewModelFactory
+import com.beuty.app.ui.EmbeddingStatusLine
 
 @Composable
 fun CompareScreen(viewModel: CompareViewModel = viewModel(factory = AppViewModelFactory.Factory)) {
     val state by viewModel.state.collectAsStateWithLifecycle()
+    val embeddingStatus by viewModel.embeddingStatus.collectAsStateWithLifecycle()
 
+    Column(Modifier.fillMaxSize()) {
+        EmbeddingStatusLine(embeddingStatus, Modifier.padding(horizontal = 12.dp, vertical = 4.dp))
+        Box(Modifier.weight(1f)) { CompareContent(state, viewModel) }
+    }
+}
+
+@Composable
+private fun CompareContent(state: CompareUiState, viewModel: CompareViewModel) {
     when (val s = state) {
         CompareUiState.Loading -> Box(Modifier.fillMaxSize(), Alignment.Center) {
             CircularProgressIndicator()

@@ -16,7 +16,7 @@ private fun CreationExtras.container(): AppContainer = (this[APPLICATION_KEY] as
 object AppViewModelFactory {
     val Factory: ViewModelProvider.Factory = viewModelFactory {
         initializer { CompareViewModel(container()) }
-        initializer { LibraryViewModel(container().imageRepository) }
+        initializer { LibraryViewModel(container()) }
         initializer { ProfileViewModel(container()) }
     }
 }

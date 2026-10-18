@@ -7,7 +7,7 @@ import androidx.room.RoomDatabase
 import androidx.room.TypeConverters
 
 @Database(
-    entities = [ImageEntity::class, ComparisonEntity::class, PreferenceStateEntity::class],
+    entities = [ImageEntity::class, ComparisonEntity::class],
     version = 1,
     exportSchema = true,
 )
@@ -15,7 +15,6 @@ import androidx.room.TypeConverters
 abstract class AppDatabase : RoomDatabase() {
     abstract fun imageDao(): ImageDao
     abstract fun comparisonDao(): ComparisonDao
-    abstract fun preferenceStateDao(): PreferenceStateDao
 
     companion object {
         fun create(context: Context): AppDatabase =

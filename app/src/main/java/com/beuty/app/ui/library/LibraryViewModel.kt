@@ -3,9 +3,10 @@ package com.beuty.app.ui.library
 import android.net.Uri
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.beuty.app.AppContainer
 import com.beuty.app.data.db.ImageCategory
 import com.beuty.app.data.db.ImageEntity
-import com.beuty.app.data.repo.ImageRepository
+import com.beuty.app.ml.EmbeddingStatus
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -13,20 +14,39 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 
-class LibraryViewModel(private val repository: ImageRepository) : ViewModel() {
+class LibraryViewModel(private val container: AppContainer) : ViewModel() {
+    private val repository = container.imageRepository
+
     val images: StateFlow<List<ImageEntity>> =
         repository.images.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyList())
+
+    val embeddingStatus: StateFlow<EmbeddingStatus> = container.embeddingService.status
 
     private val _message = MutableStateFlow<String?>(null)
     val message: StateFlow<String?> = _message.asStateFlow()
 
-    fun importFolder(treeUri: Uri) {
+    private val _busy = MutableStateFlow(false)
+    val busy: StateFlow<Boolean> = _busy.asStateFlow()
+
+    fun importFolder(treeUri: Uri) = runImport {
+        val added = repository.importFolder(treeUri)
+        "$added yeni görsel eklendi"
+    }
+
+    fun importDataset(count: Int = DATASET_BATCH) = runImport {
+        val added = container.datasetImporter.import(count) { processed ->
+            _message.value = "CelebA-HQ indiriliyor: $processed/$count"
+        }
+        "$added görsel eklendi (erkek yüzleri analiz sırasında ayıklanacak)"
+    }
+
+    private fun runImport(block: suspend () -> String) {
+        if (_busy.value) return
+        _busy.value = true
         viewModelScope.launch {
-            val added = runCatching { repository.importFolder(treeUri) }
-            _message.value = added.fold(
-                onSuccess = { "$it yeni görsel eklendi" },
-                onFailure = { "İçe aktarma başarısız: ${it.message}" },
-            )
+            _message.value = runCatching { block() }.getOrElse { "İçe aktarma başarısız: ${it.message}" }
+            _busy.value = false
+            container.embeddingService.start()
         }
     }
 
@@ -38,7 +58,7 @@ class LibraryViewModel(private val repository: ImageRepository) : ViewModel() {
         viewModelScope.launch { repository.setExcluded(id, true) }
     }
 
-    fun clearMessage() {
-        _message.value = null
+    companion object {
+        const val DATASET_BATCH = 500
     }
 }

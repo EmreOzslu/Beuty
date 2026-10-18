@@ -4,7 +4,6 @@ import androidx.room.Dao
 import androidx.room.Insert
 import androidx.room.OnConflictStrategy
 import androidx.room.Query
-import androidx.room.Upsert
 import kotlinx.coroutines.flow.Flow
 
 @Dao
@@ -21,6 +20,13 @@ interface ImageDao {
     @Query("SELECT * FROM images WHERE id = :id")
     suspend fun getById(id: Long): ImageEntity?
 
+    /** Çıkarılmış görseller dahil: eski karşılaştırmalar model yeniden kurulurken kullanılır. */
+    @Query("SELECT * FROM images WHERE embedding IS NOT NULL")
+    suspend fun getEmbedded(): List<ImageEntity>
+
+    @Query("SELECT * FROM images WHERE embedding IS NOT NULL AND excluded = 0")
+    suspend fun getEmbeddedActive(): List<ImageEntity>
+
     @Query("SELECT * FROM images WHERE embedding IS NULL AND excluded = 0")
     suspend fun getMissingEmbeddings(): List<ImageEntity>
 
@@ -35,6 +41,12 @@ interface ImageDao {
 
     @Query("SELECT COUNT(*) FROM images WHERE excluded = 0")
     fun observeCount(): Flow<Int>
+
+    @Query("SELECT COUNT(*) FROM images WHERE excluded = 0")
+    suspend fun countActive(): Int
+
+    @Query("SELECT COUNT(*) FROM images WHERE excluded = 0 AND embedding IS NOT NULL")
+    suspend fun countEmbeddedActive(): Int
 }
 
 @Dao
@@ -50,13 +62,4 @@ interface ComparisonDao {
 
     @Query("SELECT COUNT(*) FROM comparisons")
     fun observeCount(): Flow<Int>
-}
-
-@Dao
-interface PreferenceStateDao {
-    @Query("SELECT * FROM preference_state WHERE id = 0")
-    suspend fun get(): PreferenceStateEntity?
-
-    @Upsert
-    suspend fun save(state: PreferenceStateEntity)
 }
