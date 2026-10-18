@@ -84,11 +84,14 @@ def filter_vectors(spec, embeddings):
     return out
 
 
+def p_reject(embedding, keep, reject, scale):
+    logits = scale * np.array([embedding @ keep, embedding @ reject])
+    return float(np.exp(logits[1] - logits.max()) / np.exp(logits - logits.max()).sum())
+
+
 def reject_reason(embedding, filters, scale):
     for reason, keep, reject, threshold in filters:
-        logits = scale * np.array([embedding @ keep, embedding @ reject])
-        p_reject = np.exp(logits[1] - logits.max()) / np.exp(logits - logits.max()).sum()
-        if p_reject > threshold:
+        if p_reject(embedding, keep, reject, scale) > threshold:
             return reason
     return None
 
@@ -130,16 +133,23 @@ def main() -> None:
     filters = filter_vectors(spec, filter_embeddings)
     reasons = Counter()
     by_label = Counter()
+    women_scores = {f[0]: [] for f in filters}
     for row, data in zip(rows, images):
         out = vision.run(None, {input_name: preprocess(data)})
         embedding = normalize(out[names.index("image_embeds")][0] if "image_embeds" in names else out[0][0])
         reason = reject_reason(embedding, filters, spec["logitScale"])
         reasons[reason or "KEPT"] += 1
-        if "label" in row["row"]:
-            by_label[(row["row"]["label"], reason or "KEPT")] += 1
+        label = row["row"].get("label")
+        by_label[(label, reason or "KEPT")] += 1
+        if label == 0:
+            for name, keep, reject, _ in filters:
+                women_scores[name].append(p_reject(embedding, keep, reject, spec["logitScale"]))
     print("filtre sonuçları (300 görsel):", dict(reasons))
-    if by_label:
-        print("etiket x sonuç:", {f"{k[0]}/{k[1]}": v for k, v in sorted(by_label.items(), key=str)})
+    print("etiket x sonuç (0=kadın, 1=erkek):", {f"{k[0]}/{k[1]}": v for k, v in sorted(by_label.items(), key=str)})
+    # Her filtrenin, kadın etiketli görsellerde tek başına uygulandığında P(reject) dağılımı.
+    for name, values in women_scores.items():
+        q = np.quantile(values, [0.5, 0.75, 0.9, 0.95, 0.99]) if values else []
+        print(f"kadın P(reject) {name}: medyan/75/90/95/99 =", " ".join(f"{v:.3f}" for v in q))
 
 
 if __name__ == "__main__":

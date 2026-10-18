@@ -38,8 +38,8 @@ class LibraryViewModel(private val container: AppContainer) : ViewModel() {
     }
 
     fun importDataset(count: Int = DATASET_BATCH) = runImport {
-        val added = container.datasetImporter.import(count) { processed ->
-            _message.value = "CelebA-HQ indiriliyor: $processed/$count"
+        val added = container.datasetImporter.import(count) { done ->
+            _message.value = "CelebA-HQ indiriliyor: $done/$count"
         }
         "$added görsel eklendi (uygun olmayanlar analiz sırasında ayıklanacak)"
     }

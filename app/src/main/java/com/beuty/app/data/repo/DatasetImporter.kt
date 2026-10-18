@@ -19,7 +19,8 @@ import java.io.File
 
 /**
  * CelebA-HQ (256x256) görsellerini Hugging Face datasets-server üzerinden indirir.
- * Erkek yüzleri embedding aşamasında CLIP ile ayıklanır (bkz. EmbeddingService).
+ * Veri setinin `label` alanı cinsiyet (0 kadın, 1 erkek; CI'daki filtre istatistikleriyle
+ * doğrulandı): erkek etiketliler hiç indirilmez. CLIP filtresi ikinci kontrol olarak kalır.
  */
 class DatasetImporter(
     context: Context,
@@ -28,22 +29,22 @@ class DatasetImporter(
     private val dir = File(context.filesDir, "dataset").apply { mkdirs() }
     private val prefs = context.getSharedPreferences("dataset", Context.MODE_PRIVATE)
 
-    /** [count] satır işler; eklenen görsel sayısını döner. */
+    /** [count] yeni kadın görseli ekleyene (veya veri seti bitene) kadar indirir; eklenen sayıyı döner. */
     suspend fun import(count: Int, onProgress: (Int) -> Unit): Int = withContext(Dispatchers.IO) {
         var offset = prefs.getInt(KEY_OFFSET, 0)
-        var processed = 0
         var added = 0
         val downloads = Semaphore(PARALLEL_DOWNLOADS)
 
-        while (processed < count) {
-            val length = minOf(PAGE_SIZE, count - processed)
-            val rows = JSONObject(Http.getText("$ROWS_URL&offset=$offset&length=$length")).getJSONArray("rows")
+        while (added < count) {
+            val rows = JSONObject(Http.getText("$ROWS_URL&offset=$offset&length=$PAGE_SIZE")).getJSONArray("rows")
             if (rows.length() == 0) break
 
+            val women = (0 until rows.length())
+                .map { rows.getJSONObject(it) }
+                .filter { it.getJSONObject("row").optInt("label", FEMALE) == FEMALE }
             val batch = coroutineScope {
-                (0 until rows.length()).map { i ->
+                women.map { row ->
                     async {
-                        val row = rows.getJSONObject(i)
                         val file = File(dir, "${row.getInt("row_idx")}.jpg")
                         val src = row.getJSONObject("row").getJSONObject("image").getString("src")
                         downloads.withPermit {
@@ -60,10 +61,9 @@ class DatasetImporter(
             }
 
             added += imageDao.insertAll(batch).count { it != -1L }
-            processed += rows.length()
             offset += rows.length()
             prefs.edit().putInt(KEY_OFFSET, offset).apply()
-            onProgress(processed)
+            onProgress(added)
         }
         added
     }
@@ -74,5 +74,6 @@ class DatasetImporter(
         const val PAGE_SIZE = 100
         const val PARALLEL_DOWNLOADS = 8
         const val KEY_OFFSET = "offset"
+        const val FEMALE = 0
     }
 }
