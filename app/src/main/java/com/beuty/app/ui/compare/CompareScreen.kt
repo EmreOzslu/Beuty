@@ -47,7 +47,8 @@ private fun CompareContent(state: CompareUiState, viewModel: CompareViewModel) {
         }
         CompareUiState.NotEnoughImages -> Box(Modifier.fillMaxSize().padding(24.dp), Alignment.Center) {
             Text(
-                "Aynı kategoride en az 2 görsel lazım. Kütüphane sekmesinden klasör içe aktar.",
+                "Görseller hazırlanıyor. İlk açılışta 500 görsel otomatik iniyor, birkaç dakika sürebilir. " +
+                    "Kütüphane sekmesinden kendi klasörünü de ekleyebilirsin.",
                 style = MaterialTheme.typography.bodyLarge,
             )
         }

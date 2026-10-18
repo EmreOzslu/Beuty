@@ -9,7 +9,6 @@ class BeutyApp : Application() {
     override fun onCreate() {
         super.onCreate()
         container = AppContainer(this)
-        // Eksik embedding'leri tamamlar ve tercih modelini kayıtlı seçimlerden kurar.
-        container.embeddingService.start()
+        container.bootstrap()
     }
 }

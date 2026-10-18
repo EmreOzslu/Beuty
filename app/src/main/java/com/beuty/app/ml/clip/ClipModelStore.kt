@@ -5,9 +5,13 @@ import com.beuty.app.data.net.Http
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.io.File
+import java.io.IOException
 
-/** CLIP ViT-B/32 (ONNX, quantized) dosyalarını ilk kullanımda indirir ve saklar. */
-class ClipModelStore(context: Context) {
+/**
+ * CLIP ViT-B/32 (ONNX, quantized) dosyalarını hazırlar: APK'ya gömülüyse (CI build)
+ * assets'ten kopyalar, değilse Hugging Face'ten indirir.
+ */
+class ClipModelStore(private val context: Context) {
     private val dir = File(context.filesDir, "clip").apply { mkdirs() }
 
     val visionModel: File get() = File(dir, "vision_model_quantized.onnx")
@@ -26,11 +30,23 @@ class ClipModelStore(context: Context) {
 
     suspend fun ensureDownloaded(onProgress: (Float) -> Unit) = withContext(Dispatchers.IO) {
         remote.forEachIndexed { index, (path, file) ->
-            if (!file.exists()) {
+            if (!file.exists() && !copyFromAssets(file)) {
                 Http.download("$BASE_URL/$path", file) { onProgress((index + it) / remote.size) }
             }
         }
         onProgress(1f)
+    }
+
+    private fun copyFromAssets(target: File): Boolean {
+        val partial = File(target.parentFile, target.name + ".part")
+        return try {
+            context.assets.open("clip/${target.name}").use { input ->
+                partial.outputStream().use { input.copyTo(it) }
+            }
+            partial.renameTo(target)
+        } catch (e: IOException) {
+            false
+        }
     }
 
     private companion object {

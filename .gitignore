@@ -9,3 +9,6 @@ build/
 .cxx
 *.apk
 *.aab
+
+# CI tarafından indirilip APK'ya gömülen model
+/app/src/main/assets/clip/

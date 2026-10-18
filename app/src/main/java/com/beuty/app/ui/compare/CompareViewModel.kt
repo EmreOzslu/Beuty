@@ -11,6 +11,7 @@ import com.beuty.app.ml.ImagePair
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.launch
 
 sealed interface CompareUiState {
@@ -32,6 +33,11 @@ class CompareViewModel(private val container: AppContainer) : ViewModel() {
 
     init {
         loadNext()
+        // İlk açılışta görseller arka planda iner; geldikçe boş ekrandan çık.
+        viewModelScope.launch {
+            combine(container.imageRepository.count, embeddingStatus) { count, status -> count to status }
+                .collect { if (_state.value is CompareUiState.NotEnoughImages) loadNext() }
+        }
     }
 
     fun loadNext() {
