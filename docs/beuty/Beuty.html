@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-o8fx3ZwRP+SNUQMr4q5tzh5d9ZQpmkIaSYc7Tg6MnPU=' 'sha256-K5hDJyiraewGHV1H+h89ebIahMSw+bmBSUOz7BTUqgk='; style-src 'sha256-s6BP3aGR/Q7FkXZxAsniE9sZc9/js4xwfFXkmV2e8AU='; img-src blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Beuty · Zevk Defteri</title><style>:root{color-scheme:dark;--bg:#151417;--panel:#201f24;--line:#3a3540;--txt:#f4ebed;--dim:#c0b5bf;--accent:#f2af9d;font:16px/1.55 system-ui,sans-serif}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:radial-gradient(ellipse at top right,#372230 0,transparent 38rem),var(--bg);color:var(--txt)}header,main,footer{max-width:950px;margin:auto;padding:1.25rem clamp(.85rem,4vw,2.5rem)}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);font-size:.69rem;letter-spacing:.16em}a{color:inherit}.brand{text-decoration:none;font:1.75rem Georgia,serif}.brand span,.kicker{color:var(--accent)}.hero{padding:clamp(1.5rem,4vw,3rem) 0 1rem}.hero>p{max-width:58ch}.kicker{font-size:.73rem;letter-spacing:.17em;font-weight:700}h1,h2{font:normal clamp(2.6rem,8vw,5rem)/.99 Georgia,serif;margin:.45rem 0 1rem}h2{font-size:clamp(1.6rem,4vw,2.2rem)}p,li{color:var(--dim)}nav,.actions{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin:.75rem 0}.panel{padding:clamp(.85rem,3vw,1.6rem);border:1px solid var(--line);border-radius:18px;background:var(--panel)}button,input,select{font:inherit;color:inherit;max-width:100%;min-width:0}button,select,input:not([type=file]):not([type=checkbox]){background:#2e292f;border:1px solid var(--line);min-height:44px;border-radius:10px;padding:.45rem .75rem}button{cursor:pointer}button:hover,button[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}button:disabled{opacity:.5;cursor:default}:focus-visible{outline:2px solid var(--accent);outline-offset:3px}img{display:block;width:100%;object-fit:contain;background:#17151a;border-radius:12px}#portrait{max-height:47vh;margin:.6rem auto 1.2rem}#scores{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:.35rem}#scores button{padding:0}#scores button:last-child{border-color:var(--accent)}#status:empty{display:none}#status{min-height:1.55rem;color:var(--accent)}.muted,footer{font-size:.86rem;color:var(--dim)}#gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:.8rem;margin:1rem 0}.tile{border:1px solid var(--line);padding:.65rem;border-radius:12px}.tile img{height:118px}.tile label{display:grid;margin:.4rem 0;font-size:.83rem}.tile button{margin:.25rem .22rem 0 0}#duo{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}#duo img{height:clamp(110px,35vw,280px);margin-top:.35rem}.check{display:block;margin:.65rem 0}details{border-top:1px solid var(--line);padding-top:.75rem;margin-top:1rem}summary{cursor:pointer}input[type=file]{max-width:100%}@media(max-width:555px){#scores{grid-template-columns:repeat(5,minmax(0,1fr))}}
+
+.actions>label{min-width:0;max-width:100%}.actions>label>input[type=file]{display:block;width:100%}
+</style>
+</head><body>
+<header><a href="#top" class="brand">Beuty<span>.</span></a><div>ÖZEL ZEVK DEFTERİ</div></header>
+<main id="top">
+<section class="hero">
+ <p class="kicker">KİŞİSEL ESTETİK · 90 / 10</p><h1>Gözün neyi seçiyor?</h1><p>Beğenini puanlardan öğrenen, arada seni şaşırtan özel bir defter. Fotoğraflar bu tarayıcıda kalır.</p>
+ <nav aria-label="Bölümler"><button id="nav-rate" aria-pressed="true">Puanla</button><button id="nav-pair" aria-pressed="false">Karşılaştır</button><button id="nav-profile" aria-pressed="false">Profil</button><button id="nav-library" aria-pressed="false">Kütüphane</button></nav>
+</section>
+<p id="status" role="status" aria-live="polite"></p>
+<section id="rate" class="panel">
+ <div id="empty"><h2>İlk fotoğrafların</h2><p>Kütüphaneden izinli yetişkin fotoğrafları ekle. Beuty hazır bir kişi listesi indirmez.</p><button id="go-library">Kütüphaneye git</button></div>
+ <div id="card" hidden><p id="mode" class="kicker"></p><img id="portrait" alt="Puanlanan fotoğraf"><h2>Bu kareye kaç verirsin?</h2>
+ <div id="scores" aria-label="1 ile 10 arasında puan"></div>
+ <div class="actions"><button id="skip">Atla</button></div>
+ <p class="muted">Puan fotoğraf için; kişiyi etiketlemek için değil.</p></div><div class="actions"><button id="undo">Son işlemi geri al</button></div>
+</section>
+<section id="pair" class="panel" hidden>
+ <h2>İki kare, bir tercih</h2><p>Bu seçimler ayrı saklanır. 10 puan isabeti hesabına girmez.</p>
+ <label class="check"><input id="same" type="checkbox"> Aynı kişinin iki karesini karşılaştır</label>
+ <div id="duo"></div><div class="actions"><button id="tie" hidden>Fark yok</button><button id="pair-next">Başka çift</button></div>
+</section>
+<section id="profile" class="panel" hidden>
+ <h2>Beğeni haritan</h2><div id="metrics"></div>
+ <label>Örüntü kategorisi <select id="profile-kind"><option value="portrait">Portre</option><option value="full">Tam boy</option></select></label>
+ <ul id="insights"></ul><p class="muted">Örüntüler korelasyondur. Etiketleri sen ekliyorsun; model yüzden kimlik, yaş veya kişilik çıkarmaz.</p>
+</section>
+<section id="library" class="panel" hidden>
+ <h2>Özel kütüphane</h2><p>Toplu fotoğraf ekleyebilirsin. Aynı kişiye aynı kısa etiketi ver: farklı kareler aynı grupta kalır. Örüntüler için ışık, ifade veya stil gibi özellikleri virgülle ayır.</p>
+ <label class="check"><input id="rights" type="checkbox"> Görseller kullanım iznim olan yetişkinlere ait.</label>
+ <div class="actions"><label>Tür <select id="import-kind"><option value="portrait">Portre</option><option value="full">Tam boy</option></select></label><input id="files" type="file" accept="image/jpeg,image/png,image/webp" multiple disabled aria-label="Fotoğraf ekle"></div>
+ <label>Ara <input id="search" type="search" placeholder="Kişi etiketi veya anahtar kelime"></label><div id="gallery"></div>
+ <div class="actions"><button id="more" hidden>Daha fazla göster</button><button id="retry-skipped">Atlananları yeniden aç</button></div>
+ <details><summary>Yerel veri ve yedek</summary><p>Yedek fotoğraf ve puan içerir; başkalarıyla paylaşma. Geri yükleme, bu defterdeki mevcut veriyi değiştirir. Boş veri bir fotoğraf klasörünü silmez.</p>
+ <div class="actions"><button id="export">Yedek indir</button><label>Yedek aç <input id="restore" type="file" accept="application/json,.json"></label><button id="reset">Defteri sıfırla</button></div></details>
+</section>
+</main><footer>Beuty · Cihaz içi · Hesap yok, yükleme yok</footer>
+<script>/* Beuty local preference model. Training uses only human ratings and optional tags. */
+(function(g){
+'use strict';
+const avg=(xx)=>xx.length?xx.reduce((a,b)=>a+b,0)/xx.length:0;
+const clean=(s)=>String(s??'').trim().toLocaleLowerCase('tr').slice(0,64);
+const group=x=>clean(x.person)||'@'+x.id;
+const tokens=x=>new Set((x.tags||[]).map(clean).filter(Boolean));
+const clamp=(v,l,h)=>Math.max(l,Math.min(h,v));
+const valid=n=>Number.isInteger(n)&&n>=1&&n<=10;
+const fit=(photos,item,omit='')=>{
+ const data=photos.filter(x=>x.kind===item.kind&&valid(x.rating)&&group(x)!==omit);
+ const by=new Map();
+ for(const x of data){const k=group(x);if(!by.has(k))by.set(k,[]);by.get(k).push(x);}
+ const baseline=by.size?avg([...by.values()].map(r=>avg(r.map(x=>x.rating)))):5.5;
+ const target=tokens(item);
+ const near=[];
+ for(const rows of by.values()){
+  let best=0,score=0;
+  for(const x of rows){
+   const a=tokens(x),i=[...a].filter(t=>target.has(t)).length;
+   const sim=i?(i/(a.size+target.size-i)):0;
+   if(sim>best){best=sim;score=x.rating;}
+  }
+  if(best)near.push([best,score]);
+ }
+ near.sort((a,b)=>b[0]-a[0]);
+ const lead=near.slice(0,12),sum=lead.reduce((s,a)=>s+a[0],0);
+ return {value:clamp((2*baseline+lead.reduce((s,[w,v])=>s+w*v,0))/(2+sum),1,10),support:lead.length};
+};
+function recommend(photos,history=[],random=Math.random,pairs=[]){
+ const recent=history.slice(-9), blocked=new Set(recent.map(x=>x.person));
+ const pool=photos.filter(x=>x.blob&&!valid(x.rating)&&!x.skipped);
+ const historyGroups=new Set(history.map(x=>x.person));
+ const unseen=pool.filter(x=>!historyGroups.has(group(x)));
+ let choices=unseen.length?unseen:pool.filter(x=>!blocked.has(group(x)));
+ if(!choices.length)choices=pool;
+ if(!choices.length)return null;
+ const ready=new Set(photos.filter(x=>valid(x.rating)).map(group)).size>=12;
+ const mode=!ready?'calibration':history.filter(x=>x.mode!=='calibration').length%10===9?'explore':'match';
+ const photosById=new Map(photos.map(x=>[x.id,x]));
+ const recentPairs=pairs.slice(-32).filter(q=>q.winner!==null);
+ const secondary=item=>{
+  const a=tokens(item);let t=0,n=0;
+  for(const q of recentPairs){
+   const w=photosById.get(q.winner),l=photosById.get(q.winner===q.first?q.second:q.first);
+   if(!w||!l||w.kind!==item.kind||group(w)===group(item)||group(l)===group(item))continue;
+   const sim=x=>{const b=tokens(x),common=[...b].filter(k=>a.has(k)).length;return common?common/(b.size+a.size-common):0;};
+   const vote=sim(w)-sim(l);if(vote){t+=vote;n++;}
+  }
+  return n?0.16*t/n:0;
+ };
+ const scored=choices.map(item=>{const p=fit(photos,item,group(item));return {item,p,key:mode==='match'?p.value+secondary(item)+random()*.001:mode==='explore'?p.value*.25+2/(1+p.support)+random()*.2:random()};});
+ const winner=scored.sort((a,b)=>b.key-a.key)[0];
+ return {id:winner.item.id,person:group(winner.item),mode,prediction:winner.p.value,support:winner.p.support,
+   audit:ready&&winner.p.support>0&&Boolean(clean(winner.item.person))&&!photos.some(x=>group(x)===group(winner.item)&&valid(x.rating))&&!historyGroups.has(group(winner.item))};
+}
+function insights(photos,kind){
+ const tags=new Map(), all=photos.filter(x=>valid(x.rating)&&x.kind===kind);
+ for(const t of new Set(all.flatMap(x=>[...tokens(x)]))){
+  const yes=new Map(), no=new Map();
+  for(const x of all){const m=tokens(x).has(t)?yes:no,k=group(x);if(!m.has(k))m.set(k,[]);m.get(k).push(x.rating);}
+  for(const k of yes.keys())no.delete(k); // avoid putting the same face in both groups
+  if(yes.size<3||no.size<3)continue;
+  const d=avg([...yes.values()].map(avg))-avg([...no.values()].map(avg));
+  tags.set(t,{tag:t,delta:d,n:yes.size,control:no.size});
+ }
+ return [...tags.values()].sort((a,b)=>Math.abs(b.delta)-Math.abs(a.delta)).slice(0,5);
+}
+function measure(h){
+ const rs=h.filter(x=>x.audit&&valid(x.rating)), match=rs.filter(x=>x.mode==='match'), explore=rs.filter(x=>x.mode==='explore');
+ return {n:rs.length,match:match.length,ten:match.filter(x=>x.rating===10).length,nine:match.filter(x=>x.rating>=9).length,
+  explore:explore.length,discoveries:explore.filter(x=>x.rating===10).length};
+}
+function pair(photos, preferSame=false){
+ const seen=photos.filter(x=>valid(x.rating)&&x.blob);
+ for(const a of [...seen].reverse()){
+  const b=seen.find(x=>x.id!==a.id&&x.kind===a.kind&&(preferSame?Boolean(clean(a.person))&&group(x)===group(a):group(x)!==group(a)&&Math.abs(x.rating-a.rating)<=1));
+  if(b)return [a,b];
+ }
+ return null;
+}
+const api={fit,recommend,insights,measure,pair,group,valid,clean};
+if(typeof module==='object'&&module.exports)module.exports=api;else g.Beuty=api;
+})(globalThis);
+</script><script>'use strict';
+const $=id=>document.getElementById(id), M=window.Beuty;
+const MAX_ROWS=5000,MAX_BACKUP=250*1024*1024, MAX_IMAGE=12*1024*1024;
+const KINDS=['portrait','full'], TYPES=['image/jpeg','image/png','image/webp'];
+const panels=['rate','pair','profile','library'];
+let tab='rate',db, photos=[], meta={events:[],pairs:[]}, current=null, undo=null, duo=null, pairCursor=0, busy=false, limit=24;
+const urls=new WeakMap();
+function say(msg){$('status').textContent=msg;}
+function blobURL(x){if(!urls.has(x.blob))urls.set(x.blob,URL.createObjectURL(x.blob));return urls.get(x.blob);}
+function dispose(x){if(x?.blob&&urls.has(x.blob)){URL.revokeObjectURL(urls.get(x.blob));urls.delete(x.blob);}}
+function el(tag,txt){const x=document.createElement(tag);if(txt)x.textContent=txt;return x;}
+function btn(txt,fn){const b=el('button',txt);b.type='button';b.onclick=fn;return b;}
+function image(x,alt){const img=el('img');img.src=blobURL(x);img.alt=alt;return img;}
+function request(req){return new Promise((resolve,reject)=>{req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error);});}
+function txWork(fn){return new Promise((resolve,reject)=>{
+ const t=db.transaction(['photos','meta'],'readwrite');t.oncomplete=resolve;t.onabort=t.onerror=()=>reject(t.error||new Error('Kayıt tamamlanamadı'));
+ try{fn(t.objectStore('photos'),t.objectStore('meta'));}catch(e){t.abort();reject(e);}
+});}
+const persist=(row,next)=>txWork((p,m)=>{if(row)p.put(row);if(next)m.put(next,'app');});
+const refresh=()=>{if(tab==='rate')renderRate();if(tab==='profile')renderProfile();if(tab==='pair')renderPair();if(tab==='library')renderLibrary();};
+function run(fn){if(!db||busy)return;busy=true;return Promise.resolve().then(fn).catch(e=>say(e.message||'İşlem tamamlanamadı.')).finally(()=>{busy=false;});}
+function openTab(next){tab=next;for(const p of panels){$(p).hidden=p!==next;$('nav-'+p).setAttribute('aria-pressed',String(p===next));}refresh();}
+panels.forEach(p=>$('nav-'+p).onclick=()=>openTab(p));$('go-library').onclick=()=>openTab('library');
+function pick(){
+ const r=M.recommend(photos,meta.events,Math.random,meta.pairs);if(!r)return null;
+ return {...r,photo:photos.find(x=>x.id===r.id)};
+}
+function renderRate(){
+ if(!current||!photos.some(x=>x.id===current.id&&!M.valid(x.rating)&&!x.skipped))current=pick();
+ $('empty').hidden=!!current;$('card').hidden=!current;
+ $('undo').disabled=!undo;
+ if(!current){
+  $('portrait').removeAttribute('src');
+  $('empty').querySelector('h2').textContent=photos.length?'Sıradaki kare kalmadı':'İlk fotoğrafların';
+  $('empty').querySelector('p').textContent=photos.length?'Yeni kare ekle veya Kütüphane’den atlananları yeniden aç.':'Kütüphaneden izinli yetişkin fotoğrafları ekle. Beuty hazır bir kişi listesi indirmez.';
+  return;
+ }
+ $('portrait').src=blobURL(current.photo);
+ $('mode').textContent={calibration:'KALİBRASYON',match:'SANA YAKIN',explore:'KEŞİF'}[current.mode];
+}
+for(let n=1;n<=10;n++)$('scores').append(btn(String(n),()=>answer(n)));
+$('skip').onclick=()=>answer(null);
+function answer(value){run(async()=>{
+ if(!current)return;
+ const row=current.photo, old=meta, nextRow={...row,rating:value,skipped:value===null};
+ const {photo,...record}=current;
+ const next={...old,events:[...old.events,{...record,rating:value,at:Date.now()}].slice(-MAX_ROWS*3)};
+ await persist(nextRow,next);
+ undo={row,meta:old};photos=photos.map(x=>x.id===row.id?nextRow:x);meta=next;current=null;
+ say(value===null?'Kare atlandı.':value+'/10 cihazda kaydedildi.');renderRate();
+});}
+$('undo').onclick=()=>run(async()=>{
+ if(!undo)return;const u=undo;
+ await persist(u.row,u.meta);meta=u.meta;photos=photos.map(x=>x.id===u.row.id?u.row:x);
+ undo=null;current=null;say('Son puanlama işlemi geri alındı.');refresh();
+});
+function renderProfile(){
+ const s=M.measure(meta.events);
+ $('metrics').replaceChildren(el('p',photos.filter(x=>M.valid(x.rating)).length+' puanlanan kare · '+meta.pairs.length+' ikili seçim'),
+ el('p',s.n?'Gruplandırılmış yeni kişilerde: '+s.n+' ölçüm. Yakın önerilerde '+s.ten+'/'+s.match+' tam 10, '+s.nine+'/'+s.match+' en az 9. Keşifte '+s.discoveries+'/'+s.explore+' tam 10.':'Henüz ölçülebilir yeni kişi yok. İlk 12 kişi öğrenme aşamasıdır; yeni kişileri Kütüphane’de etiketle. Etiketsiz kartlar isabet hesabına girmez.'));
+ const e=M.insights(photos,$('profile-kind').value);
+ $('insights').replaceChildren(...(e.length?e.map(x=>el('li',x.tag+': '+(x.delta>=0?'+':'')+x.delta.toFixed(1)+' puan farkı · '+x.n+' etiketli / '+x.control+' karşı örnek')):[el('li','Yeterli örnek yok. Her etiket için iki tarafta da en az üç farklı kişi grubu gerekli.')]));
+}
+$('profile-kind').onchange=renderProfile;
+function renderPair(){
+ const safe=photos.filter(x=>x.blob&&M.valid(x.rating));
+ const ordered=safe.slice(pairCursor%safe.length).concat(safe.slice(0,pairCursor%safe.length));
+ duo=M.pair(ordered,$('same').checked);$('tie').hidden=!duo;
+ $('duo').replaceChildren(...(duo?duo.map((x,i)=>{const c=el('div');c.append(image(x,i?'İkinci kare':'İlk kare'),btn(i?'İkinciyi seç':'İlki seç',()=>pairAnswer(x.id)));return c;}):[el('p','Henüz bu türde karşılaştırılabilir iki puanlı kare yok.')]));
+}
+$('same').onchange=()=>{pairCursor=0;renderPair();};$('tie').onclick=()=>pairAnswer(null);$('pair-next').onclick=()=>{pairCursor++;renderPair();};
+function pairAnswer(winner){run(async()=>{
+ if(!duo)return;const next={...meta,pairs:[...meta.pairs,{first:duo[0].id,second:duo[1].id,winner,at:Date.now()}].slice(-MAX_ROWS*3)};
+ await persist(null,next);meta=next;undo=null;pairCursor++;say('Karşılaştırma cihazda kaydedildi.');renderPair();
+});}
+function textField(label,value,onChange){
+ const l=el('label',label),input=el('input');input.value=value;input.maxLength=200;input.onchange=()=>onChange(input.value);l.append(input);return l;
+}
+function change(row,patch){run(async()=>{
+ const x={...row,...patch};await persist(x);photos=photos.map(q=>q.id===x.id?x:q);undo=null;current=null;say('Kare bilgisi kaydedildi.');if(tab!=='library')refresh();
+});}
+function renderLibrary(){
+ const q=M.clean($('search').value);const list=photos.filter(x=>!q||[x.person,...x.tags].some(t=>M.clean(t).includes(q)));
+ $('more').hidden=list.length<=limit;
+ $('gallery').replaceChildren(...list.slice(0,limit).map(x=>{
+  const c=el('article');c.className='tile';
+  const k=el('label','Fotoğraf türü');const s=el('select');
+  for(const [v,txt] of [['portrait','Portre'],['full','Tam boy']]){const o=el('option',txt);o.value=v;s.append(o);}s.value=x.kind;s.onchange=()=>change(x,{kind:s.value});k.append(s);
+  const thumb=image(x,'Kütüphane örneği');thumb.loading='lazy';
+  c.append(thumb,textField('Kişi etiketi',x.person,v=>change(x,{person:M.clean(v)})),
+   textField('Kare etiketleri',x.tags.join(', '),v=>change(x,{tags:tags(v)})),k,
+   el('span',M.valid(x.rating)?x.rating+'/10':x.skipped?'Atlandı':'Puanlanmadı'),
+   btn('Puanı kaldır',()=>removeScore(x)),btn('Kareyi sil',()=>removePhoto(x)));
+  return c;
+ }));
+}
+function tags(v){return [...new Set(String(v).split(',').map(M.clean).filter(Boolean))].slice(0,16);}
+$('search').oninput=()=>{limit=24;renderLibrary();};
+$('more').onclick=()=>{limit+=24;renderLibrary();};
+function removeScore(x){run(async()=>{
+ const y={...x,rating:null,skipped:false},next={...meta,events:meta.events.filter(e=>e.id!==x.id),pairs:meta.pairs.filter(p=>p.first!==x.id&&p.second!==x.id)};
+ await persist(y,next);photos=photos.map(i=>i.id===x.id?y:i);meta=next;undo=null;current=null;refresh();
+});}
+function removePhoto(x){run(async()=>{
+ const next={...meta,events:meta.events.filter(e=>e.id!==x.id),pairs:meta.pairs.filter(p=>p.first!==x.id&&p.second!==x.id)};
+ await txWork((p,m)=>{p.delete(x.id);m.put(next,'app');});photos=photos.filter(i=>i.id!==x.id);dispose(x);meta=next;undo=null;current=null;refresh();
+});}
+$('retry-skipped').onclick=()=>run(async()=>{
+ const changes=photos.filter(x=>x.skipped).map(x=>({...x,skipped:false}));const ids=new Set(changes.map(x=>x.id));
+ const next={...meta,events:meta.events.filter(e=>!(ids.has(e.id)&&!M.valid(e.rating)))};
+ await txWork((p,m)=>{changes.forEach(x=>p.put(x));m.put(next,'app');});photos=photos.map(x=>ids.has(x.id)?{...x,skipped:false}:x);meta=next;undo=null;current=null;refresh();say(changes.length+' kare yeniden açıldı.');
+});
+$('rights').onchange=()=>{$('files').disabled=!$('rights').checked;};
+async function hash(blob){const raw=await blob.arrayBuffer();const d=await crypto.subtle.digest('SHA-256',raw);return Array.from(new Uint8Array(d),x=>x.toString(16).padStart(2,'0')).join('');}
+async function imageValid(file){
+ if(!TYPES.includes(file.type)||!file.size||file.size>MAX_IMAGE)return false;
+ const b=new Uint8Array(await file.slice(0,16).arrayBuffer());
+ if(file.type==='image/png')return [137,80,78,71,13,10,26,10].every((v,i)=>b[i]===v);
+ if(file.type==='image/jpeg')return b[0]===255&&b[1]===216&&b[2]===255;
+ return String.fromCharCode(...b.slice(0,4))==='RIFF'&&String.fromCharCode(...b.slice(8,12))==='WEBP';
+}
+$('files').onchange=()=>{const files=[...$('files').files];$('files').value='';run(async()=>{
+ if(!$('rights').checked||!files.length)return;
+ const rows=[],seen=new Set(photos.map(x=>x.id));
+ for(const f of files){
+  if(photos.length+rows.length>=MAX_ROWS)break;
+  if(!await imageValid(f))continue;
+  const id=await hash(f);if(seen.has(id))continue;seen.add(id);
+  rows.push({id,blob:f,kind:$('import-kind').value,person:'',tags:[],rating:null,skipped:false});
+ }
+ await txWork(p=>rows.forEach(x=>p.put(x)));
+ photos.push(...rows);undo=null;current=null;say(rows.length+' kare eklendi; '+(files.length-rows.length)+' dosya atlandı (kopya, format veya sınır).');refresh();
+});};
+function dataURL(blob){return new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=()=>no(r.error);r.readAsDataURL(blob);});}
+$('export').onclick=()=>run(async()=>{
+ if(photos.reduce((n,x)=>n+x.blob.size,0)*1.36>MAX_BACKUP)throw Error('Bu defter tek yedek için çok büyük.');
+ const out=[];for(const {blob,...x} of photos)out.push({...x,data:await dataURL(blob)});
+ const file=new Blob([JSON.stringify({schema:1,photos:out,meta})],{type:'application/json'});
+ if(file.size>MAX_BACKUP)throw Error('Bu defter tek yedek için çok büyük.');
+ const url=URL.createObjectURL(file),a=el('a');a.href=url;a.download='beuty-ozel-yedek.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),10000);say('Özel yedek indiriliyor.');
+});
+async function fromURL(s){
+ const v=/^data:(image\/(?:jpeg|png|webp));base64,([A-Za-z0-9+/=]+)$/.exec(String(s));
+ if(!v||v[2].length>MAX_IMAGE*1.34+8)throw Error('Yedekte geçersiz görsel.');
+ const bin=atob(v[2]),bytes=Uint8Array.from(bin,c=>c.charCodeAt(0));
+ const b=new Blob([bytes],{type:v[1]});if(!await imageValid(b))throw Error('Yedek görsel biçimi uyuşmuyor.');return b;
+}
+$('restore').onchange=()=>{const f=$('restore').files[0];$('restore').value='';run(async()=>{
+ if(!f||!confirm('Bu defter mevcut yerel defterin yerini alsın mı?'))return;
+ if(f.size>MAX_BACKUP)throw Error('Yedek çok büyük.');
+ const b=JSON.parse(await f.text());
+ if(b.schema!==1||!Array.isArray(b.photos)||b.photos.length>MAX_ROWS||!Array.isArray(b.meta?.events)||!Array.isArray(b.meta?.pairs))throw Error('Beuty yedek biçimi geçersiz.');
+ const rows=[],ids=new Set();
+ for(const x of b.photos){
+  if(!x||!KINDS.includes(x.kind))throw Error('Yedekte geçersiz kategori.');
+  const blob=await fromURL(x.data),id=await hash(blob);
+  if(id!==x.id||ids.has(id))throw Error('Yedekte kare kimliği uyuşmuyor.');
+  ids.add(id);rows.push({id,blob,kind:x.kind,person:M.clean(x.person),tags:tags(Array.isArray(x.tags)?x.tags.join(','):''),rating:M.valid(x.rating)?x.rating:null,skipped:!!x.skipped&&!M.valid(x.rating)});
+ }
+ const next={events:b.meta.events.slice(-MAX_ROWS*3).filter(x=>x&&ids.has(x.id)&&['calibration','match','explore'].includes(x.mode)).map(x=>({id:x.id,person:M.clean(x.person),mode:x.mode,prediction:Number.isFinite(x.prediction)?x.prediction:5.5,support:Number.isSafeInteger(x.support)?x.support:0,rating:M.valid(x.rating)?x.rating:null,audit:x.audit===true,at:Number.isFinite(x.at)?x.at:0})),
+ pairs:b.meta.pairs.slice(-MAX_ROWS*3).filter(x=>x&&ids.has(x.first)&&ids.has(x.second)&&(x.winner===null||x.winner===x.first||x.winner===x.second)).map(x=>({first:x.first,second:x.second,winner:x.winner,at:Number.isFinite(x.at)?x.at:0}))};
+ await txWork((p,m)=>{p.clear();rows.forEach(x=>p.put(x));m.put(next,'app');});
+ photos.forEach(dispose);photos=rows;meta=next;undo=null;current=null;refresh();say('Yedek geri yüklendi.');
+});};
+$('reset').onclick=()=>run(async()=>{
+ if(!confirm('Bu tarayıcıdaki Beuty fotoğrafları ve puanları silinsin mi? Kaynak dosyalar kalır.'))return;
+ await txWork((p,m)=>{p.clear();m.clear();});photos.forEach(dispose);photos=[];meta={events:[],pairs:[]};undo=null;current=null;refresh();say('Yerel defter sıfırlandı.');
+});
+(async()=>{try{
+ const req=indexedDB.open('beuty-private-v1',1);req.onupgradeneeded=()=>{req.result.createObjectStore('photos',{keyPath:'id'});req.result.createObjectStore('meta');};
+ const opened=await request(req);const t=opened.transaction(['photos','meta']);
+ const [rows,state]=await Promise.all([request(t.objectStore('photos').getAll()),request(t.objectStore('meta').get('app'))]);
+ photos=rows;meta=state||meta;db=opened;refresh();
+}catch(e){say('Yerel kayıt alanı açılamadı. Normal bir tarayıcı sekmesiyle tekrar dene.');}})();
+</script></body></html>

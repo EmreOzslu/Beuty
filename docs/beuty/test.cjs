@@ -1,0 +1,25 @@
+const assert=require('node:assert/strict'),m=require('./model.js');
+const x=(id,kind,tag,rating=null,person=id)=>({id,kind,tags:[tag],rating,person,blob:true});
+const train=Array.from({length:12},(_,i)=>x('old'+i,'portrait',i<6?'soft':'hard',i<6?10:2));
+const pool=Array.from({length:20},(_,i)=>x('new'+i,'portrait',i<12?'soft':'rare'));
+assert(m.fit(train,pool[0]).value>m.fit(train,pool.at(-1)).value);
+assert.equal(m.fit(train,x('other','full','soft')).support,0);
+assert.equal(m.fit(train,x('xx','portrait','soft'),'old0').support,5);
+let history=[];
+for(let i=0;i<20;i++)history.push({...m.recommend([...train,...pool],history,()=>.2),rating:10});
+assert.equal(history.filter(q=>q.mode==='match').length,18);
+assert.equal(history.filter(q=>q.mode==='explore').length,2);
+assert.equal(new Set(history.map(q=>q.person)).size,20);
+assert.equal(history[9].mode,'explore');
+assert.equal(m.measure(history).ten,12); // rare tags have no training support
+assert.equal(m.recommend([pool[0]],[],()=>.2).mode,'calibration');
+assert.equal(m.recommend([...train,x('untagged','portrait','soft',null,'')],[],()=>.2).audit,false);
+const same=x('same','portrait','soft',null,'old0');
+assert.equal(m.recommend([...train,same],[],()=>.2).audit,false);
+assert.equal(m.insights(train,'portrait')[0].n,6);
+assert.equal(m.insights(train.slice(0,4),'portrait').length,0);
+assert.equal(m.pair([train[0],train[1]],true),null);
+assert(m.pair([train[0],x('other','portrait','soft',10,'old0')],true));
+assert(m.pair([train[0],train[1]],false));
+assert.equal(m.measure([{mode:'match',rating:10,audit:false}]).n,0);
+console.log('16 Beuty assertions passed.');

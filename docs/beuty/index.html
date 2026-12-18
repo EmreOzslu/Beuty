@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Beuty · Zevk Defteri</title><link rel="stylesheet" href="./style.css"><script defer src="./model.js"></script><script defer src="./app.js"></script>
+</head><body>
+<header><a href="#top" class="brand">Beuty<span>.</span></a><div>ÖZEL ZEVK DEFTERİ</div></header>
+<main id="top">
+<section class="hero">
+ <p class="kicker">KİŞİSEL ESTETİK · 90 / 10</p><h1>Gözün neyi seçiyor?</h1><p>Beğenini puanlardan öğrenen, arada seni şaşırtan özel bir defter. Fotoğraflar bu tarayıcıda kalır.</p>
+ <nav aria-label="Bölümler"><button id="nav-rate" aria-pressed="true">Puanla</button><button id="nav-pair" aria-pressed="false">Karşılaştır</button><button id="nav-profile" aria-pressed="false">Profil</button><button id="nav-library" aria-pressed="false">Kütüphane</button></nav>
+</section>
+<p id="status" role="status" aria-live="polite"></p>
+<section id="rate" class="panel">
+ <div id="empty"><h2>İlk fotoğrafların</h2><p>Kütüphaneden izinli yetişkin fotoğrafları ekle. Beuty hazır bir kişi listesi indirmez.</p><button id="go-library">Kütüphaneye git</button></div>
+ <div id="card" hidden><p id="mode" class="kicker"></p><img id="portrait" alt="Puanlanan fotoğraf"><h2>Bu kareye kaç verirsin?</h2>
+ <div id="scores" aria-label="1 ile 10 arasında puan"></div>
+ <div class="actions"><button id="skip">Atla</button></div>
+ <p class="muted">Puan fotoğraf için; kişiyi etiketlemek için değil.</p></div><div class="actions"><button id="undo">Son işlemi geri al</button></div>
+</section>
+<section id="pair" class="panel" hidden>
+ <h2>İki kare, bir tercih</h2><p>Bu seçimler ayrı saklanır. 10 puan isabeti hesabına girmez.</p>
+ <label class="check"><input id="same" type="checkbox"> Aynı kişinin iki karesini karşılaştır</label>
+ <div id="duo"></div><div class="actions"><button id="tie" hidden>Fark yok</button><button id="pair-next">Başka çift</button></div>
+</section>
+<section id="profile" class="panel" hidden>
+ <h2>Beğeni haritan</h2><div id="metrics"></div>
+ <label>Örüntü kategorisi <select id="profile-kind"><option value="portrait">Portre</option><option value="full">Tam boy</option></select></label>
+ <ul id="insights"></ul><p class="muted">Örüntüler korelasyondur. Etiketleri sen ekliyorsun; model yüzden kimlik, yaş veya kişilik çıkarmaz.</p>
+</section>
+<section id="library" class="panel" hidden>
+ <h2>Özel kütüphane</h2><p>Toplu fotoğraf ekleyebilirsin. Aynı kişiye aynı kısa etiketi ver: farklı kareler aynı grupta kalır. Örüntüler için ışık, ifade veya stil gibi özellikleri virgülle ayır.</p>
+ <label class="check"><input id="rights" type="checkbox"> Görseller kullanım iznim olan yetişkinlere ait.</label>
+ <div class="actions"><label>Tür <select id="import-kind"><option value="portrait">Portre</option><option value="full">Tam boy</option></select></label><input id="files" type="file" accept="image/jpeg,image/png,image/webp" multiple disabled aria-label="Fotoğraf ekle"></div>
+ <label>Ara <input id="search" type="search" placeholder="Kişi etiketi veya anahtar kelime"></label><div id="gallery"></div>
+ <div class="actions"><button id="more" hidden>Daha fazla göster</button><button id="retry-skipped">Atlananları yeniden aç</button></div>
+ <details><summary>Yerel veri ve yedek</summary><p>Yedek fotoğraf ve puan içerir; başkalarıyla paylaşma. Geri yükleme, bu defterdeki mevcut veriyi değiştirir. Boş veri bir fotoğraf klasörünü silmez.</p>
+ <div class="actions"><button id="export">Yedek indir</button><label>Yedek aç <input id="restore" type="file" accept="application/json,.json"></label><button id="reset">Defteri sıfırla</button></div></details>
+</section>
+</main><footer>Beuty · Cihaz içi · Hesap yok, yükleme yok</footer>
+</body></html>

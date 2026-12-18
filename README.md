@@ -1,5 +1,9 @@
 # Beuty
 
+**[Beuty Zevk Defteri: 90/10 puanlama ve keşif](./docs/beuty/README.md)** · [Tek dosyalık HTML](https://raw.githubusercontent.com/EmreOzslu/Beuty/refs/heads/ccr-6ec79e17-pmx6b5/docs/beuty/Beuty.html)
+
+Tarayıcı sürümü; 1–10 puanlama, kişi etiketi, ayrı portre/tam boy profili, karşılaştırma, anlaşılır isabet ölçümü ve yerel yedek. Aşağıda mevcut Android uygulaması anlatılıyor.
+
 Kişisel, yayınlanmayacak bir Android uygulaması: ikili karşılaştırmalarla bireysel
 estetik tercihleri öğrenir ve okunabilir bir kriter profili çıkarır.
 
